@@ -7,6 +7,8 @@ const reactRoot = path.resolve(dirname, '..')
 const repoRoot = path.resolve(reactRoot, '..')
 const distRoot = path.join(reactRoot, 'dist')
 const portfolioDistRoot = path.join(distRoot, 'portfolio')
+const musicDir = path.join(repoRoot, 'music')
+if (fs.existsSync(musicDir)) fs.cpSync(musicDir, path.join(distRoot, 'music'), { recursive: true })
 
 const sourceAssetsDir = path.join(repoRoot, 'assets')
 const targetAssetsDir = path.join(distRoot, 'assets')
@@ -181,6 +183,25 @@ if (fs.existsSync(sourceControlModel)) {
 // GitHub Pages artifact and the React/Cloudflare production build.
 for (const name of workshopPublicDirs) publishWorkshopDirectory(name)
 for (const name of workshopPublicFiles) publishWorkshopFile(name)
+
+// Book readers are public static publications, not React routes. Copy the
+// full self-contained reader, history atlas and original MP3 studies into
+// both production paths, before Cloudflare's SPA fallback can rewrite them.
+const sourceSoundOrganizationDir = path.join(repoRoot, 'sound-organization')
+if (fs.existsSync(sourceSoundOrganizationDir)) {
+  for (const target of [
+    path.join(distRoot, 'sound-organization'),
+    path.join(portfolioDistRoot, 'sound-organization')
+  ]) {
+    copyWithCloudflareLimit(sourceSoundOrganizationDir, target)
+    for (const required of ['index.html', 'knowledge.html', 'labs.html', 'audio/echo.mp3']) {
+      if (!fs.existsSync(path.join(target, required))) {
+        throw new Error(`Missing Sound Organization publication asset: ${target}/${required}`)
+      }
+    }
+  }
+  console.log('Published Sound Organization digital reader and audio studies')
+}
 
 if (skippedLargeFiles.length > 0) {
   console.warn(
