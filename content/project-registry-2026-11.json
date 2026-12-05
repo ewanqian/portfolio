@@ -540,7 +540,14 @@
       "category": "Research",
       "url": null,
       "image": null,
-      "note": "研究与工作坊系列"
+      "note": "研究与工作坊系列",
+      "variants": [
+        {
+          "title": "月球无需真实存在 / The Moon Need Not Be Real",
+          "year": "2026-12-04",
+          "url": "https://ewanqian.site/works/microwaves-shanghai-2026/"
+        }
+      ]
     },
     {
       "id": "performable-music-2026",
