@@ -23,6 +23,7 @@
 ## 归档影像
 
 - [作品页](../works/microwaves-shanghai-2026/index.html)选用六张现场照片，依次呈现巨月阵列、近景月面、裂开的月壳、表演者、测绘球阵和最后一组月相。
+- 封面组选用现场记录的 02:23、24:45、25:03 三帧及现场照片 IMG_5628。网页缩略图与高清版来自同一构图，链接分享图选用 02:23 四轮大月。
 - [四分钟演出精选](https://youtu.be/8OweyseJulI)来自 The Point Shanghai 的现场演出。
 - [排练切片](../works/microwaves-shanghai-2026/media/rehearsal.mp4)来自 `mana-t 1202 排练-2.mp4`，取 00:28–00:32、01:42–01:46 和 02:32–02:36，合计 12 秒。切片无声，作为排练视觉记录。
 - 项目署名与选图由钱誉文提供。摄影与现场影像素材总致谢为 Xiaoyao Ma、Murphy、Sihui、Cathy、Iris、Florence、Albert、Miao、Fang。部分画面暂无逐张对应署名。现场照片用于本演出文档，未登记第三方再使用许可。

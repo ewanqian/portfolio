@@ -3,6 +3,7 @@
 ## 2026-12-06 · 《月球无需真实存在》现场影像
 
 - [演出页](works/microwaves-shanghai-2026/index.html)首屏为现场巨月阵列，另外五张现场照片覆盖月壳、人物和月相。放映入口更新为四分钟现场精选。
+- 演出页加入四张封面图，网页默认加载缩略图，点图打开高清版，链接分享用四轮大月。见[图库图片规格](docs/portfolio-maintenance-os/GALLERY-IMAGE-STANDARD.md)。
 - [归档 PR #159](https://github.com/ewanqian/portfolio/pull/159)承接本次更新。正式站点状态以合并和部署验收为准。
 
 ## 2026-12-05 · SiGNO MICROWAVES 演后归档
