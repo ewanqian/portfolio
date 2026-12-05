@@ -66,3 +66,8 @@ Avoid a new micro-site for every essay. A single article can use none, one or se
 - [ ] Visual QA checked in actual browser (not inferred from CI)
 
 The automated gate intentionally covers objective publication hygiene only. It does not assign a pretend artistic-quality score.
+
+
+## Revision-stage quality gate (2026-12-06)
+
+The [Writing Editorial Guide §9 — Revision Harness](writing-editorial-guide.md#九writing-revision-harness-v12026-12-06) is now mandatory before Stage 2 (source ledger + a continuous private draft) and Stage 5 (source review, protected-span/diff review and regression checks). Maintain a single working document, make scoped changes, and preserve source provenance and author-approved text. Do not publish any private ledger or draft link. This supplements, rather than replaces, the catalog and browser release gates.

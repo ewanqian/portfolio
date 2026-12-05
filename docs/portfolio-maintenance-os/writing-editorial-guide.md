@@ -105,3 +105,85 @@
 今后不能只凭 status=published 就宣称文章已完成：需要完整正文、真实素材、引用依据、人工审校及手机端实际验收；脚本提供最低限度的文件与结构准入检查。
 
 出版组件和长期生产工作流见 writing-publication-system-v1.md。
+
+## 九、Writing Revision Harness v1（2026-12-06）
+
+本节是编辑过程的强制质量门，补充原有的文章结构、发布、媒体与浏览器检查。它适用于首次写作、口述整理、个人反思、技术复盘、文章增补与任何后续修订。**事实、作者的表达与已确认内容优先于文风和篇幅。** 不将生成次数、文字长度或通用流畅度当作品质。
+
+### 1. 先保存真实材料，再写正文
+
+- 读取本指南、现有文章、作者最新反馈、相关源工程与真实记录。作者的最新明确纠正优先于旧稿；生成稿不是原始证据。
+- 在私人工作空间建立 source ledger。每个独立事实、重要细节、原话、偏好、否定、技术名、时间关系、因果关系和研究设想分配稳定 ID，注明来源位置、说话者、证据类型、状态与处理决定。私人对话及私有草稿链接禁止提交公开仓库。
+- 来源类型至少区分作者自述、他人发言、工程/源码、独立资料、编辑者分析与未知。工程安装、代码功能、作者现场实际操作、独立测试和未来方案不是同一证据等级。仓库有插件不等于现场使用过它。
+- 作者第一人称只允许来源于作者的明确表达或经作者批准的改写。不得将编者的推论、例子、心理感受、时间顺序或他人的经历写成作者自述；不得伪造原话。用户要求按原文表达时，只清理重复口语和明显转写错误，尽可能保留原词、细节、语义与否定关系。
+- 每条材料明确 retain / defer / exclude。合并后的内容仍须保留原 ID 与实质含义。推迟或排除必须说明原因与去向；作者指定保留的内容不得擅自删除。不能确认的名称和机制保持不确定，或列入核对清单。
+
+### 2. 同一草稿，局部修订
+
+- Google Docs 可作为连续编辑的私人主稿；作者确认发布后，才同步到现有 canonical Markdown 与元数据。不要同时维护多个竞争的草稿，不为每次小改新建文档。使用文档 ID、当前 revision 和章节定位；修改前读回旧段落与邻接内容，修改后读回实际结果。
+- 明确本轮 scope、需要变动的 D-ID、须保留段落、顺序及禁止修改项。非请求范围默认冻结。优先小范围替换、追加或移动；如果作者明确要求重写，仍继承全部素材账本与先前确认的要求。
+- 修改时不要为了简洁、结构漂亮、戏剧性或 AI 风格擅自删细节、填因果、重写作者表达。发生取舍时记录理由；不要让编辑摘要反过来覆盖原文。
+- 每次交付记录基线版本、变更范围、保留项、未决项与检验结果。只有作者最终审阅同意，才认为文风和作者判断获得认可；校对通过不等于已发布。
+
+### 3. 两阶段审阅与回归门
+
+第一阶段：逐项对照 source ledger，先检查归属、原意、语气、否定、时间顺序、技术术语、事实/提案边界，核对每个必须保留的细节。检查新句子是否新增了没有证据的内容。第二阶段：对照本轮旧稿和修改范围，确认未要求修改的正文、已确认表达、术语与链接没有无故消失；再按本文前八节检查叙述、节奏、可读性、图文与发布。
+
+所有此前出现的实质错误都应转成私有回归样例：用一个合规版本和一个有意遗漏、混淆归属或抬高成果的反例验证规则能否拦截。新的规则先在真实文章的副本上验证；失效、过度误伤或只制造额外文档的规则不纳入流程。快速的标点修正只做范围与保留检查；实践复盘和实质重写必须做完整审阅。
+
+客观检查工具：`scripts/validate-writing-revision.mjs`。不依赖第三方 npm 包，也不替换已有 `validate-writing-publications.mjs`。将 Google Docs 正文导出为纯文本或直接使用 Markdown；合同 JSON 和修改前基线保存在私有/忽略路径。对保留项建立多个精确短语锚点，重要原句使用精确锁定。设置禁用误归属语句与章节顺序。对每个未改段落建立 protectedSpans，即可检查是否被意外删改。语义变化时更新锚点必须有源材料和明确理由，禁止为了让检查通过而删规则。
+
+```sh
+node scripts/validate-writing-revision.mjs --self-test
+node scripts/validate-writing-revision.mjs ARTICLE.txt PRIVATE-CONTRACT.json BASELINE.txt
+```
+
+示例合同（虚构数据，仅演示字段）：
+
+```json
+{
+  "items": [
+    {
+      "id": "D01",
+      "source": "private:author-note-01",
+      "evidence": "author",
+      "voice": "author",
+      "state": "account",
+      "disposition": "retain",
+      "anchors": ["4K source", "Fallback configured"]
+    },
+    {
+      "id": "D02",
+      "source": "private:research-note",
+      "evidence": "author",
+      "voice": "author",
+      "state": "proposal",
+      "disposition": "retain",
+      "anchors": ["Tracking is a proposal"]
+    },
+    {
+      "id": "D03",
+      "source": "private:other-note",
+      "evidence": "other",
+      "voice": "attributed",
+      "state": "account",
+      "disposition": "exclude",
+      "reason": "Not the author's experience"
+    }
+  ],
+  "forbidden": ["I made the other project"],
+  "headingOrder": ["Production", "Research"],
+  "protectedSpans": [{"id": "P01", "text": "Keep this paragraph."}]
+}
+```
+
+证据字段：author / other / repository / external / editorial / unknown；voice：author / attributed / neutral；state：account / documented / performed / proposal / unresolved / analysis。脚本只检查已声明的事实保留锚点、规则完整性、已知错误模式、顺序与保护段落，**不能自动判断一个意思是否被偷换、未登记事实是否遗漏、作者的真正语气或艺术质量**。源码不能证明现场使用；author-reported 不等于外部独立验证。人工逐条源文比对不可跳过，不使用一个总分代替上述硬门。
+
+### 4. 借鉴依据与取舍
+
+- [Reuters Standards and Values](https://reutersagency.com/about/standards-values/)：借鉴准确性、归属和原话保护；不把记者的编辑独立性规则照搬到作者自述的委托写作。
+- [GitLab Technical Writing](https://handbook.gitlab.com/handbook/marketing/product-and-technical-marketing/technical-writing/)：借鉴分级编辑、实质修改需作者审阅、独立技术核对；小修避免重构。
+- [Google Developer Documentation Style Guide](https://developers.google.com/style)：项目自己的写作准则优先，清晰度与一致性服务读者，不机械套模板。
+- [Evaluation best practices](https://developers.openai.com/api/docs/guides/evaluation-best-practices)：针对真实失败构造回归样例，结合人工判断；不采用通用相似度和“AI味评分”作为事实正确性的替代。
+- 首次验证：通用脚本在 Node.js 中 10/10 自测通过；另以真实私人实践复盘验证 29 组保留项、86 个锚点和 8 个有意构造的错误副本。私人素材和稿件不进入公开仓库。以上是有限测试，不是全文章语义或审美验收。
+

@@ -129,3 +129,8 @@ PR160、PR161已合并。Cloudflare Production部署3418d303已激活，来源�
 /api/wechat-share已部署，当前503 JSON提示wechat_configuration_required。待艺术家在Cloudflare Production配置加密变量WECHAT_APP_SECRET，在公众号设置ewanqian.site为JS接口安全域名。若收到MP_verify域名校验文件，发布到根目录后继续验证签名及真实微信卡片。朋友圈客户端图文卡片尚未验收。
 
 Cloudflare官方22项技能已安装到~/.agents/skills，MCP已登记~/.codex/config.toml并完成OAuth，Wrangler也已登录且核验实际项目ewanqian-portfolio。旧CLI兼容问题通过单次命令覆盖解决，原有模型设置保留。重启Codex后载入新MCP工具。配置修改前备份保存在本地Codex备份目录。
+
+
+## 2026-12-06 · Writing revision quality control
+
+Added a mandatory source-led, scope-preserving revision protocol to the [Writing Editorial Guide](docs/portfolio-maintenance-os/writing-editorial-guide.md) and the Writing section of AGENTS. `scripts/validate-writing-revision.mjs --self-test` passed 10/10 locally; the initial private draft regression also checked 29 groups / 86 anchors and rejected 8 deliberately faulty variants. This is a writing-process change only, not an article publication or site release. Future writing agents must resume the existing private draft and ledger, avoid exposing private material, and run source review plus regression checks before delivery.
