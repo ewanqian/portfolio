@@ -18,7 +18,7 @@ const fullById = new Map(cv.records.map(r => [r.id, r]));
 const records = cv.records.map(r => ({...pick(r, ['id','section','year','project_id','project_url','related_work_ids']),zh:r.cv_zh||r.zh,en:r.cv_en||r.en}));
 const projects = registry.projects.map(p => ({
   ...pick(p, ['id', 'zh', 'en', 'year', 'category', 'url', 'image']),
-  variants: (p.variants || []).map(v => pick(v, ['year', 'title']))
+  variants: (p.variants || []).map(v => pick(v, ['year', 'title', 'url']))
 }));
 const out = path.join(root, 'assets/data');
 fs.mkdirSync(out, { recursive: true });

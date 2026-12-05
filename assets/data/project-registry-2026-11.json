@@ -329,7 +329,13 @@
       "category": "Research",
       "url": null,
       "image": null,
-      "variants": []
+      "variants": [
+        {
+          "year": "2026-12-04",
+          "title": "SiGNO MICROWAVES · 现场视听 / Live A/V",
+          "url": "https://ewanqian.site/works/microwaves-shanghai-2026/"
+        }
+      ]
     },
     {
       "id": "performable-music-2026",

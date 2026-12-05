@@ -1,5 +1,10 @@
 # 从这里继续 / Portfolio Resume
 
+## 2026-12-05 · SiGNO MICROWAVES 演后归档
+
+- [项目记录](projects/microwaves-shanghai-2026.md)和[展演页](works/microwaves-shanghai-2026/index.html)已整理。九张现场竖拼与 12 秒排练视觉切片挂在 Stage Casting 关联呈现下。
+- [归档 PR #159](https://github.com/ewanqian/portfolio/pull/159)承接预告与演后记录。正式站点状态以合并和部署验收为准。
+
 ## 2026-11-17 · Reawakening 音乐发行页
 
 - 新增 `reawakening-2026` 单曲记录，网页入口 `/music/reawakening/`，接入音乐导航与首页链接。
