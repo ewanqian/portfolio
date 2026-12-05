@@ -4,6 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="钱誉文与 Izel Yang 在 SiGNO MICROWAVES 的现场视听演出。2026 年 12 月 4 日，上海 The Point。">
+  <meta property="og:title" content="月球无需真实存在 / The Moon Need Not Be Real — Ewan Qian">
+  <meta property="og:image" content="https://ewanqian.site/works/microwaves-shanghai-2026/media/live-moons.webp">
   <link rel="canonical" href="https://ewanqian.site/works/microwaves-shanghai-2026/">
   <link rel="icon" href="data:,">
   <title>月球无需真实存在 / The Moon Need Not Be Real — Ewan Qian</title>
@@ -17,16 +19,22 @@
     h2 { font-size: 21px; font-weight: 500; }
     header, section { padding-block: 32px; }
     p { max-width: 68ch; }
-    .muted, figcaption { color: #b7b7b7; }
+    .muted { color: #b7b7b7; }
     a { color: inherit; text-underline-offset: 3px; }
     a:focus-visible { outline: 2px solid #eee; outline-offset: 4px; }
-    .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+    .cover { margin-top: 26px; }
+    .cover img { aspect-ratio: 16 / 10; object-fit: cover; }
+    .grid { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 10px; }
+    .grid img { grid-column: span 2; aspect-ratio: 4 / 3; object-fit: cover; }
+    .grid img:nth-child(-n+2) { grid-column: span 3; }
     figure { margin: 0; }
-    img, video { display: block; width: 100%; height: auto; background: #000; }
-    figcaption { margin-top: 9px; font-size: 14px; }
+    img { display: block; width: 100%; height: auto; background: #000; }
     dl { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 5px 20px; }
     dd { margin: 0; }
-    @media (max-width: 620px) { .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 620px) {
+      .grid { grid-template-columns: minmax(0, 1fr); }
+      .grid img, .grid img:nth-child(-n+2) { grid-column: auto; aspect-ratio: auto; }
+    }
   </style>
 </head>
 <body>
@@ -37,6 +45,9 @@
   <header>
     <p class="muted"><time datetime="2026-12-04">2026.12.04</time> · The Point, Shanghai</p>
     <h1>月球无需真实存在<br><span lang="en">The Moon Need Not Be Real</span></h1>
+    <figure class="cover">
+      <img src="media/live-moons.webp" width="1920" height="1280" fetchpriority="high" alt="并列的巨幅月球占据舞台，表演者与观众在月面前形成剪影">
+    </figure>
     <p>钱誉文现场视觉，Izel Yang 音乐。月面在全屏地形、旋转球阵和测绘网格之间切换，彩色扫描横穿舞台。</p>
     <p lang="en">Live visuals by Ewan Qian with music by Izel Yang. Lunar terrain moves between large-scale surfaces, rotating sphere arrays and survey grids, with colour scans crossing the stage.</p>
     <p class="muted" lang="en">Post-Natural Systems, 2026.</p>
@@ -45,26 +56,16 @@
   <section aria-labelledby="photos">
     <h2 id="photos">现场图集 / Performance photographs</h2>
     <div class="grid">
-      <img src="media/01.webp" width="900" height="1600" loading="lazy" alt="开场投影由发光旋涡切换到月面和球体，表演者位于屏幕前">
-      <img src="media/02.webp" width="900" height="1600" loading="lazy" alt="三张月面地形投影，画面中可见表演者剪影">
-      <img src="media/03.webp" width="900" height="1600" loading="lazy" alt="月球从大尺度横排变为密集球阵">
-      <img src="media/04.webp" width="900" height="1600" loading="lazy" alt="裂开的月壳与网格碎片跨过舞台屏幕">
-      <img src="media/05.webp" width="900" height="1600" loading="lazy" alt="彩色扫描线投射到屏幕并在地面形成倒影">
-      <img src="media/06.webp" width="900" height="1600" loading="lazy" alt="钱誉文操作设备，背后是不同尺度的月面">
-      <img src="media/07.webp" width="900" height="1600" loading="lazy" alt="月面浮现测绘圆环、连线和编号">
-      <img src="media/08.webp" width="900" height="1600" loading="lazy" alt="三屏月体、线框球与暗处的月相">
-      <img src="media/09.webp" width="900" height="1600" loading="lazy" alt="粒子网格、白色波形和黑白光点">
+      <img src="media/live-lunar-terrain.webp" width="1440" height="1080" loading="lazy" alt="一轮巨月的地形铺满舞台，钱誉文在屏幕前操作演出设备">
+      <img src="media/live-shell-fracture.webp" width="1440" height="1080" loading="lazy" alt="月壳裂成三块，碎片与测绘标记浮在黑色屏幕上">
+      <img src="media/live-performer.webp" width="1100" height="825" loading="lazy" alt="钱誉文站在操作台前，身后是发光的球体与测绘线条">
+      <img src="media/live-survey-grid.webp" width="1100" height="825" loading="lazy" alt="多个小尺度月球排列成阵，白色测绘圆环叠在球体之间">
+      <img src="media/live-last-phases.webp" width="1100" height="733" loading="lazy" alt="数轮月相排列在舞台屏幕两侧，逐渐隐入暗处">
     </div>
   </section>
-  <section aria-labelledby="rehearsal">
-    <h2 id="rehearsal">排练视觉 / Rehearsal visuals</h2>
-    <figure>
-      <video controls playsinline preload="none" width="1920" height="536" poster="media/rehearsal.webp">
-        <source src="media/rehearsal.mp4" type="video/mp4">
-        <a href="media/rehearsal.mp4">打开排练切片 / Open rehearsal excerpt</a>
-      </video>
-      <figcaption>12 秒无声切片，依次呈现建筑纹理球体、点阵与月相。 / Silent 12-second excerpt.</figcaption>
-    </figure>
+  <section aria-labelledby="footage">
+    <h2 id="footage">现场影像 / Live footage</h2>
+    <p><a href="https://youtu.be/8OweyseJulI">四分钟演出精选 / Watch the live highlights</a></p>
   </section>
   <section aria-labelledby="credits">
     <h2 id="credits">署名 / Credits</h2>
@@ -76,7 +77,7 @@
       <dt>Curated by</dt><dd><a href="https://www.instagram.com/dorisyy/">@dorisyy</a></dd>
       <dt>Special thanks</dt><dd>SiGNO, The Point &amp; MANA</dd>
     </dl>
-    <p class="muted">摄影与现场影像素材致谢 / Photography and footage thanks — Ewan Qian, Xiaoyao Ma, Iris, Flrence, Albet, Miao, CATHY RONG.</p>
+    <p class="muted">摄影与现场影像 / Photography &amp; Live Footage — Xiaoyao Ma, Murphy, Sihui, Cathy, Iris, Florence, Albert, Miao, Fang.</p>
     <p><a href="https://www.instagram.com/p/DfoqwqfGVDV/">活动公告 / Programme</a> · <a href="https://albert-data.com/pages/synapticon">SYNAPTICON · Albert.DATA</a></p>
   </section>
 </main>

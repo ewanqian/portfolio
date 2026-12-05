@@ -21,3 +21,7 @@ Ewan Qian is announced as an A/V Live performer in SiGNO's Microwaves Series pro
 - 从 [Stage Casting 项目档案](../../../works/projects/stage-casting-2026.html)进入本场记录。
 
 本地验收：站点构建、项目图谱和历史保全审计通过。Chromium 在 1440 px 和 390 px 下加载全部九图及视频封面，页面无横向溢出，12 秒视频可播放。正式域名验收随部署进行。
+
+## 2026-12-06 · 现场照片选刊
+
+在已整理的 27 张演出主选中取六张，源文件依次为 R0001552、IMG_5531、IMG_5528、IMG_5628、IMG_5614、R0001670。作品页以巨月阵列开场，现场观看链接指向四分钟精选。原九张拼图和排练媒体留存于项目目录。摄影与现场影像总署名按艺术家确认的名单呈现。
