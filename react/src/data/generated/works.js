@@ -1350,10 +1350,10 @@ export default [
   {
     "id": "china-ai-gala-2026",
     "title": "中国·AI盛典「AI在一起」开场秀 / China AI Gala",
-    "subtitle": "盒体舞台影像 / 三维内容与机器人视觉",
+    "subtitle": "VIRTURA 合作制作 / 机器人影像与机械臂视觉",
     "years": "2026",
     "type": "stage-visual-production",
-    "summary": "为大型盒体舞台组织透视映射、三维空间和机器人影像的开场内容。视觉围绕主观看位建立，覆盖机械结构、角色画面与段落转场。",
+    "summary": "中国·AI盛典「AI在一起」开场秀的团队合作项目。钱誉文负责机器人影像与机械臂视觉段落；本页不将其他合作者制作的段落归为个人作品。",
     "practiceLine": "live-audiovisual",
     "tags": [
       "stage visual",
@@ -1362,7 +1362,7 @@ export default [
       "perspective mapping",
       "collaboration"
     ],
-    "image": "/assets/home/china-ai-gala-final-stage.jpg",
+    "image": "/assets/projects/china-ai-gala-2026/mechanical-arm.jpg",
     "showOnHome": false,
     "lifecycle": "completed",
     "relatedNodes": [],

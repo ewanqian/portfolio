@@ -24,7 +24,7 @@ const recoveredRecords = [
     years: '2026',
     type: 'spatial-media-installation',
     summary: '设计矿晶主题多屏影像，统筹不同画幅的运动与材质，并对酒店及体验中心进行三维扫描与空间采集。',
-    image: 'https://virtura.space/VIRTURA_WEBSITE_ASSETS/02_NATGEO_CRYSTAL/space-lobby.jpg',
+    image: '/assets/projects/natgeo-crystal-2026/space-lobby.jpg',
     repoLink: '/portfolio/#/projects/natgeo-crystal'
   },
   {
@@ -34,7 +34,7 @@ const recoveredRecords = [
     years: '2026',
     type: 'spatial-capture',
     summary: '围绕郑州二砂建筑场地进行点云扫描与影像特效制作，结合清理和三维重组的空间数据建立可再次编排的影像素材。',
-    image: 'https://virtura.space/VIRTURA_WEBSITE_ASSETS/06_SYSTEM_ERSHA/hero.webp',
+    image: '/assets/home/system-ersha-structure.webp',
     repoLink: '/portfolio/#/projects/system-ersha'
   },
   {
@@ -52,8 +52,8 @@ const recoveredRecords = [
 const recoveredEnglish = {
   'china-ai-gala-2026': {
     title: 'China AI Gala — AI Together Opening Show',
-    subtitle: 'Stage visual / robotics imagery / perspective mapping',
-    summary: 'Opening visuals for a box-shaped LED stage, combining robotic imagery, three-dimensional scenes and perspective-mapped composition.'
+    subtitle: 'Robotic imagery / mechanical-arm visuals',
+    summary: 'Robotic imagery and mechanical-arm visuals for the VIRTURA collaborative opening show.'
   },
   'natgeo-crystal-2026': {
     title: 'National Geographic — Crystal Landscape',
@@ -74,7 +74,7 @@ const recoveredEnglish = {
 
 function buildWorkMap() {
   const map = new Map(works.map((work) => [work.id, work]))
-  recoveredRecords.forEach((record) => map.set(record.id, { ...map.get(record.id), ...record }))
+  recoveredRecords.forEach((record) => { if (!map.has(record.id)) map.set(record.id, record) })
   return map
 }
 
