@@ -1191,5 +1191,197 @@ export default [
       }
     ],
     "priority": 23
+  },
+  {
+    "id": "microwaves-shanghai-2026",
+    "title": "月球无需真实存在",
+    "titleEn": "The Moon Need Not Be Real",
+    "subtitle": "现场视觉：钱誉文 / 音乐：Izel Yang",
+    "subtitleEn": "Visuals: Ewan Qian / Music: Izel Yang",
+    "years": "2026",
+    "type": "live audiovisual performance",
+    "summary": "2026 年 12 月 4 日，SiGNO MICROWAVES SERIES，The Point Shanghai。以月面、月壳断裂与月相组织现场影像，音乐为 Izel Yang 的《Towards Silence》。",
+    "summaryEn": "Presented at SiGNO MICROWAVES SERIES, The Point Shanghai, on 4 December 2026. Lunar terrain, a fractured shell and lunar phases form the live visuals, with music by Izel Yang (Towards Silence).",
+    "practiceLine": "collaborative-performance",
+    "tags": [
+      "live visuals",
+      "moving image"
+    ],
+    "image": "/works/microwaves-shanghai-2026/media/cover-performer-2560.webp",
+    "showOnHome": true,
+    "lifecycle": "public_ready",
+    "relatedNodes": [],
+    "relatedWritings": [],
+    "sourceDocs": [
+      "projects/microwaves-shanghai-2026.md"
+    ],
+    "links": [
+      {
+        "text": "作品 / Work",
+        "url": "https://ewanqian.site/works/microwaves-shanghai-2026/index.html"
+      },
+      {
+        "text": "现场精选 / Live excerpt",
+        "url": "https://youtu.be/8OweyseJulI"
+      }
+    ],
+    "priority": 0
+  },
+  {
+    "id": "no-further-input-required",
+    "title": "无需进一步输入",
+    "titleEn": "No Further Input Required",
+    "subtitle": "单通道生成影像",
+    "subtitleEn": "Single-channel generative moving image",
+    "years": "2026",
+    "type": "exhibition",
+    "summary": "外滩大会 AI 概念艺术展呈现的约 90 秒单通道循环影像。作品关注外部输入减少后，先前的选择如何继续影响系统。",
+    "summaryEn": "A single-channel loop of approximately 90 seconds presented at the Bund Summit AI Concept Art Exhibition. The work considers how earlier choices continue to affect a system after external input is reduced.",
+    "practiceLine": "temporal-structure",
+    "tags": [
+      "generative moving image",
+      "exhibition"
+    ],
+    "image": null,
+    "coverMode": "title",
+    "showOnHome": true,
+    "lifecycle": "public_ready",
+    "relatedNodes": [],
+    "relatedWritings": [],
+    "sourceDocs": [
+      "projects/no-further-input-required-2026.md",
+      "https://semicolonc.art/event/inclusion2026/no-further-input/"
+    ],
+    "links": [
+      {
+        "text": "作品 / Work",
+        "url": "/works/no-further-input-required.html"
+      },
+      {
+        "text": "策展资料 / Exhibition documentation",
+        "url": "https://semicolonc.art/event/inclusion2026/no-further-input/"
+      }
+    ],
+    "priority": 1
+  },
+  {
+    "id": "obs-symbiosis-2025",
+    "title": "观察与共生",
+    "titleEn": "Observation and Symbiosis",
+    "subtitle": "沈轩 × 钱誉文 · 合作作品",
+    "subtitleEn": "Shen Xuan × Ewan Qian · Collaborative work",
+    "years": "2025–2026",
+    "type": "exhibition",
+    "summary": "与沈轩共同创作，以地貌数据与生成影像展开。2025 年创作，2026 年继续在上海及郑州展出。",
+    "summaryEn": "Co-created with Shen Xuan using terrain data and generative imagery in 2025, with further presentations in Shanghai and Zhengzhou in 2026.",
+    "practiceLine": "perceptual-environments",
+    "tags": [
+      "terrain data",
+      "generative imagery"
+    ],
+    "image": "/assets/raw-library/observation-symbiosis-large.webp",
+    "showOnHome": true,
+    "lifecycle": "public_ready",
+    "relatedNodes": [
+      "observation-and-symbiosis",
+      "observe-symbiosis-pingshan"
+    ],
+    "relatedWritings": [],
+    "sourceDocs": [
+      "projects/observe-symbiosis-exhibit-2025.md",
+      "https://www.topys.cn/activity/728",
+      "https://www.sohu.com/a/1041385483_121106991"
+    ],
+    "links": [
+      {
+        "text": "作品 / Work",
+        "url": "https://ewanqian.site/works/observation-and-symbiosis.html"
+      }
+    ],
+    "priority": 2
+  },
+  {
+    "id": "system-ersha-2026",
+    "title": "SYSTEM × ERSHA 建筑空间扫描 / SYSTEM × ERSHA — Spatial Capture",
+    "subtitle": "SYSTEM 纪录片 / 建筑点云扫描与特效影像",
+    "years": "2026",
+    "type": "spatial-capture",
+    "summary": "围绕郑州二砂建筑场地，为 SYSTEM 纪录片制作承担点云扫描与特效影像。现场采集数据经过清理、分层和三维重组，形成可用于镜头组织与空间影像的素材；独立重剪及原创配乐版本正在筹备。",
+    "practiceLine": "spatial-generation",
+    "tags": [
+      "spatial capture",
+      "point cloud",
+      "architecture",
+      "3d reconstruction",
+      "previsualisation",
+      "documentary",
+      "visual effects"
+    ],
+    "image": "https://virtura.space/VIRTURA_WEBSITE_ASSETS/06_SYSTEM_ERSHA/detail_03_structure.webp",
+    "showOnHome": false,
+    "lifecycle": "completed",
+    "relatedNodes": [],
+    "relatedWritings": [],
+    "displayModes": [
+      "point-cloud overview",
+      "section study",
+      "facade capture",
+      "moving-image output"
+    ],
+    "analysisIds": [],
+    "sourceDocs": [
+      "projects/system-ersha-2026.md",
+      "https://virtura.space/work/system-ersha.html",
+      "https://github.com/ewanqian/portfolio/issues/26"
+    ],
+    "repoLink": "/portfolio/#/projects/system-ersha",
+    "links": [
+      {
+        "text": "个人项目页",
+        "url": "/portfolio/#/projects/system-ersha"
+      },
+      {
+        "text": "VIRTURA 项目源",
+        "url": "https://virtura.space/work/system-ersha.html"
+      }
+    ],
+    "priority": 12
+  },
+  {
+    "id": "china-ai-gala-2026",
+    "title": "中国·AI盛典「AI在一起」开场秀 / China AI Gala",
+    "subtitle": "盒体舞台影像 / 三维内容与机器人视觉",
+    "years": "2026",
+    "type": "stage-visual-production",
+    "summary": "为大型盒体舞台组织透视映射、三维空间和机器人影像的开场内容。视觉围绕主观看位建立，覆盖机械结构、角色画面与段落转场。",
+    "practiceLine": "live-audiovisual",
+    "tags": [
+      "stage visual",
+      "robotics",
+      "3d",
+      "perspective mapping",
+      "collaboration"
+    ],
+    "image": "https://virtura.space/VIRTURA_WEBSITE_ASSETS/01_AI_GALA/detail_04_final-stage.jpg",
+    "showOnHome": false,
+    "lifecycle": "completed",
+    "relatedNodes": [],
+    "relatedWritings": [],
+    "sourceDocs": [
+      "projects/china-ai-gala-2026.md",
+      "https://virtura.space/work/ai-gala.html"
+    ],
+    "repoLink": "/portfolio/#/projects/china-ai-gala",
+    "links": [
+      {
+        "text": "个人项目页",
+        "url": "/portfolio/#/projects/china-ai-gala"
+      },
+      {
+        "text": "VIRTURA 项目源",
+        "url": "https://virtura.space/work/ai-gala.html"
+      }
+    ],
+    "priority": 13
   }
 ]

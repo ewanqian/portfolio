@@ -13,16 +13,7 @@ const selectedIds = homeMainlineWorkIds
 
 // Public Work is an editorial index, not a dump of every version/event object.
 // Alternate versions and historical nodes remain available through Archive and project pages.
-const workIndexIds = [
-  // Selected works appear above; do not repeat them in this index.
-  'digital-garden-visual-2025',
-  'natgeo-crystal-2026',
-  'china-ai-gala-2026',
-  'system-ersha-2026',
-  'mke-terminal',
-  'rain-singapore-visual-2026',
-  'yujiayun-45ping-visual-2025'
-]
+const workIndexIds = ['obs-symbiosis-2025','natgeo-crystal-2026','mke-terminal','rain-singapore-visual-2026','yujiayun-45ping-visual-2025']
 // Compatibility bridge until the next content build regenerates works.js from content/works/.
 // Source-of-truth records live in content/works/*.json.
 const recoveredRecords = [
@@ -105,9 +96,9 @@ function SelectedCard({ work, language, index }) {
   return (
     <article className="editorial-work-card">
       {target ? (
-        <a className="editorial-work-image" href={target}><WorkCover work={work} title={item.title} /></a>
+        <a className="editorial-work-image" href={target}><WorkCover editorial work={work} title={item.title} /></a>
       ) : (
-        <div className="editorial-work-image"><WorkCover work={work} title={item.title} /></div>
+        <div className="editorial-work-image"><WorkCover editorial work={work} title={item.title} /></div>
       )}
       <div className="editorial-work-copy">
         <div className="editorial-work-meta"><span>{String(index + 1).padStart(2, '0')}</span><span>{item.years}</span></div>

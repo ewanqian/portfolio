@@ -26,6 +26,7 @@ import './styles/global.css'
 import './styles/home-system.css'
 import './styles/navigation-adjustments.css'
 import './styles/editorial-home.css'
+import './styles/editorial-2026-dec.css'
 
 const STATIC_WORK_SLUGS = {
   'drop-flow': true, 'timer': true, 'titan': true, 'kashiwa': true,
