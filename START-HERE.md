@@ -1,5 +1,13 @@
 # 从这里继续 / Portfolio Resume
 
+## 2026-12-06 · R03A screenshot review and P0 static asset follow-up
+
+- Main `79558f359f56d4f4093afa90c7debdf752495b46`; reviewed candidate `f1f2094ad5948018fc6459f90f28846de66b318a` in [PR #168](https://github.com/ewanqian/portfolio/pull/168). [Matched screenshot run 47651336447](https://github.com/ewanqian/portfolio/actions/runs/47651336447): all 3 artifacts downloaded, 16 routes / 69 samples / 150 images per revision; failed samples 33 → 3. Actually examined 16 paired Chinese desktop first folds, Chinese desktop homepage full-page pair, and Chinese/English mobile first-fold pairs for Home, Works and robot/crystal detail. Other views captured but not individually reviewed. These are pinned local builds, not live deployment.
+- AI Gala mechanical-arm frame and Crystal lobby imagery visually present; galleries have real source imagery. Wrong Observation and Symbiosis cover no longer renders on inspected static pages. Homepage desktop 646×431 and 426×284 boxes, source images contain; research titles now more descriptive. Remaining gallery crop, image provenance/redistribution and full locale/viewport checks stay open.
+- The three remaining browser failures are the same NFIR historical development board at desktop/mobile/tablet. Original PNG exists in repo (blob `6c2179b35c9e53e7c19a2f10587fc19fae57bccb`, 51,827 bytes) and was visually inspected as the six-state Processing experiment, NOT Inclusion exhibition photography. Both build copy scripts previously omitted this exact public path. Candidate patch allowlists just that file, preserves old URL, mirrors compatibility path in React, and compares copied bytes to source. Full build and new screenshots pending at the new head; no claim of browser or production pass.
+- MEDIA-02 remains P0 blocked: no verified Inclusion event photo transferred; home title panel still not acceptable. IA-01 only year-descending then title (not exact event chronology); need verified date/month for each supported ID, preserve uncertainty for undated records. R03A not approved to merge; continue on existing PR, avoid duplicate branch. No CV PDF/article/credit changes in this follow-up.
+
+
 ## 2026-12-06 · R03A 素材身份与项目索引专项
 
 - 中国 AI 盛典：个人职责经艺术家明确为机器人影像和机械臂视觉；原误用他人段落的封面从展示层撤下。核对并本地保存三张对应原图，矿晶项目另保存三张原图。保留团队合作语境及原始历史素材。
