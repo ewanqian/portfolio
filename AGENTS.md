@@ -7,6 +7,10 @@ For “继续”, “有什么能做的”, progress/status requests or a fresh 
 
 For any Writing article, spoken-note editing, practice review or revision, first read [Writing Editorial Guide §9 — Revision Harness](docs/portfolio-maintenance-os/writing-editorial-guide.md#九writing-revision-harness-v12026-12-06). Maintain a private source ledger with speaker attribution, source-backed facts, retained details and unresolved items. Reuse the existing Google Docs draft and make scoped edits against its current revision; do not regenerate unrequested sections. Never invent first-person statements or merge another person's experience into the author's account. Treat all known correction patterns as regression tests. Use `node scripts/validate-writing-revision.mjs --self-test` and the per-article private contract when applicable, then review source meaning and changed/unchanged paragraphs manually. No private transcripts or draft URLs in this public repository. The existing publication and release gates remain mandatory.
 
+## Master CV editorial maintenance (2026-12-06)
+
+For structural, editorial, selection or layout changes to the living Master CV, read `docs/cv-publication/MASTER-CV-EDITORIAL-STANDARD.md` before editing. Preserve source facts, roles, versions and historical release boundaries; curate the front summary separately from the full classified record. Follow the existing publication copy style for the selected bilingual PDF and website release.
+
 ## Daily CV copyediting (2026-11-07)
 
 When the user asks to polish wording, grammar, names, punctuation, or brevity on the CV, edit `cv_zh` and `cv_en` for the stable record ID. Preserve `zh`/`en` detailed history, creator credits and evidence. The same selection must generate both print languages, PDF links, web rows and the searchable index. Read `docs/cv-publication/CV-COPY-STYLE-2026-11.md`. Factual corrections are different: update the canonical full record and sources as well. Never claim the latest site release passed HTTP based only on a previous version's test.
