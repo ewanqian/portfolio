@@ -17,6 +17,20 @@ PM owns priorities, scope and evidence gate; design reviewer owns tokens, compos
 | WEB-007 | P1 | react/src/pages/Workshops.jsx | Separate headline scale/layout and metadata. Compare to writing reader and artwork details. |
 | WEB-008 | P1 | live website | Prior home review noted montage and hotlink failures. Recheck actual deployed images and missing exhibition asset. Do not replace unrelated art. |
 
+## 2026-12-06 owner feedback — mandatory priority
+
+| ID | Priority | Acceptance |
+|---|---|---|
+| MEDIA-01 | P0 | China AI Gala: personally contributed robotic imagery and mechanical-arm visuals, local original images, no other contributor's frame; verify homepage, Works, detail, permanent record. |
+| MEDIA-02 | P0 blocked | No Further Input Required: actual owner-supplied Inclusion exhibition photo, preserve watermark and ratio. Original attachments located but not yet transferred into GitHub. Title-only cover is temporary and not accepted. |
+| MEDIA-03 | P0 | NatGeo Crystal: original lobby and crystal imagery on same-origin site; verify Works/detail/permanent record. |
+| MEDIA-04 | P0 | Owner rejected Observation and Symbiosis, Pingshan, Workshop images; suppress wrong assignments, preserve history, recover correct distinct images if verified. |
+| IA-01 | P0 | Archive chronological within each section; no duplicated exact record ID; presentation variants retained; One Glance, Ten Thousand has Anchang Light Art Season context. |
+| IA-02 | P1 | Home: 3:2 uniform display boxes with contain (no cropping), concrete research titles; inspect actual screenshots. |
+| QA-09 | P1 | Recheck generated routes, historical aliases, unrelated missing images, CSS hierarchy and CV after the P0 defects. |
+
+Candidate R03A is in branch fix/site-r03-media-identity-and-index; current technical and visual acceptance pending. Do not close MEDIA-02 until real image is published. Continue independently when blocked, without reintroducing rejected assets.
+
 ## Work queue
 - R00 / P0 CAPTURED — production baseline run 47641314305: 241 route paths / 560 samples / 1,145 screenshots (49 anomalous samples, including redirect candidates); overall aesthetic review remains incomplete. Evidence harness enumerates sitemap, concrete React routes, current writing/workshop content and distinct works HTML; report actual screenshot coverage/failures. Keep actual source timestamps and browser viewport. No visual redesign in this audit-only round.
 - R01 / P0 ACTIVE — reviewed eight actual R00 writing first-fold screenshots; candidate implementation and same-revision screenshot acceptance pending. See handoffs/2026-12-06-r01-writing-editorial.md. — align Writing index and standard article header/readability. Select 2–3 concrete articles including one with figures/table. Compare same URLs before/after, check both languages and mobile.
