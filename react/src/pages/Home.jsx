@@ -13,7 +13,7 @@ function HomeInfo() {
   return <section className="home-info-section" id="about" aria-labelledby="about-title">
     <div className="container home-info-grid">
       <h2 className="home-info-label" id="about-title">{zh ? '关于' : 'About'}</h2>
-      <div className="home-info-copy"><p>{artistProfile[language].bio}</p><div className="home-info-links"><Link to="/cv">CV</Link><Link to="/archive">{zh ? '完整档案' : 'Archive'}</Link><Link to="/writing">{zh ? '写作' : 'Writing'}</Link><Link to="/workshops">{zh ? '工作坊' : 'Workshops'}</Link></div></div>
+      <div className="home-info-copy"><p>{artistProfile[language].bio}</p><div className="home-info-links"><Link to="/cv">CV</Link><Link to="/archive">{zh ? '完整档案' : 'Archive'}</Link><a href="/works/atlas.html">{zh ? '图谱' : 'Atlas'}</a><Link to="/writing">{zh ? '写作' : 'Writing'}</Link><Link to="/workshops">{zh ? '工作坊' : 'Workshops'}</Link></div></div>
     </div>
   </section>
 }
