@@ -89,7 +89,7 @@ jobs:
       - name: Capture comparable views (base and candidate)
         env:
           QA_PLAYWRIGHT: /tmp/portfolio-browser/node_modules/playwright/index.mjs
-          QA_SCOPE: core
+          QA_SCOPE: ${{ startsWith(github.head_ref, 'fix/site-r01-') && 'writing' || 'core' }}
           QA_SHARD: ${{ matrix.shard }}
           QA_SHARDS: 3
           BASE_SHA: ${{ github.event.pull_request.base.sha }}

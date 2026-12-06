@@ -1,0 +1,8 @@
+# R01 Writing — design review and implementation
+Date: 2026-12-06. Base: e5bcf924a6ad17b6acab0fcd2db77662d5d9a88f. Findings WEB-002/003. R00 screenshot source: run [47641314305](https://github.com/ewanqian/portfolio/actions/runs/47641314305), [core 03 artifact](https://github.com/ewanqian/portfolio/actions/runs/47641314305/artifacts/15984167340).
+
+Actually inspected eight first-fold screenshots: index, BPM System, Performable Music, Eight Instruments/Sixteen Works, zh desktop and mobile. R00 report measured 83.52px index heading, 72px normal detail heading, 49px BPM heading on 1440px; mobile 40/35.2/31px. Empty reader-note panel, repeated title, title area crowding out text; inconsistent visual weights. Existing article markup/source unchanged.
+
+Candidate: shared 44px max/30px mobile page heading (500), 19–22px index title, 16px body, 13px metadata; compact index rows, no redundant reader sidebar; title/summary localized only from existing fields, article text original; suppress only identical leading source title, preserve heading anchor/figures; retain substantive titles, diagrams, tables/code and BPM functional rail. No changes to article data, works, CV or PDFs. Sound Organization standalone publication is out of this scoped UI round, open PR #164 not overwritten.
+
+Acceptance: pinned base and candidate browser evidence for routed Writing index/articles, same routes, zh/en, 1440/768/390. Inspect actual before/after selected screenshots, computed type, content counts, links, images and overflow. Regressions and missing images remain blockers; do not declare visual acceptance or merge based on build alone. Roll back candidate commit if needed. Current status: submitted for evidence run, not deployed.

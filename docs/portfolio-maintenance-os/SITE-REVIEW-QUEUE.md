@@ -18,8 +18,8 @@ PM owns priorities, scope and evidence gate; design reviewer owns tokens, compos
 | WEB-008 | P1 | live website | Prior home review noted montage and hotlink failures. Recheck actual deployed images and missing exhibition asset. Do not replace unrelated art. |
 
 ## Work queue
-- R00 / P0 ACTIVE — capture production baseline. Evidence harness enumerates sitemap, concrete React routes, current writing/workshop content and distinct works HTML; report actual screenshot coverage/failures. Keep actual source timestamps and browser viewport. No visual redesign in this audit-only round.
-- R01 / P0 READY after R00 — align Writing index and standard article header/readability. Select 2–3 concrete articles including one with figures/table. Compare same URLs before/after, check both languages and mobile.
+- R00 / P0 CAPTURED — production baseline run 47641314305: 241 route paths / 560 samples / 1,145 screenshots (49 anomalous samples, including redirect candidates); overall aesthetic review remains incomplete. Evidence harness enumerates sitemap, concrete React routes, current writing/workshop content and distinct works HTML; report actual screenshot coverage/failures. Keep actual source timestamps and browser viewport. No visual redesign in this audit-only round.
+- R01 / P0 ACTIVE — reviewed eight actual R00 writing first-fold screenshots; candidate implementation and same-revision screenshot acceptance pending. See handoffs/2026-12-06-r01-writing-editorial.md. — align Writing index and standard article header/readability. Select 2–3 concrete articles including one with figures/table. Compare same URLs before/after, check both languages and mobile.
 - R02 / P1 — CV screen and standalone archive entry; language and sticky nav, preserve data/PDF.
 - R03 / P1 — consolidate home/works/header/footer CSS, all artwork cards and media provenance; inspect screenshot evidence.
 - R04 / P1 — project detail, archive, record, Atlas/Timeline/Cabinet templates; fix template families, then repeat site scan.

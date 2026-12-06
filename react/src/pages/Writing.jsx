@@ -29,18 +29,12 @@ function EditorialEntry({ item, language, featured = false, kind = '' }) {
   const TitleLink = item.publicationUrl ? 'a' : Link
   const titleLinkProps = item.publicationUrl ? { href: destination } : { to: destination }
   return (
-    <article className={featured ? 'writing-editorial-entry featured' : 'writing-editorial-entry'}>
-      <div className="writing-editorial-index">{kind || item.type}</div>
+    <article className={featured ? 'writing-editorial-entry featured' : 'writing-editorial-entry'} data-writing-id={item.id} data-writing-status={item.status}>
+      <div className="writing-editorial-index"><time dateTime={item.date}>{item.date}</time><span>{kind || item.type}</span></div>
       <div className="writing-editorial-content">
-        <h3><TitleLink {...titleLinkProps}>{titleFor(item, language)}</TitleLink></h3>
+        <h3><TitleLink {...titleLinkProps}>{titleFor(item, language)} <span aria-hidden="true" className="writing-entry-arrow">↗</span></TitleLink></h3>
         <p>{summaryFor(item, language)}</p>
-        {featured ? (
-          <TitleLink {...titleLinkProps} className="writing-editorial-read">
-            {language === 'en' ? 'Read publication' : '阅读出版物'} <span aria-hidden="true">↗</span>
-          </TitleLink>
-        ) : null}
       </div>
-      <div className="writing-editorial-date">{item.date}</div>
     </article>
   )
 }
@@ -60,7 +54,6 @@ function Writing() {
       <main className="page-writing writing-edition">
         <header className="section writing-edition-intro">
           <div className="container">
-            <div className="eyebrow">Writing / Field Notes / Readers</div>
             <h1>{language === 'en' ? 'Writing & Research' : '写作与研究'}</h1>
             <p>{language === 'en'
               ? 'Selected accounts of performance systems, spatial practice and teaching methods. Each published text is a complete, readable document.'
@@ -72,11 +65,11 @@ function Writing() {
           <div className="container">
             <div className="writing-edition-section-heading">
               <h2 id="writing-featured-heading">{language === 'en' ? 'Selected writing' : '重点写作'}</h2>
-              <span>01 / SELECTED</span>
+              <span>{featured.length}</span>
             </div>
             <div className="writing-editorial-feature-grid">
               {featured.map((item) => (
-                <EditorialEntry key={item.id} item={item} language={language} featured kind={item.id === 'sound-organization' ? 'BOOK / READER' : item.id === 'scene-forge-reader-02' ? 'WORKSHOP / READER' : 'LIVE SYSTEM / RESEARCH'} />
+                <EditorialEntry key={item.id} item={item} language={language} featured kind={item.id === 'sound-organization' ? (language === 'en' ? 'Book / Reader' : '读本') : item.id === 'scene-forge-reader-02' ? (language === 'en' ? 'Workshop / Reader' : '工作坊读本') : (language === 'en' ? 'Research / Field notes' : '实践研究')} />
               ))}
             </div>
           </div>
@@ -87,13 +80,13 @@ function Writing() {
             <div className="container">
               <div className="writing-edition-section-heading">
                 <h2 id="writing-music-series-heading">{language === 'en' ? 'Performable Music / Research Series' : '可表演音乐 · 研究专题'}</h2>
-                <span>02 / MUSIC STUDIES</span>
+                <span>{musicSeries.length}</span>
               </div>
               <p className="writing-edition-category-note">{language === 'en'
                 ? 'Electronic music history, artist lineages, composition studies and a human–agent studio practice.'
                 : '从电子音乐的历史与方法，到艺术家谱系、16 首实验专辑和 Agent 协作制作练习。涵盖音乐认知、作曲语法与实际软件能力的研究文章。'}</p>
               <div className="writing-editorial-list">
-                {musicSeries.map((item) => <EditorialEntry key={item.id} item={item} language={language} kind="PERFORMABLE MUSIC" />)}
+                {musicSeries.map((item) => <EditorialEntry key={item.id} item={item} language={language} kind={language === 'en' ? 'Music research' : '音乐研究'} />)}
               </div>
             </div>
           </section>
@@ -103,11 +96,11 @@ function Writing() {
           <section className="section writing-edition-published" aria-labelledby="writing-published-heading">
             <div className="container">
               <div className="writing-edition-section-heading">
-                <h2 id="writing-published-heading">Published Writing</h2>
-                <span>03 / ARTICLES</span>
+                <h2 id="writing-published-heading">{language === 'en' ? 'Published writing' : '已发表文章'}</h2>
+                <span>{otherPublished.length}</span>
               </div>
               <div className="writing-editorial-list">
-                {otherPublished.map((item) => <EditorialEntry key={item.id} item={item} language={language} kind="FIELD NOTES" />)}
+                {otherPublished.map((item) => <EditorialEntry key={item.id} item={item} language={language} kind={language === 'en' ? item.type : (item.category === 'field-note' ? '现场笔记' : item.category === 'essay' ? '文章' : '研究')} />)}
               </div>
             </div>
           </section>
@@ -118,7 +111,7 @@ function Writing() {
             <div className="container">
               <div className="writing-edition-section-heading">
                 <h2 id="writing-research-heading">{language === 'en' ? 'Research in progress' : '研究草案'}</h2>
-                <span>04 / DEVELOPMENT</span>
+                <span>{research.length}</span>
               </div>
               <p className="writing-edition-category-note">{language === 'en'
                 ? 'Proposals and evolving research models, presented separately from completed articles.'
@@ -126,7 +119,7 @@ function Writing() {
               <div className="writing-editorial-list">
                 {research.map((item) => (
                   <EditorialEntry key={item.id} item={item} language={language}
-                    kind={item.id === 'performable-music' ? 'PROPOSAL' : 'LONG-TERM RESEARCH'} />
+                    kind={language === 'en' ? 'Research in progress' : '研究进行中'} />
                 ))}
               </div>
             </div>
