@@ -21,9 +21,9 @@ function CurrentResearch() {
   const { language } = useLanguage()
   const zh = language === 'zh'
   const entries = [
-    ['reactor-bpm-system-2026','BPM System 2026 / REACTOR',zh?'音乐时间线、BPM 同步与现场控制实验。':'Experiments in timing, BPM sync and live control.'],
-    ['entropy-two-screen-2026','ENTROPY — Atmospheric Escape',zh?'双屏幕现场视觉记录。':'Two-screen live visual documentation.'],
-    ['performable-music','Performable Music',zh?'可表演音乐与视听控制实验。':'Experiments in playable music and audiovisual control.']
+    ['reactor-bpm-system-2026',zh?'从视频素材到实时演出控制系统':'From video clips to real-time performance control',zh?'BPM System 2026：以 REACTOR Opening Day 现场实践为例。':'BPM System 2026, based on the REACTOR Opening Day performance.'],
+    ['entropy-two-screen-2026',zh?'如何组织双屏幕的现场影像':'Composing a two-screen visual world',zh?'ENTROPY — Atmospheric Escape 演出记录。':'Performance notes from ENTROPY — Atmospheric Escape.'],
+    ['performable-music',zh?'可表演音乐：创作与实时控制':'Performable Music — composition and live control',zh?'进行中的音乐结构与视听控制研究。':'Ongoing research into musical structure and audiovisual control.']
   ]
   return <section className="home-current-research" aria-labelledby="home-research-heading"><div className="container home-info-grid"><h2 className="home-info-label" id="home-research-heading">{zh?'研究与写作':'Research & writing'}</h2><div className="home-info-copy home-research-content"><div className="home-research-notes">{entries.map(([id,title,description])=><article key={id} className="home-research-note"><Link to={'/writing/'+id}>{title}</Link><p>{description}</p></article>)}</div><Link className="home-research-index-link" to="/writing">{zh?'全部文章':'All writing'} ↗</Link></div></div></section>
 }

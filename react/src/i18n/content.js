@@ -127,7 +127,7 @@ const workTranslations = {
     },
     'glance-thousand-install-2023': {
       title: 'One Glance, Ten Thousand',
-      subtitle: 'Generative visuals and projection installation · Anchang, 2023',
+      subtitle: 'Anchang Light Art Season 2023 — generative visuals and bridge projection',
       summary: 'Generative floral forms and flowing lines move across the stone bridge and steps in Anchang, connecting digital imagery with the lives, memories and movements that shape the site.'
     }
   }

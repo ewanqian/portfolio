@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom'
 import Header from '../components/layout/Header'
 import Footer from '../components/layout/Footer'
 import works from '../data/generated/works'
-import { getDisplayImage, getWorkTargetUrl } from '../data/siteDisplay'
+import { getDisplayImage, getWorkTargetUrl, sortWorksForArchive } from '../data/siteDisplay'
 import { productionWorkIds, pickWorksByIds } from '../data/siteTaxonomy'
 import { useLanguage } from '../i18n/LanguageContext.jsx'
 import { localizeWork } from '../i18n/content.js'
@@ -216,9 +216,7 @@ function ProductionRecordCard({ work, language }) {
 
   return (
     <article className="production-record-card">
-      <a href={target} className="production-record-image" aria-label={localizedWork.title}>
-        <img src={getDisplayImage(work)} alt="" loading="lazy" />
-      </a>
+      {getDisplayImage(work) ? <a href={target} className="production-record-image" aria-label={localizedWork.title}><img src={getDisplayImage(work)} alt="" loading="lazy" /></a> : null}
       <div className="production-record-copy">
         <div className="works-meta-row">
           <span>{localizedWork.years}</span>
@@ -240,7 +238,7 @@ const Production = () => {
   const faqs = faqsByLanguage[language]
   const pricingCards = pricingCardsByLanguage[language]
   const contactChecklist = contactChecklistByLanguage[language]
-  const productionWorks = pickWorksByIds(works, productionWorkIds)
+  const productionWorks = sortWorksForArchive(pickWorksByIds(works, productionWorkIds))
 
   return (
     <>

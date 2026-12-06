@@ -5,8 +5,7 @@ import Footer from '../components/layout/Footer'
 import works from '../data/generated/works'
 import nodes from '../data/generated/nodes'
 import WorkCover from '../components/content/WorkCover'
-import { getDisplayImage, getNodeTargetUrl, getWorkTargetUrl, sortNodesForArchive, sortWorksForArchive } from '../data/siteDisplay'
-import { productionWorkIds } from '../data/siteTaxonomy'
+import { archiveYear, getDisplayImage, getNodeTargetUrl, getWorkTargetUrl, sortNodesForArchive, sortWorksForArchive } from '../data/siteDisplay'
 import { useLanguage } from '../i18n/LanguageContext.jsx'
 import { localizeNode, localizeWork } from '../i18n/content.js'
 
@@ -21,7 +20,7 @@ const backlogRows = [
   ['2023', 'onefive-underground-visual-2023', '@onefive「Underground」/ Live Visual Record', '舞台视觉制作记录', '日本 / Stage'],
   ['2023', 'onefive-overground-visual-2023', '@onefive「Overground」/ Live Visual Record', '舞台视觉制作记录', '日本 / Stage'],
   ['2023', 'lonely-av-live-2023', '上海广播艺术中心「孤独？」', '舞台视觉', '上海 / Stage', '/portfolio/assets/raw-library/event-2023-10-lonely-audiovisual-shanghai-broadcast-02.webp'],
-  ['2023', 'observe-symbiosis-k11-2023', '上海 K11「观察与共生」', '视频装置', '上海 K11 / 展览', '/portfolio/assets/raw-library/observation-symbiosis-large.webp'],
+  ['2023', 'observe-symbiosis-k11-2023', '上海 K11「观察与共生」', '视频装置', '上海 K11 / 展览'],
   ['2023', 'vaoe-exhibition-2023', '虚拟航线 VAOE', '策划与呈现', '上海 / 展览'],
   ['2023', 'life-praise-install-2023', '上海世纪汇广场《生命的礼赞》', '气膜装置视觉制作', '上海 / Installation'],
   ['2023', 'nature-numeral-install-2023', '龙湖上海奉贤天街「数字空间与自然共生」', '视频艺术装置制作', '上海 / Installation'],
@@ -37,53 +36,13 @@ const backlogRows = [
 
 const Archive = () => {
   const { language } = useLanguage()
-  const productionIdSet = new Set(productionWorkIds)
   const allWorks = sortWorksForArchive(works)
-  const productionWorks = allWorks.filter((work) => productionIdSet.has(work.id))
   const orderedNodes = sortNodesForArchive(nodes)
   const publicRecords = orderedNodes
   const workIds = new Set(allWorks.map((work) => work.id))
-  const stageRows = [
-    ...allWorks.map((work) => {
-      const localizedWork = localizeWork(work, language)
-      return {
-        id: `work-${work.id}`,
-        year: localizedWork.years,
-        title: localizedWork.title,
-        role: localizedWork.type,
-        context: localizedWork.summary,
-        image: work.coverMode === 'title' ? null : getDisplayImage(work),
-        url: getWorkTargetUrl(work)
-      }
-    }),
-    ...publicRecords.map((node) => {
-      const localizedNode = localizeNode(node, language)
-      return {
-        id: `node-${node.id}`,
-        year: localizedNode.year,
-        title: localizedNode.title,
-        role: localizedNode.category,
-        context: localizedNode.summary,
-        image: getDisplayImage(node),
-        url: getNodeTargetUrl(node),
-        external: Boolean(node.externalLink)
-      }
-    }),
-    ...backlogRows
-      .filter(([, slug]) => !workIds.has(slug))
-      .map(([year, slug, title, role, context, image]) => ({
-        id: `backlog-${slug}`,
-        year,
-        title,
-        role,
-        context,
-        image
-      }))
-  ].sort((a, b) => {
-    const yearA = Number.parseInt(String(a.year), 10) || 0
-    const yearB = Number.parseInt(String(b.year), 10) || 0
-    return yearB - yearA || a.title.localeCompare(b.title)
-  })
+  // Each source work/presentation appears once in its own section. The final list contains only additional history.
+  const knownIds = new Set([...workIds, ...publicRecords.map(node => node.id)])
+  const stageRows = backlogRows.filter(([,slug]) => !knownIds.has(slug)).map(([year,slug,title,role,context,image]) => ({id:slug,year,title,role,context,image})).sort((a,b) => archiveYear(b.year)-archiveYear(a.year) || a.title.localeCompare(b.title))
 
   return (
     <>
@@ -118,10 +77,8 @@ const Archive = () => {
                 const localizedWork = localizeWork(work, language)
 
                 return (
-                  <article key={work.id} className="archive-item">
-                    <div className="archive-item-image">
-                      <WorkCover work={work} title={localizedWork.title} lazy />
-                    </div>
+                  <article key={work.id} data-record-id={work.id} data-record-year={archiveYear(work.years)} className="archive-item">
+                    {getDisplayImage(work) ? <div className="archive-item-image"><WorkCover work={work} title={localizedWork.title} lazy /></div> : null}
                     <div className="archive-item-content">
                       <h3>{localizedWork.title}</h3>
                       <p className="archive-item-years">{localizedWork.years}</p>
@@ -152,37 +109,7 @@ const Archive = () => {
           </div>
         </section>
 
-        <section className="section">
-          <div className="container">
-            <h2 className="section-title">{language === 'en' ? 'Production and Delivery Records' : '制作与交付项目'}</h2>
-            <p className="section-intro">
-              {language === 'en' ? 'These entries are organized as production references: concerts, event visual systems, public-space content, stage visuals, and projects with clear delivery conditions.' : '这些条目作为制作参考整理，包含演唱会、活动视觉系统、公共空间内容、舞台视觉，以及具有明确交付条件的项目。'}
-            </p>
-            <div className="archive-grid">
-              {productionWorks.map((work) => {
-                const localizedWork = localizeWork(work, language)
 
-                return (
-                  <article key={work.id} className="archive-item">
-                    <div className="archive-item-image">
-                      <WorkCover work={work} title={localizedWork.title} />
-                    </div>
-                    <div className="archive-item-content">
-                      <h3>{localizedWork.title}</h3>
-                      <p className="archive-item-years">{localizedWork.years}</p>
-                      <p>{localizedWork.summary}</p>
-                      {getWorkTargetUrl(work) ? (
-                        <div className="archive-item-actions">
-                          <a href={getWorkTargetUrl(work)} className="button">{language === 'en' ? 'Open Detail' : '查看详情'}</a>
-                        </div>
-                      ) : null}
-                    </div>
-                  </article>
-                )
-              })}
-            </div>
-          </div>
-        </section>
 
         <section className="section">
           <div className="container">
@@ -195,7 +122,7 @@ const Archive = () => {
                 const localizedNode = localizeNode(node, language)
 
                 return (
-                  <article key={node.id} className="archive-timeline-row">
+                  <article key={node.id} data-record-id={node.id} data-record-year={archiveYear(node.year)} className="archive-timeline-row">
                     <div className="archive-row-year">{localizedNode.year}</div>
                     <div>
                       <h3>{localizedNode.title}</h3>
@@ -218,13 +145,13 @@ const Archive = () => {
 
         <section className="section">
           <div className="container">
-            <h2 className="section-title">{language === 'en' ? 'Long Project Index' : '项目长表'}</h2>
+            <h2 className="section-title">{language === 'en' ? 'Additional historical records' : '其他历史记录'}</h2>
             <p className="section-intro">
-              {language === 'en' ? 'A compact long-form index for existing works, UFO Terminal records, production projects, and repository project documents.' : '把已有作品、UFO Terminal 记录、制作项目和 GitHub 项目文档放进同一个长条索引。已有专题页的项目也继续列出。'}
+              {language === 'en' ? 'Additional historical records that are not listed in the project and presentation sections above.' : '仅收录上方项目与呈现记录未覆盖的历史实践。'}
             </p>
             <div className="archive-timeline-list archive-backlog-list">
               {stageRows.map((item) => (
-                <article key={item.id} className="archive-timeline-row">
+                <article key={item.id} data-record-id={item.id} data-record-year={archiveYear(item.year)} className="archive-timeline-row">
                   <div className="archive-row-thumb">
                     {item.image ? <img src={item.image} alt="" loading="lazy" /> : null}
                   </div>

@@ -13,7 +13,7 @@ const entries = {
  'titan':{zh:['柏大辅《TITAN》','2025 · BO LIVE 深圳','现场视觉制作'],en:['KASHIWA Daisuke — TITAN','2025 · BO LIVE Shenzhen','Live visual production']},
  'system-ersha-2026':{zh:['SYSTEM × 二砂','2026 · 郑州','空间采集与点云影像'],en:['SYSTEM × ERSHA','2026 · Zhengzhou','Spatial capture and point-cloud imagery']},
  'digital-garden-visual-2025':{zh:['数字游园','2025 · 西安万象城','公共空间影像'],en:['Digital Garden','2025 · Xi’an MixC','Public-space imagery']},
- 'china-ai-gala-2026':{zh:['中国 AI 盛典','2026 · 开场秀','舞台影像制作'],en:['China AI Gala','2026 · Opening show','Stage visual production']}
+ 'china-ai-gala-2026':{zh:['中国 AI 盛典','2026 · 开场秀','机器人影像与机械臂视觉'],en:['China AI Gala','2026 · Opening show','Robotic imagery and mechanical-arm visuals']}
 }
 function ProjectGrid({items,language,featured=false}){
  return <div className={'selected-project-grid editorial-work-grid'+(featured?' editorial-recent-grid':' editorial-previous-grid')}>

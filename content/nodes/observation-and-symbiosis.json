@@ -5,11 +5,16 @@
   "type": "public-node",
   "category": "Digital Environment / Exhibition",
   "summary": "扫描、数字环境、观察系统与共生关系的持续实践。",
-  "image": "/assets/public-nodes/observation-symbiosis.webp",
+  "image": null,
   "relatedWork": null,
   "timelineStage": "environment-exploration",
-  "images": ["observation-symbiosis.webp"],
+  "images": [],
   "externalLink": "",
   "showOnHome": true,
-  "tags": ["scan", "environment", "exhibition"]
+  "tags": [
+    "scan",
+    "environment",
+    "exhibition"
+  ],
+  "imageStatus": "withheld_pending_correct_image"
 }
