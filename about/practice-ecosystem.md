@@ -3,7 +3,13 @@
 > 这个文件承接从根 `README.md` 迁移出来的实践主线、研究入口、工具路线与公开仓库信息。
 > 目标不是删掉这些信息，而是给它们一个稳定、可继续扩展的位置。
 
-## Practice Lines / 实践主线
+## Recent works / 近期作品
+
+- [月球无需真实存在](https://ewanqian.site/works/microwaves-shanghai-2026/index.html)
+- [无需进一步输入](https://ewanqian.site/works/no-further-input-required.html)
+- [BPM Link Experiment](../projects/bpm-link-experiment-2026.md)
+
+## Earlier works and practice / 早期作品与实践
 
 ### 1. TIMER / 时间结构
 
@@ -76,10 +82,6 @@ Blender、扫描、点云、页面化实验与持续练习，用来保持技术�
 - [Portfolio](https://ewanqian.site)
 - [ManaMana](https://www.manamana.net/peopleCenter/432894/home#!zh)
 - [Bilibili](https://space.bilibili.com/2380485)
-
-## Ongoing / 持续更新
-
-这个仓库会持续更新。它既记录已经发生过的作品，也记录一条仍在展开的实践线。我希望它最终不只是一个项目列表，而是一个可以被反复进入、阅读和重新组织的个人入口。
 
 ## Migration Note
 

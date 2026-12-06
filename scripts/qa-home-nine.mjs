@@ -69,7 +69,7 @@ try{
   report.samples.push({mode,width,height,...result})
   const img=await call('Page.captureScreenshot',{format:'png',captureBeyondViewport:true})
   fs.writeFileSync(path.join(dir,'home-'+mode+'.png'),Buffer.from(img.data,'base64'))
-  console.log(mode,JSON.stringify({cards:result.cards,expectedCount,columns:result.columns,bpm:result.hasBpmReport,badImages:result.images.filter(i=>i.error||!i.naturalWidth),overflow:result.horizontalOverflow}))
+  console.log(mode,JSON.stringify({cards:result.cards,expectedCount,columns:result.columns,bpm:result.hasBpmReport,badImages:result.images.filter(i=>i.error||(!i.titleCover&&!i.naturalWidth)),overflow:result.horizontalOverflow}))
  }
  const bad=report.samples.flatMap(s=>s.images.filter(x=>x.error||!x.link||!x.title||(x.titleCover ? !x.link.includes('/no-further-input-required.html') : !x.naturalWidth)).map(x=>({mode:s.mode,...x})))
  report.failures=bad

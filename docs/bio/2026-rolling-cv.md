@@ -1,10 +1,22 @@
 # 2026 Rolling CV / 动态履历
 
-Last updated: 2026-10-25
+Last updated: 2026-12-06
 
 This file is a staging layer for 2026 CV updates. It is **not** automatically equivalent to the canonical public CV.
 
 Entries graduate only after title, date, role, authorship and public evidence are stable.
+
+## December 2026 master CV update
+
+The editable Master CV was updated and read back on 2026-12-06. November PDF R1.2.1, its source CV snapshot, hashes, and selection remain unchanged until a separate validated bilingual release.
+
+- **2026-12-04 — 月球无需真实存在 / The Moon Need Not Be Real**: SiGNO MICROWAVES SERIES, The Point Shanghai; live visuals: Ewan Qian; music: Izel Yang — Towards Silence; curator: Doris; agent: Codex; presented by SiGNO. [Project record](../../projects/microwaves-shanghai-2026.md) · [Live excerpt](https://youtu.be/8OweyseJulI).
+- **2026 — 无需进一步输入 / No Further Input Required**: Bund Summit AI Concept Art Exhibition, Shanghai; artist Ewan Qian, approximately 90-second single-channel generative moving-image loop. [Curatorial record](https://semicolonc.art/event/inclusion2026/no-further-input/). Distinguish the completed exhibition version from ongoing R&D.
+- **2026 — BPM Link Experiment / SRE**: collaborative experiment during UFO Terminal creation camp. Shukai / Mark: CDJ, loops, voice sample; Georgy Robakidze (RÖ): effects and MIDI/BPM; Ewan Qian: real-time visuals. [Project record](../../projects/bpm-link-experiment-2026.md). Not a separate confirmed public performance.
+- **2026 — 复苏 / Reawakening**: electronic single, 1:50, arrangement Ewan Qian. [Release](https://soundcloud.com/ewan-qian/reawakening).
+- **2026-09-05 — ENTROPY — ATMOSPHERIC ESCAPE**: GWANTSI XR Studio, Shanghai; Leon Krykhtin × RÖ × Ewan Qian; generative and real-time visuals / live visual system.
+- **2024 — ChinaGraph**: TIMER, Outstanding Musical Work (Second Prize), Xu Hao and Ewan Qian; existing verified certificate record in canonical CV. Preserve unverified Hangzhou 2024 award as historical pending evidence.
+- **2025–2026 — Singland Festival**: Singapore New Year performance; opening and Rain's It's Raining remix visuals with Fortune Art Production. Cross-year label preserves the existing 2025/2026 source difference.
 
 ## A. Repository-verified / ready for CV review
 
@@ -82,7 +94,7 @@ Current status: **packaging-needed**.
 - target performance date: 2026-12-04
 - research direction: Apple Vision Pro / WebXR spatial input + Ableton / Max/Jitter / OSC performance control
 - current repository relationship: `research/performance-control-model/experiments/spatial-playground-webxr/`
-- **CV rule:** do not list the 2026-12-04 performance as completed before it happens and is documented
+- **CV rule:** the 2026-12-04 visual performance is documented above; independent real-device WebXR control proof remains an experiment, not an asserted stage achievement.
 
 ### Spatial Media Systems
 

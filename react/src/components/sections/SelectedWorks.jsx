@@ -7,7 +7,7 @@ import { localizeWork } from '../../i18n/content.js'
 import WorkCover from '../content/WorkCover'
 
 const projectNotes = {
-  'observe-symbiosis-exhibit-2025': { titleZh: '观察与共生', context: '2025–2026 · Exhibitions', contextZh: '2025–2026 · 展览', role: 'Shen Xuan × Ewan Qian', roleZh: '沈轩 × 钱誉文', summary: 'Collaborative generative imagery using terrain data; created in 2025 and exhibited again in 2026.', summaryZh: '以地貌数据与生成影像展开的合作作品，2025 年创作，2026 年继续展出。' },
+  'obs-symbiosis-2025': { titleZh: '观察与共生', context: '2025–2026 · Exhibitions', contextZh: '2025–2026 · 展览', role: 'Shen Xuan × Ewan Qian', roleZh: '沈轩 × 钱誉文', summary: 'Collaborative generative imagery using terrain data; created in 2025 and exhibited again in 2026.', summaryZh: '以地貌数据与生成影像展开的合作作品，2025 年创作，2026 年继续展出。' },
   titan: {
     titleZh: '柏大辅《TITAN》',
     context: 'BO LIVE Shenzhen · 2025',

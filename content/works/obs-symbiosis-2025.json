@@ -1,0 +1,36 @@
+{
+  "id": "obs-symbiosis-2025",
+  "title": "观察与共生",
+  "titleEn": "Observation and Symbiosis",
+  "subtitle": "沈轩 × 钱誉文 · 合作作品",
+  "subtitleEn": "Shen Xuan × Ewan Qian · Collaborative work",
+  "years": "2025–2026",
+  "type": "exhibition",
+  "summary": "与沈轩共同创作，以地貌数据与生成影像展开。2025 年创作，2026 年继续在上海及郑州展出。",
+  "summaryEn": "Co-created with Shen Xuan using terrain data and generative imagery in 2025, with further presentations in Shanghai and Zhengzhou in 2026.",
+  "practiceLine": "perceptual-environments",
+  "tags": [
+    "terrain data",
+    "generative imagery"
+  ],
+  "image": "/assets/raw-library/observation-symbiosis-large.webp",
+  "showOnHome": true,
+  "lifecycle": "public_ready",
+  "relatedNodes": [
+    "observation-and-symbiosis",
+    "observe-symbiosis-pingshan"
+  ],
+  "relatedWritings": [],
+  "sourceDocs": [
+    "projects/observe-symbiosis-exhibit-2025.md",
+    "https://www.topys.cn/activity/728",
+    "https://www.sohu.com/a/1041385483_121106991"
+  ],
+  "links": [
+    {
+      "text": "作品 / Work",
+      "url": "https://ewanqian.site/works/observation-and-symbiosis.html"
+    }
+  ],
+  "priority": 2
+}

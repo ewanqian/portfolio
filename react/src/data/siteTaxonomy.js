@@ -1,7 +1,7 @@
 export const homeMainlineWorkIds = [
   'microwaves-shanghai-2026',
   'no-further-input-required',
-  'observe-symbiosis-exhibit-2025',
+  'obs-symbiosis-2025',
   'drop-flow',
   'timer',
   'titan'
