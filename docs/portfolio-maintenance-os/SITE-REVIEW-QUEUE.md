@@ -22,7 +22,7 @@ PM owns priorities, scope and evidence gate; design reviewer owns tokens, compos
 | ID | Priority | Acceptance |
 |---|---|---|
 | MEDIA-01 | P0 | China AI Gala: personally contributed robotic imagery and mechanical-arm visuals, local original images, no other contributor's frame; verify homepage, Works, detail, permanent record. |
-| MEDIA-02 | P0 blocked | No Further Input Required: actual owner-supplied Inclusion exhibition photo, preserve watermark and ratio. Original attachments located but not yet transferred into GitHub. Title-only cover is temporary and not accepted. |
+| MEDIA-02 | P0 candidate restored | Both original owner-supplied exhibition photographs recovered; cover and gallery patched. Verify actual screenshots and deployment; title-only cover not accepted. |
 | MEDIA-03 | P0 | NatGeo Crystal: original lobby and crystal imagery on same-origin site; verify Works/detail/permanent record. |
 | MEDIA-04 | P0 | Owner rejected Observation and Symbiosis, Pingshan, Workshop images; suppress wrong assignments, preserve history, recover correct distinct images if verified. |
 | IA-01 | P0 | Archive chronological within each section; no duplicated exact record ID; presentation variants retained; One Glance, Ten Thousand has Anchang Light Art Season context. |
@@ -57,3 +57,11 @@ Date and owner role; base SHA + PR/head SHA; exact routes/finding IDs; observed 
 | MEDIA-04 | Wrong cover suppression seen; verified replacements remain open. |
 | IA-01 | Partial: year order and ID de-duplication, not exact date sort. |
 | IA-02 | Desktop homepage frame and research titles reviewed; full cross-device visual QA pending. |
+
+## 2026-12-06 · R03B — Inclusion original photographs recovered
+
+- Base candidate `e8256875964d3d490a90e8ca9d4580381a709b72`, existing PR #168. Previous build, graph, home QA and screenshot runs 47652997992/47652997991/47652998004/47652998012 succeeded; new candidate requires new actual visual review.
+- MEDIA-02: both owner-supplied original photos visually inspected and recovered as Git blobs: landscape 1080×720 / 65002 bytes / `9b9eacbb99f25032620ce122db712375d80e6416`; portrait 1080×1620 / 72216 bytes / `5fa6b377f576a3e92efeb0f4f4842793f0a866e2`. Original watermarks and aspect retained; no AI substitute. Local paths /assets/projects/no-further-input-required/inclusion-landscape.webp and /assets/projects/no-further-input-required/inclusion-portrait.webp. Artist explicitly requests portfolio display; individual photographer and wider redistribution permission not independently verified. Curator source https://semicolonc.art/event/inclusion2026/no-further-input/.
+- Restore cover in canonical content and archive register, add exhibition gallery before long text, preserve development capture and old URLs; tighten homepage QA to reject title placeholder and require exact source dimensions. No CV PDF, article text, factual identity or credits changed.
+- Status: source patch only; CI, screenshot inspection on same routes/viewports, production validation and intra-year chronology still pending. Do not merge before visual acceptance. Rollback by reverting this scoped commit; keep original photos in history.
+

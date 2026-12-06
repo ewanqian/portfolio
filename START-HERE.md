@@ -1,5 +1,12 @@
 # 从这里继续 / Portfolio Resume
 
+## 2026-12-06 · R03B — Inclusion original photographs recovered
+
+- Base candidate `e8256875964d3d490a90e8ca9d4580381a709b72`, existing PR #168. Previous build, graph, home QA and screenshot runs 47652997992/47652997991/47652998004/47652998012 succeeded; new candidate requires new actual visual review.
+- MEDIA-02: both owner-supplied original photos visually inspected and recovered as Git blobs: landscape 1080×720 / 65002 bytes / `9b9eacbb99f25032620ce122db712375d80e6416`; portrait 1080×1620 / 72216 bytes / `5fa6b377f576a3e92efeb0f4f4842793f0a866e2`. Original watermarks and aspect retained; no AI substitute. Local paths /assets/projects/no-further-input-required/inclusion-landscape.webp and /assets/projects/no-further-input-required/inclusion-portrait.webp. Artist explicitly requests portfolio display; individual photographer and wider redistribution permission not independently verified. Curator source https://semicolonc.art/event/inclusion2026/no-further-input/.
+- Restore cover in canonical content and archive register, add exhibition gallery before long text, preserve development capture and old URLs; tighten homepage QA to reject title placeholder and require exact source dimensions. No CV PDF, article text, factual identity or credits changed.
+- Status: source patch only; CI, screenshot inspection on same routes/viewports, production validation and intra-year chronology still pending. Do not merge before visual acceptance. Rollback by reverting this scoped commit; keep original photos in history.
+
 ## 2026-12-06 · R03A screenshot review and P0 static asset follow-up
 
 - Main `79558f359f56d4f4093afa90c7debdf752495b46`; reviewed candidate `f1f2094ad5948018fc6459f90f28846de66b318a` in [PR #168](https://github.com/ewanqian/portfolio/pull/168). [Matched screenshot run 47651336447](https://github.com/ewanqian/portfolio/actions/runs/47651336447): all 3 artifacts downloaded, 16 routes / 69 samples / 150 images per revision; failed samples 33 → 3. Actually examined 16 paired Chinese desktop first folds, Chinese desktop homepage full-page pair, and Chinese/English mobile first-fold pairs for Home, Works and robot/crystal detail. Other views captured but not individually reviewed. These are pinned local builds, not live deployment.

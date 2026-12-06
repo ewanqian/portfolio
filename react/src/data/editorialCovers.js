@@ -1,5 +1,6 @@
 // Inspected single-frame source images; external team files copied byte-for-byte to local assets.
 export const editorialCovers = {
+  "no-further-input-required": "/assets/projects/no-further-input-required/inclusion-landscape.webp",
   "microwaves-shanghai-2026": "/works/microwaves-shanghai-2026/media/live-moons.webp",
   "drop-flow": "/assets/home/hero-dropflow-ufo-2025.webp",
   "timer": "/assets/home/timer-loading-access-2-poster.webp",

@@ -1242,8 +1242,7 @@ export default [
       "generative moving image",
       "exhibition"
     ],
-    "image": null,
-    "coverMode": "title",
+    "image": "/assets/projects/no-further-input-required/inclusion-landscape.webp",
     "showOnHome": true,
     "lifecycle": "public_ready",
     "relatedNodes": [],

@@ -32,14 +32,14 @@
       ],
       "existing_references": {
         "public_url": "https://ewanqian.site/works/no-further-input-required.html",
-        "cover_path": null,
+        "cover_path": "/assets/projects/no-further-input-required/inclusion-landscape.webp",
         "legacy_ids": [],
         "source_docs": []
       },
-      "media_review": "no approved local cover path; curatorial gallery is public, copying source media still requires credit/license review",
+      "media_review": "Owner supplied two original exhibition photographs for portfolio use; watermarks retained; photographer and wider redistribution rights not independently verified.",
       "credit_review": "individual_role_requires_original_credit_or_artist_confirmed_internal_document",
       "priority": "P2-source-discovery",
-      "next_action": "link approved official gallery images from curatorial source, preserve author/copyright and correct reported final length vs old drafts"
+      "next_action": "Verify actual browser display, captions and publication; preserve source credits and clarify individual photographer if available."
     },
     {
       "project_id": "drop-flow",

@@ -13,10 +13,10 @@
     a{color:inherit;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.28)}
     a:hover{border-color:#fff}
     main{width:min(1180px,calc(100% - 40px));margin:0 auto}
-    .top{min-height:78vh;display:flex;flex-direction:column;justify-content:space-between;padding:28px 0 54px;border-bottom:1px solid #292929}
+    .top{min-height:auto;gap:24px;display:flex;flex-direction:column;justify-content:space-between;padding:28px 0 24px;border-bottom:1px solid #292929}
     .nav{display:flex;justify-content:space-between;gap:24px;font-size:12px;letter-spacing:.04em;color:#9d9d98}
-    h1{font-size:clamp(48px,9vw,138px);line-height:.88;letter-spacing:-.055em;font-weight:500;margin:0;max-width:1120px}
-    h1 span{display:block;color:#858580;font-size:.36em;line-height:1.1;letter-spacing:-.02em;margin-top:22px}
+    h1{font-size:clamp(32px,4vw,44px);line-height:1.25;letter-spacing:-.02em;font-weight:500;margin:0;max-width:1120px}
+    h1 span{display:block;color:#858580;font-size:.55em;line-height:1.4;letter-spacing:0;margin-top:10px}
     .meta{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:13px;color:#b4b4ae}
     .content{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(240px,.55fr);gap:8vw;padding:72px 0 96px}
     .copy{font-size:clamp(19px,2vw,28px);line-height:1.55;letter-spacing:-.015em}
@@ -28,9 +28,11 @@
     .side p{margin:0}
     .archive a{display:block;width:max-content;max-width:100%;margin:8px 0}
     .documentation{border-top:1px solid #292929;padding:45px 0 68px}.documentation h2{font-size:12px;font-weight:500;letter-spacing:.09em;color:#a6a6a0;text-transform:uppercase;margin:0 0 18px}.documentation p{font-size:13px;line-height:1.72;color:#aaa9a3;max-width:780px}.documentation figure{margin:25px 0 12px}.documentation img{display:block;width:100%;height:auto;object-fit:contain;border:1px solid #292929}.documentation figcaption{font-size:11px;color:#898b85;margin-top:10px}.documentation .doclinks{display:flex;flex-wrap:wrap;gap:18px;margin-top:20px}.documentation .doclinks a{font-size:13px;max-width:100%}footer{padding:22px 0 34px;border-top:1px solid #292929;display:flex;justify-content:space-between;gap:24px;font-size:11px;color:#6e6e69}
+    .exhibition{padding:28px 0 44px;border-bottom:1px solid #292929}.exhibition h2{font-size:18px;font-weight:500;margin:0 0 18px}.exhibition-grid{display:grid;grid-template-columns:2fr 1fr;gap:18px;align-items:start}.exhibition figure{margin:0;min-width:0}.exhibition img{display:block;width:100%;height:auto;object-fit:contain}.exhibition figcaption,.exhibition .source{font-size:13px;color:#aaa9a3;line-height:1.6;margin:10px 0 0}.exhibition a{border:0}
     @media(max-width:760px){
+      .exhibition-grid{grid-template-columns:1fr;gap:24px}
       main{width:min(100% - 28px,1180px)}
-      .top{min-height:68vh;padding-top:20px}
+      .top{min-height:auto;padding-top:20px}
       .nav{font-size:11px}
       .content{grid-template-columns:1fr;gap:56px;padding:52px 0 72px}
       .copy{font-size:19px}
@@ -46,6 +48,15 @@
     <div class="meta">
       <span>2026</span><span>Single-channel moving image</span><span>approx. 90 sec</span><span>16:9 / loop</span>
     </div>
+  </section>
+
+  <section class="exhibition" aria-label="Inclusion exhibition documentation">
+    <h2>2026 Inclusion / 外滩大会展览现场</h2>
+    <div class="exhibition-grid">
+      <figure><a href="/assets/projects/no-further-input-required/inclusion-landscape.webp"><img src="/assets/projects/no-further-input-required/inclusion-landscape.webp" alt="《无需进一步输入》在外滩大会的真实展览现场横版照片" width="1080" height="720"></a><figcaption>Installation view / 展台与影像</figcaption></figure>
+      <figure><a href="/assets/projects/no-further-input-required/inclusion-portrait.webp"><img src="/assets/projects/no-further-input-required/inclusion-portrait.webp" alt="《无需进一步输入》展台全景竖版照片" width="1080" height="1620" loading="lazy"></a><figcaption>Full installation / 展台全景</figcaption></figure>
+    </div>
+    <p class="source">艺术家提供的现场原图，保留 Inclusion 与分号C 水印。<a href="https://semicolonc.art/event/inclusion2026/no-further-input/" target="_blank" rel="noopener">策展资料 / Curatorial documentation ↗</a></p>
   </section>
 
   <section class="content">
@@ -75,7 +86,7 @@
   </section>
 
   <section class="documentation" aria-label="Artwork media and development documentation">
-    <h2>Exhibition / 展览呈现</h2>
+    <h2>Development archive / 研发记录</h2>
     <p>2026 外滩大会 AI 概念艺术展 · Inclusion。最终作品为约 90 秒的单通道循环影像，现场展览图像、双语作品说明与公开署名由策展方页面存档。</p>
     <div class="doclinks"><a href="https://semicolonc.art/event/inclusion2026/no-further-input/" rel="noopener" target="_blank">查看正式展览图像与说明 / View exhibition documentation ↗</a><a href="records/exhibitions-007-2026.html">展出记录 / CV record ↗</a></div>
     <figure>

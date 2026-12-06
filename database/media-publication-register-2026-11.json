@@ -485,6 +485,23 @@
       "media_role": "project_archive_image",
       "caption_zh": "2026 年 12 月 4 日 The Point Shanghai 现场演出视频 02:23 画面。",
       "caption_en": "Frame from the live performance excerpt at The Point Shanghai, 4 December 2026 (02:23)."
+    },
+    {
+      "asset_id": "cover-no-further-input-required",
+      "project_id": "no-further-input-required",
+      "url_or_path": "/assets/projects/no-further-input-required/inclusion-landscape.webp",
+      "origin": "public_repository_asset",
+      "bytes": 65002,
+      "git_blob_sha1": "9b9eacbb99f25032620ce122db712375d80e6416",
+      "credit_status": "artist supplied; original Inclusion and 分号C marks retained; individual photographer not confirmed",
+      "photographer_or_media_author": null,
+      "permission_status": "requires_review_before_external_redistribution",
+      "editorial_status": "owner supplied for portfolio; original bytes; visually verified exhibition documentation",
+      "verified_at": "2026-12-06",
+      "notes": "Portrait companion: /assets/projects/no-further-input-required/inclusion-portrait.webp; original 72216 bytes, Git blob 5fa6b377f576a3e92efeb0f4f4842793f0a866e2. Curatorial source https://semicolonc.art/event/inclusion2026/no-further-input/.",
+      "media_role": "exhibition_documentation",
+      "caption_zh": "2026 外滩大会 AI 概念艺术展，《无需进一步输入》现场展台（保留原图水印）。",
+      "caption_en": "2026 Inclusion AI Concept Art Exhibition — No Further Input Required, installation view (original watermarks retained)."
     }
   ],
   "withheld_assets": [
