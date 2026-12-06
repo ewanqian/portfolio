@@ -486,6 +486,22 @@
       "caption_zh": "《Reawakening》发行封面。",
       "caption_en": "Reawakening release artwork.",
       "sha256": "2d1a2a810e4340b8b27324cbfcfb9f6409cd8c4dbb5df44f23900e4e6c49771c"
+    },
+    {
+      "asset_id": "cover-microwaves-shanghai-2026",
+      "project_id": "microwaves-shanghai-2026",
+      "url_or_path": "/works/microwaves-shanghai-2026/media/cover-four-moons-720.webp",
+      "origin": "public_repository_asset",
+      "bytes": 28774,
+      "git_blob_sha1": "34c69f6a0a79a0db84feb4e0b22c62cdde992cb0",
+      "credit_status": "artist_selected_excerpt; individual recording credit unresolved",
+      "photographer_or_media_author": null,
+      "permission_status": "requires_review_before_external_redistribution",
+      "editorial_status": "existing artist-selected performance documentation",
+      "verified_at": "2026-12-06",
+      "media_role": "project_archive_image",
+      "caption_zh": "2026 年 12 月 4 日 The Point Shanghai 现场演出视频 02:23 画面。",
+      "caption_en": "Frame from the live performance excerpt at The Point Shanghai, 4 December 2026 (02:23)."
     }
   ]
 }

@@ -2,6 +2,16 @@
   "schema": "ewanqian.public-projects.v1",
   "projects": [
     {
+      "id": "microwaves-shanghai-2026",
+      "zh": "月球无需真实存在",
+      "en": "The Moon Need Not Be Real",
+      "year": "2026",
+      "category": "Live",
+      "url": "https://ewanqian.site/works/microwaves-shanghai-2026/index.html",
+      "image": "/works/microwaves-shanghai-2026/media/cover-four-moons-720.webp",
+      "variants": []
+    },
+    {
       "id": "no-further-input-required",
       "zh": "无需进一步输入",
       "en": "No Further Input Required",

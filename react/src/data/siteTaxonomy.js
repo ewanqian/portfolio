@@ -1,10 +1,12 @@
 export const homeMainlineWorkIds = [
-  'drop-flow',
-  'timer',
-  'titan',
-  'system-ersha-2026',
-  'digital-garden-visual-2025',
-  'china-ai-gala-2026'
+  "microwaves-shanghai-2026",
+  "no-further-input-required",
+  "drop-flow",
+  "timer",
+  "titan",
+  "system-ersha-2026",
+  "digital-garden-visual-2025",
+  "china-ai-gala-2026"
 ]
 export const homeGalleryWorkIds = []
 

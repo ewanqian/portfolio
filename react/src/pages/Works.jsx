@@ -6,19 +6,14 @@ import { getDisplayImage, getWorkTargetUrl } from '../data/siteDisplay'
 import { useLanguage } from '../i18n/LanguageContext.jsx'
 import { localizeWork } from '../i18n/content.js'
 
-const selectedIds = ['titan', 'drop-flow', 'timer', 'digital-garden-visual-2025']
+import { homeMainlineWorkIds } from '../data/siteTaxonomy'
+import WorkCover from '../components/content/WorkCover'
+
+const selectedIds = homeMainlineWorkIds
 
 // Public Work is an editorial index, not a dump of every version/event object.
 // Alternate versions and historical nodes remain available through Archive and project pages.
-const workIndexIds = [
-  // Four selected works appear above; do not repeat them in this index.
-  'natgeo-crystal-2026',
-  'china-ai-gala-2026',
-  'system-ersha-2026',
-  'mke-terminal',
-  'rain-singapore-visual-2026',
-  'yujiayun-45ping-visual-2025'
-]
+const workIndexIds = ['obs-symbiosis-2025','natgeo-crystal-2026','mke-terminal','rain-singapore-visual-2026','yujiayun-45ping-visual-2025']
 // Compatibility bridge until the next content build regenerates works.js from content/works/.
 // Source-of-truth records live in content/works/*.json.
 const recoveredRecords = [
@@ -101,9 +96,9 @@ function SelectedCard({ work, language, index }) {
   return (
     <article className="editorial-work-card">
       {target ? (
-        <a className="editorial-work-image" href={target}><img src={getDisplayImage(work)} alt={item.title} /></a>
+        <a className="editorial-work-image" href={target}><WorkCover editorial work={work} title={item.title} /></a>
       ) : (
-        <div className="editorial-work-image"><img src={getDisplayImage(work)} alt={item.title} /></div>
+        <div className="editorial-work-image"><WorkCover editorial work={work} title={item.title} /></div>
       )}
       <div className="editorial-work-copy">
         <div className="editorial-work-meta"><span>{String(index + 1).padStart(2, '0')}</span><span>{item.years}</span></div>
@@ -167,7 +162,7 @@ function Works() {
 
         <section className="editorial-work-section">
           <div className="container">
-            <div className="editorial-work-heading"><span>{isZh ? '代表作品' : 'Selected work'}</span><span>04</span></div>
+            <div className="editorial-work-heading"><span>{isZh ? '代表作品' : 'Selected work'}</span><span>{String(selected.length).padStart(2, '0')}</span></div>
             <div className="editorial-work-grid">
               {selected.map((work, index) => <SelectedCard key={work.id} work={work} language={language} index={index} />)}
             </div>

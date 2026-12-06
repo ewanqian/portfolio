@@ -23,7 +23,7 @@ function Header() {
     { id: 'atlas', label: language === 'en' ? 'Atlas' : '图谱', href: '/works/atlas.html' },
     { id: 'apps', label: language === 'en' ? 'Apps' : '应用', to: '/apps' },
     { id: 'workshops', label: language === 'en' ? 'Workshops' : '工作坊', to: '/workshops', activeOn: ['/workshops'] },
-    { id: 'about', label: language === 'en' ? 'About' : '关于', to: '/profile' }
+    { id: 'about', label: language === 'en' ? 'About' : '关于', to: '/', state: { scrollTo: 'about' } }
   ]
 
   return (
@@ -64,7 +64,7 @@ function Header() {
         </div>
         <nav className={`nav ${menuOpen ? 'open' : ''}`} id="site-nav" aria-label="Primary">
           {routeNavItems.map((item) => {
-            const isActive = item.href ? false : item.activeOn
+            const isActive = item.href || item.id === 'about' ? false : item.activeOn
               ? item.activeOn.some((path) => location.pathname.startsWith(path))
               : location.pathname === item.to
 
@@ -74,6 +74,7 @@ function Header() {
               <Link
                 key={item.id}
                 to={item.to}
+                state={item.state}
                 className={`nav-link ${isActive ? 'active' : ''}`.trim()}
                 onClick={() => setMenuOpen(false)}
                 aria-current={isActive ? 'page' : undefined}

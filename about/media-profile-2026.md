@@ -1,55 +1,43 @@
 # Ewan Qian — Media Profile 2026
 
-> 2026 媒体、采访与公开介绍使用稿。
-> 本文件保存相对稳定、书面化的扩展介绍与讨论议题；更细的证据状态与待补事实见 Issue #21。
+## 简介 / Biography
 
-## 简要介绍
+钱誉文（Ewan Qian），独立媒体艺术家、现场视觉创作者，VIRTURA 创作团队联合发起人。创作涉及动态影像、现场视听、空间影像与生成系统。近期尝试以声音信号、程序规则和空间数据组织影像，并开发用于个人创作与演出的工具。
 
-1998 年出生的钱誉文（Ewan Qian）是媒体艺术家与现场视听表演者，也是创作团体 VIRTURA 的发起人与核心创作者之一。其创作从音乐、动态影像与现场视觉出发，逐渐延伸至沉浸式影像、实时系统、空间扫描、点云、生成艺术与数字空间。
+Ewan Qian is an independent media artist, live visual performer and co-founder of VIRTURA. His work spans moving images, live audiovisual performance, spatial imagery and generative systems. Recent experiments use sound signals, computational rules and spatial data to compose images and develop tools for his own creative and performance practice.
 
-近年来，他与 RO、徐昊、KASHIWA Daisuke 等音乐人合作进行现场视听创作，并参与 UFO Terminal「加载…创作营」及后续展演。TIMER、Drop Flow 等系列曾在杭州国际电子音乐节、ChinaGraph、UFO Terminal 及首届中国（杭州）艺术与科技国际双年展呈现。
+## 2026 年作品与合作 / Works and collaborations
 
-## 作品方向与创作亮点
+2026 年，《无需进一步输入》在外滩大会 AI 概念艺术展呈现；12 月 4 日，钱誉文在 SiGNO MICROWAVES SERIES（The Point Shanghai）呈现《月球无需真实存在》的现场视觉，音乐为 Izel Yang 的《Towards Silence》。同年与 Leon Krykhtin、RÖ 合作 ENTROPY — ATMOSPHERIC ESCAPE，并与 Shukai / Mark、RÖ 开展 BPM Link Experiment。
 
-钱誉文的创作建立在长期的现场视听实践之上，持续处理声音、节奏、身体、影像与空间在真实环境中的关系。TIMER 从声音与时间结构展开；Drop Flow 进一步将影像拓展至环形屏幕、超宽幅影像、空间投影、动作捕捉与舞蹈等不同媒介条件，并在持续迭代中形成多个现场与空间版本。
+In 2026, No Further Input Required was presented at the Bund Summit AI Concept Art Exhibition. On 4 December, Qian presented the live visuals for The Moon Need Not Be Real at SiGNO MICROWAVES SERIES, The Point Shanghai, with music by Izel Yang (Towards Silence). Other collaborative practice includes ENTROPY — ATMOSPHERIC ESCAPE with Leon Krykhtin and RÖ, and BPM Link Experiment with Shukai / Mark and RÖ.
 
-2025 年，他与 KASHIWA Daisuke 在深圳 BO LIVE 完成《机械光合：TITAN 的全息声林》现场视觉，以长时段影像、纱幕、投影、雾化空间与立体视觉共同构成演出环境。Drop Flow 后续进入首届中国（杭州）艺术与科技国际双年展，双年展版本结合动作捕捉、舞蹈与球状视觉结构完成开幕式呈现，相关系列亦曾获得杭州国际电子音乐作曲比赛 C 组一等奖。
+《观察与共生》《形态的对话》由沈轩与钱誉文于 2025 年共同创作，2026 年继续展出。TIMER、Drop Flow 是早期团队合作系列，各项目按实际署名区分个人与团队职责。
 
-除音乐现场与展览影像外，他也持续进行现实空间的数字采样、空间扫描、点云与三维重建。在上海 SYSTEM 执导的纪录片项目中，他于郑州中国第二砂轮厂进行空间扫描与三维点云影像制作，将工业建筑现场转化为可重新组织和观看的数字材料。
+Observation and Symbiosis and Dialogue of Forms, co-created with Shen Xuan in 2025, were exhibited in 2026. TIMER and Drop Flow are earlier collective series; credits remain specific to each project and presentation.
 
-AI 已经较早进入其创作过程。自 2025 年起，他持续将 AI 用于交互网页、文本与游戏化原型，并延伸至工作坊、辅助编程、实时演出工程与创作工具开发。随着作品、代码、版本与文档逐步进入长期维护的数字环境，AI 也开始参与资料检索、原型开发与创作记录的整理。
+| 作品 / Work | 形式与署名 / Format and credits |
+|---|---|
+| [月球无需真实存在 / The Moon Need Not Be Real](https://ewanqian.site/works/microwaves-shanghai-2026/index.html) | 2026-12-04，SiGNO MICROWAVES SERIES，The Point Shanghai；Visual: Ewan Qian; Music: Izel Yang — Towards Silence; Curator: Doris; Agent: Codex. [Live excerpt](https://youtu.be/8OweyseJulI) |
+| [无需进一步输入 / No Further Input Required](https://ewanqian.site/works/no-further-input-required.html) | 2026，外滩大会 AI 概念艺术展；约 90 秒单通道循环影像 / Single-channel moving-image loop. [Exhibition documentation](https://semicolonc.art/event/inclusion2026/no-further-input/) |
+| [观察与共生 / Observation and Symbiosis](https://ewanqian.site/works/observation-and-symbiosis.html)、[形态的对话 / Dialogue of Forms](https://ewanqian.site/works/dialogue-of-forms.html) | 2025，沈轩 × 钱誉文；2026 年参展 / Co-created in 2025, exhibited in 2026. |
+| [BPM Link Experiment](../projects/bpm-link-experiment-2026.md) | Shukai / Mark、RÖ、钱誉文的实时控制实验 / Collaborative audiovisual-control experiment. |
+| [复苏 / Reawakening](https://ewanqian.site/music/reawakening/) | 2026，电子音乐单曲；编曲：钱誉文 / Electronic single, arranged by Ewan Qian. |
 
-由这些实践逐渐形成的一个核心问题是：当图像、程序和数字内容的制作能力被快速普及之后，创作者的差异会如何更多地体现在选择、判断、组织方式与长期形成的个人经验中；当作品、代码、版本和偏好能够被机器保存、读取和再次调用时，艺术家的边界又会如何变化。
+## 作品制作与研究 / Practice and research
 
-## 2026 AI 讨论议题
+《无需进一步输入》以生成影像讨论外部操作减少后，先前的选择如何继续影响系统。《月球无需真实存在》以月面、月壳与月相组织现场影像。BPM Link Experiment 则将音乐端的节奏信号直接接入实时视觉系统。空间输入、可表演音乐与自主生成机制仍处于持续实验阶段。
 
-### 总议题
+No Further Input Required considers how earlier choices remain in a system as direct input decreases. The Moon Need Not Be Real composes live visuals from lunar terrain, shell fractures and phases. BPM Link Experiment connects musical timing signals to visual control. Spatial input, performable music and autonomous generation remain ongoing experiments.
 
-**人工智能时代，艺术家的创作边界与外部记忆。**
+## 合作制作与工作坊 / Production and workshops
 
-### 五个讨论方向
+2025 年为 KASHIWA Daisuke 深圳 BO LIVE 演出制作现场视觉；2026 年参与 SYSTEM 二砂建筑空间扫描、点云处理与三维重建。2026 年的公开工作坊包括 MANA《极简输入：构建视听系统》及 The Point《舞台复刻》。具体职责见各项目档案。
 
-1. **AI 降低制作门槛之后，艺术家的差异在哪里？** 当“做出来”越来越容易，选择、判断、审美与长期经验的重要性如何变化。
-2. **从使用软件到设计自己的创作环境。** 工具、代码、资料、版本管理、AI 与工作习惯开始共同构成创作的一部分。
-3. **当机器成为外部记忆。** 过去的作品、版本、文档与偏好被长期保存后，会怎样反过来影响新的创作选择。
-4. **AI 如何从内容生成进入创作流程。** AI 在实践中同时参与文本与视觉原型、辅助编程、实时系统、项目整理与工具开发，而不局限于生成图像。
-5. **当系统看起来不再需要持续输入，人还留下了什么？** 这一问题与 2026 新作《无需进一步输入 / No Further Input Required》直接相关。
+In 2025 Qian contributed live visuals for KASHIWA Daisuke at BO LIVE Shenzhen; in 2026 he participated in architectural capture, point-cloud processing and reconstruction for SYSTEM / ERSHA. Public workshops in 2026 include Minimal Input: Building an Audiovisual System at MANA and Stage Replica at The Point.
 
-## 与《无需进一步输入》的连接
+## Links
 
-《无需进一步输入 / No Further Input Required》关注一套系统在逐步吸收人的输入、修正与偏好之后，看起来能够自行运行的状态。作品进一步追问：当人的持续操作停止以后，此前形成的判断是否仍以参数、规则、权重与历史痕迹的形式继续存在于系统内部。
+[Portfolio](https://ewanqian.site/) · [VIRTURA](https://virtura.space/) · [CV](https://ewanqian.site/works/cv.html)
 
-媒体表达中优先使用“人的判断如何被保存和继续影响系统”这一通俗表述，无需把 Human-in-the-loop / Human-out-of-the-loop 作为主要标题。
-
-## 编辑说明
-
-- Bio 优先写作品、合作、场合、媒介与公开成果。
-- AI 是已经持续发展的实践线，不应表述为 2026 才突然加入的方向。
-- 《新媒体艺术家模拟器》可作为较早 AI 网页 / 文本 / 游戏化实践的项目证据，但不需要在每一版媒体简介中突出。
-- SYSTEM / 中国第二砂轮厂作为空间扫描与纪录片实践的近期案例出现，不作为个人代表作中心。
-- RO、徐昊、SYSTEM 纪录片、Drop Flow 动作捕捉版本等更精确 credits 仍需按 Issue #21 补充 source-of-truth。
-
-## Related
-
-- [`public-positioning.md`](./public-positioning.md)
-- [Issue #21 — 2026-08 艺术家简介、创作方向与 AI 采访议题](https://github.com/ewanqian/portfolio/issues/21)
+[August 2026 interview topics and historical positioning](https://github.com/ewanqian/portfolio/issues/21)

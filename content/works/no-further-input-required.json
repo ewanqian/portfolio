@@ -1,0 +1,37 @@
+{
+  "id": "no-further-input-required",
+  "title": "无需进一步输入",
+  "titleEn": "No Further Input Required",
+  "subtitle": "单通道生成影像",
+  "subtitleEn": "Single-channel generative moving image",
+  "years": "2026",
+  "type": "exhibition",
+  "summary": "外滩大会 AI 概念艺术展呈现的约 90 秒单通道循环影像。作品关注外部输入减少后，先前的选择如何继续影响系统。",
+  "summaryEn": "A single-channel loop of approximately 90 seconds presented at the Bund Summit AI Concept Art Exhibition. The work considers how earlier choices continue to affect a system after external input is reduced.",
+  "practiceLine": "temporal-structure",
+  "tags": [
+    "generative moving image",
+    "exhibition"
+  ],
+  "image": null,
+  "coverMode": "title",
+  "showOnHome": true,
+  "lifecycle": "public_ready",
+  "relatedNodes": [],
+  "relatedWritings": [],
+  "sourceDocs": [
+    "projects/no-further-input-required-2026.md",
+    "https://semicolonc.art/event/inclusion2026/no-further-input/"
+  ],
+  "links": [
+    {
+      "text": "作品 / Work",
+      "url": "/works/no-further-input-required.html"
+    },
+    {
+      "text": "策展资料 / Exhibition documentation",
+      "url": "https://semicolonc.art/event/inclusion2026/no-further-input/"
+    }
+  ],
+  "priority": 1
+}

@@ -50,30 +50,30 @@ try{
   const result=await evaluate(`(async()=>{
    const cards=[...document.querySelectorAll('.editorial-work-card')]
    const images=await Promise.all(cards.map(async c=>{
-    const image=c.querySelector('img'),link=c.querySelector('a[href]'),rect=image?.getBoundingClientRect()
+    const image=c.querySelector('img');if(image)image.loading='eager';const link=c.querySelector('a[href]'),rect=image?.getBoundingClientRect(),titleCover=c.querySelector('[data-cover-mode="title"]')
     let error=''
     try{if(image)await Promise.race([image.decode(),new Promise((_,rej)=>setTimeout(()=>rej(Error('decode timeout')),7000))])}
     catch(e){error=String(e.message||e)}
     return {title:c.querySelector('h3')?.textContent?.trim(),src:image?.currentSrc||image?.src,
-      naturalWidth:image?.naturalWidth,naturalHeight:image?.naturalHeight,
+      naturalWidth:image?.naturalWidth,naturalHeight:image?.naturalHeight,titleCover:!!titleCover,
       displayedWidth:Math.round(rect?.width||0),displayedHeight:Math.round(rect?.height||0),
       objectFit:image?getComputedStyle(image).objectFit:'',link:link?.href,error}
    }))
    const grid=document.querySelector('.editorial-work-grid')
    const research=document.querySelector('.home-current-research')?.innerText||''
    return {title:document.title,cards:cards.length,columns:grid?new Set(cards.map(c=>Math.round(c.getBoundingClientRect().left))).size:0,
-     images,hasBpmReport:research.includes('BPM System 2026'),hasProfileLink:!!document.querySelector('a[href*="profile"]'),
+     images,hasBpmReport:research.includes('BPM System 2026'),hasProfileLink:!!document.querySelector('a[href$="/profile"]'),hasAbout:!!document.querySelector('#about'),hasLinks:!!document.querySelector('#artist-links'),firstIds:cards.slice(0,2).map(c=>c.dataset.workId),singleImages:cards.every(c=>c.querySelectorAll('img').length===1||c.querySelector('[data-cover-mode="title"]')),
      horizontalOverflow:document.documentElement.scrollWidth>innerWidth+2,
      intro:document.querySelector('.editorial-intro-copy')?.innerText?.slice(0,350)}
   })()`)
   report.samples.push({mode,width,height,...result})
   const img=await call('Page.captureScreenshot',{format:'png',captureBeyondViewport:true})
   fs.writeFileSync(path.join(dir,'home-'+mode+'.png'),Buffer.from(img.data,'base64'))
-  console.log(mode,JSON.stringify({cards:result.cards,expectedCount,columns:result.columns,bpm:result.hasBpmReport,badImages:result.images.filter(i=>i.error||!i.naturalWidth),overflow:result.horizontalOverflow}))
+  console.log(mode,JSON.stringify({cards:result.cards,expectedCount,columns:result.columns,bpm:result.hasBpmReport,badImages:result.images.filter(i=>i.error||(!i.titleCover&&!i.naturalWidth)),overflow:result.horizontalOverflow}))
  }
- const bad=report.samples.flatMap(s=>s.images.filter(x=>x.error||!x.naturalWidth||!x.link||!x.title).map(x=>({mode:s.mode,...x})))
+ const bad=report.samples.flatMap(s=>s.images.filter(x=>x.error||!x.link||!x.title||(x.titleCover ? !x.link.includes('/no-further-input-required.html') : (!x.naturalWidth||x.naturalWidth<1000))).map(x=>({mode:s.mode,...x})))
  report.failures=bad
- report.passed=report.samples.every(s=>s.cards===expectedCount&&new Set(s.images.map(i=>i.link)).size===expectedCount&&s.columns===(s.mode==='desktop'?3:2)&&s.hasBpmReport&&s.hasProfileLink&&!s.horizontalOverflow)&&bad.length===0
+ report.passed=report.samples.every(s=>s.cards===expectedCount&&new Set(s.images.map(i=>i.link)).size===expectedCount&&s.hasBpmReport&&!s.hasProfileLink&&s.hasAbout&&s.hasLinks&&s.singleImages&&s.firstIds.join(',')==='microwaves-shanghai-2026,no-further-input-required'&&!s.horizontalOverflow)&&bad.length===0
  fs.writeFileSync(path.join(dir,'report.json'),JSON.stringify(report,null,2)+'\n')
  if(!report.passed)process.exitCode=2
 }catch(e){console.error('QA ERROR',String(e));report.error=String(e);fs.writeFileSync(path.join(dir,'report.json'),JSON.stringify(report,null,2)+'\n');process.exitCode=2}

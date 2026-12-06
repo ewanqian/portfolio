@@ -90,7 +90,7 @@
   },
   "project_registry_status": {
     "snapshot_date": "2026-11-17",
-    "root_or_presentation_entries": 51,
+    "root_or_presentation_entries": 52,
     "previous_baseline": 49,
     "added": "dialogue-of-forms-2025",
     "reason": "Digital Tundra is an exhibition presenting two separate coauthored works; it is not a second title for Observation and Symbiosis.",
@@ -99,11 +99,13 @@
       "/works/dialogue-of-forms.html"
     ],
     "exhibition_page": "/works/digital-tundra.html",
-    "permanent_record_pages": 50,
+    "permanent_record_pages": 52,
     "cv_record_pages": 61,
     "cv_parent_backlinks": 24,
-    "sitemap_public_urls": 128,
-    "as_of": "2026-11-07"
+    "sitemap_public_urls": 177,
+    "as_of": "2026-12-06",
+    "latest_added": "microwaves-shanghai-2026",
+    "latest_note": "December project registry refreshed; published November CV selection and PDF hashes unchanged. New CV intake recorded separately until regenerated and validated."
   },
   "publication_pipeline": {
     "archive": "scripts/build-project-record-pages.mjs",

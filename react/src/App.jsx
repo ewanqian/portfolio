@@ -1,5 +1,5 @@
 import { useEffect } from 'react'
-import { Routes, Route, useLocation } from 'react-router-dom'
+import { Routes, Route, Navigate, useLocation } from 'react-router-dom'
 import Home from './pages/Home.jsx'
 import Writing from './pages/Writing.jsx'
 import WritingDetail from './pages/WritingDetail.jsx'
@@ -7,7 +7,6 @@ import Production from './pages/Production.jsx'
 import Archive from './pages/Archive.jsx'
 import GaussianScenes from './pages/GaussianScenes.jsx'
 import Works from './pages/Works.jsx'
-import Profile from './pages/Profile.jsx'
 import CV from './pages/CV.jsx'
 import Workshops from './pages/Workshops.jsx'
 import WorkshopSeries from './pages/WorkshopSeries.jsx'
@@ -27,6 +26,7 @@ import './styles/global.css'
 import './styles/home-system.css'
 import './styles/navigation-adjustments.css'
 import './styles/editorial-home.css'
+import './styles/editorial-2026-dec.css'
 
 const STATIC_WORK_SLUGS = {
   'drop-flow': true, 'timer': true, 'titan': true, 'kashiwa': true,
@@ -58,7 +58,7 @@ function App() {
   return <MotionSystem routeKey={key}><Routes>
     <Route path="/" element={<Home />} />
     <Route path="/works" element={<Works />} />
-    <Route path="/profile" element={<Profile />} />
+    <Route path="/profile" element={<Navigate to="/" replace state={{ scrollTo: 'about' }} />} />
     <Route path="/cv" element={<CV />} />
     <Route path="/workshops" element={<Workshops />} />
     <Route path="/workshops/:slug" element={<WorkshopSeries />} />

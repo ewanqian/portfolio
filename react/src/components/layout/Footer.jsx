@@ -20,7 +20,7 @@ function Footer() {
           <a href="/works/cabinet.html">{isZh ? '收藏室' : 'Cabinet'}</a>
           <a href="/works/timeline.html">{isZh ? '时间线' : 'Timeline'}</a>
           <Link to="/writing">{isZh ? '写作' : 'Writing'}</Link>
-          <a href="https://github.com/ewanqian" target="_blank" rel="noreferrer">GitHub</a>
+          <Link to="/" state={{ scrollTo: 'artist-links' }}>{isZh ? '公开平台' : 'Links'}</Link>
         </nav>
       </div>
     </footer>

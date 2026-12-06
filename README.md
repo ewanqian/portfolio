@@ -1,8 +1,20 @@
 # 钱誉文 / Ewan Qian
 
-**Media Artist · Spatial Image Creator · Live Visual Producer**
+**Independent Media Artist / Live Visual Performer / Co-founder of VIRTURA**
 
-这是 Ewan Qian 的个人 Portfolio、作品档案与长期知识入口。
+钱誉文（Ewan Qian），独立媒体艺术家、现场视觉创作者，VIRTURA 创作团队联合发起人。创作涉及动态影像、现场视听、空间影像与生成系统。近期尝试以声音信号、程序规则和空间数据组织影像，并开发用于个人创作与演出的工具。
+
+[个人官网](https://ewanqian.site/) · [VIRTURA](https://virtura.space/) · [个人简介](./about/public-positioning.md)
+
+## 2026 近期作品
+
+- [月球无需真实存在](https://ewanqian.site/works/microwaves-shanghai-2026/index.html) — 现场视觉，音乐：Izel Yang。
+- [无需进一步输入](https://ewanqian.site/works/no-further-input-required.html) — 外滩大会 AI 概念艺术展。
+- [观察与共生](https://ewanqian.site/works/observation-and-symbiosis.html) — 沈轩 × 钱誉文，2025 创作、2026 展出。
+- [BPM Link Experiment](./projects/bpm-link-experiment-2026.md) — 合作实时控制实验。
+- [复苏 / Reawakening](https://ewanqian.site/music/reawakening/) — 电子音乐单曲。
+
+这是个人作品集、代码与创作档案。
 
 当前实践主要沿四条线持续发展：
 
@@ -45,7 +57,7 @@
 
 ---
 
-## Core Practice Lines
+## Earlier works and collaborations / 早期作品与合作
 
 ### TIMER / 控时者
 

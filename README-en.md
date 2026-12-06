@@ -2,7 +2,17 @@
 
 [中文](./README.md) | English
 
-This repository is Ewan Qian's personal portfolio, archive entry point, and structured knowledge layer.
+Ewan Qian is an independent media artist, live visual performer and co-founder of VIRTURA. His work spans moving images, live audiovisual performance, spatial imagery and generative systems. Recent experiments use sound signals, computational rules and spatial data to compose images and develop tools for his own creative and performance practice.
+
+[Portfolio](https://ewanqian.site/) · [VIRTURA](https://virtura.space/) · [Biography](./about/public-positioning.md)
+
+## Recent works (2026)
+
+- [The Moon Need Not Be Real](https://ewanqian.site/works/microwaves-shanghai-2026/index.html) — live visuals; music by Izel Yang.
+- [No Further Input Required](https://ewanqian.site/works/no-further-input-required.html) — Bund Summit AI Concept Art Exhibition.
+- [Observation and Symbiosis](https://ewanqian.site/works/observation-and-symbiosis.html) — co-created with Shen Xuan in 2025, exhibited in 2026.
+- [BPM Link Experiment](./projects/bpm-link-experiment-2026.md) — collaborative real-time control experiment.
+- [Reawakening](https://ewanqian.site/music/reawakening/) — electronic single.
 
 Current practice is organized across four lines:
 
@@ -26,7 +36,7 @@ Current practice is organized across four lines:
 - [Media Index JSON](./public/data/ewan-media-index.json)
 - [Agent API Rules](./docs/encyclopedia/api/README.md)
 
-## Core Practice Lines
+## Earlier works and collaborations
 
 ### TIMER
 

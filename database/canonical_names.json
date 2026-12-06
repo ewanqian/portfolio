@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-17",
+  "updatedAt": "2026-12-06",
   "purpose": "Canonical public/CV naming overrides for project series and presentation records. Internal ids remain stable.",
   "projects": {
     "drop-flow": {
@@ -25,6 +25,14 @@
     "reawakening-2026": {
       "publicTitleZh": "Reawakening / 复苏",
       "publicTitleEn": "Reawakening"
+    },
+    "microwaves-shanghai-2026": {
+      "publicTitleZh": "月球无需真实存在",
+      "publicTitleEn": "The Moon Need Not Be Real"
+    },
+    "no-further-input-required": {
+      "publicTitleZh": "无需进一步输入",
+      "publicTitleEn": "No Further Input Required"
     }
   },
   "rules": [

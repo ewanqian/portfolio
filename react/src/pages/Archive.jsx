@@ -4,6 +4,7 @@ import Header from '../components/layout/Header'
 import Footer from '../components/layout/Footer'
 import works from '../data/generated/works'
 import nodes from '../data/generated/nodes'
+import WorkCover from '../components/content/WorkCover'
 import { getDisplayImage, getNodeTargetUrl, getWorkTargetUrl, sortNodesForArchive, sortWorksForArchive } from '../data/siteDisplay'
 import { productionWorkIds } from '../data/siteTaxonomy'
 import { useLanguage } from '../i18n/LanguageContext.jsx'
@@ -51,7 +52,7 @@ const Archive = () => {
         title: localizedWork.title,
         role: localizedWork.type,
         context: localizedWork.summary,
-        image: getDisplayImage(work),
+        image: work.coverMode === 'title' ? null : getDisplayImage(work),
         url: getWorkTargetUrl(work)
       }
     }),
@@ -119,7 +120,7 @@ const Archive = () => {
                 return (
                   <article key={work.id} className="archive-item">
                     <div className="archive-item-image">
-                      <img src={getDisplayImage(work)} alt={localizedWork.title} loading="lazy" />
+                      <WorkCover work={work} title={localizedWork.title} lazy />
                     </div>
                     <div className="archive-item-content">
                       <h3>{localizedWork.title}</h3>
@@ -164,7 +165,7 @@ const Archive = () => {
                 return (
                   <article key={work.id} className="archive-item">
                     <div className="archive-item-image">
-                      <img src={getDisplayImage(work)} alt={localizedWork.title} />
+                      <WorkCover work={work} title={localizedWork.title} />
                     </div>
                     <div className="archive-item-content">
                       <h3>{localizedWork.title}</h3>

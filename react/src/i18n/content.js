@@ -409,6 +409,7 @@ function localizeRecord(record, language, dictionary) {
 }
 
 export function localizeWork(work, language) {
+  if (language === 'en' && work.titleEn) return { ...work, title: work.titleEn, subtitle: work.subtitleEn || work.subtitle, summary: work.summaryEn || work.summary }
   return localizeRecord(work, language, workTranslations)
 }
 

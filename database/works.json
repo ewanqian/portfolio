@@ -948,5 +948,74 @@
         "role": "Arrangement"
       }
     ]
+  },
+  {
+    "id": "microwaves-shanghai-2026",
+    "name": "月球无需真实存在 / The Moon Need Not Be Real",
+    "slug": "microwaves-shanghai-2026",
+    "year": 2026,
+    "month": 12,
+    "type": "live",
+    "category": "audiovisual-collaborations",
+    "role": "现场视觉",
+    "practiceLine": "Audiovisual Collaborations",
+    "location": "Shanghai",
+    "status": "done",
+    "featured": true,
+    "description": "2026 年 12 月 4 日，SiGNO MICROWAVES SERIES，The Point Shanghai。视觉：钱誉文；音乐：Izel Yang《Towards Silence》；策展：Doris。",
+    "collaboratorIds": [
+      "ewan-qian"
+    ],
+    "venueId": null,
+    "relatedNodeIds": [],
+    "awards": [],
+    "sourceDocs": [
+      "projects/microwaves-shanghai-2026.md"
+    ],
+    "filePath": "projects/microwaves-shanghai-2026.md",
+    "credits": [
+      {
+        "name": "Ewan Qian",
+        "role": "Live visuals"
+      },
+      {
+        "name": "Izel Yang",
+        "role": "Music — Towards Silence"
+      },
+      {
+        "name": "Doris",
+        "role": "Curator"
+      },
+      {
+        "name": "Codex",
+        "role": "Agent"
+      },
+      {
+        "name": "SiGNO",
+        "role": "Presented by"
+      }
+    ]
+  },
+  {
+    "id": "no-further-input-required",
+    "name": "无需进一步输入 / No Further Input Required",
+    "slug": "no-further-input-required",
+    "year": 2026,
+    "type": "exhibition",
+    "category": "generative moving image",
+    "role": "作者",
+    "status": "done",
+    "featured": true,
+    "description": "2026 外滩大会 AI 概念艺术展，约 90 秒单通道循环影像；后续生成系统原型另行归档。",
+    "collaboratorIds": [
+      "ewan-qian"
+    ],
+    "relatedNodeIds": [],
+    "awards": [],
+    "sourceDocs": [
+      "projects/no-further-input-required-2026.md",
+      "https://semicolonc.art/event/inclusion2026/no-further-input/"
+    ],
+    "filePath": "projects/no-further-input-required-2026.md"
   }
 ]

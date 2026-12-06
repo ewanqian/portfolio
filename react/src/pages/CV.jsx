@@ -41,13 +41,14 @@ export default function CV() {
             </div>
           </div>
           <h1>{isZh ? '钱誉文' : 'Ewan Qian'}<span>{isZh ? 'Ewan Qian / 履历' : '钱誉文 / CV'}</span></h1>
-          <p className="cv-screen-lead">{isZh ? '媒体艺术家，常驻上海。创作围绕实时视听、空间影像与交互系统展开。' : 'A Shanghai-based media artist working across realtime audiovisual performance, spatial imagery and interactive systems.'}</p>
+          <p className="cv-screen-lead">{isZh ? '独立媒体艺术家、现场视觉创作者，VIRTURA 联合发起人。' : 'Independent media artist, live visual performer and co-founder of VIRTURA.'}</p>
           <div className="cv-screen-downloads">
             <a className="button primary" href={pdfUrl('ZH')} target="_blank" rel="noopener noreferrer">{isZh ? '中文 PDF' : 'Chinese PDF'} ↗</a>
             <a className="button" href={pdfUrl('EN')} target="_blank" rel="noopener noreferrer">English PDF ↗</a>
-            <Link className="button" to="/profile">{isZh ? '个人介绍' : 'Artist profile'}</Link>
+            <Link className="button" to="/" state={{ scrollTo: 'about' }}>{isZh ? '关于' : 'About'}</Link>
           </div>
-          <p className="cv-release">{isZh ? '中英文 PDF · 各三页' : 'Chinese & English PDFs · Three pages each'}</p>
+          <p className="cv-release">{isZh ? '中英文 PDF · 2026 年 11 月版 · 各三页' : 'Chinese & English PDFs · November 2026 edition · Three pages each'}</p>
+          <p><a href="/works/microwaves-shanghai-2026/index.html">{isZh ? '2026.12.04 · SiGNO MICROWAVES SERIES · 月球无需真实存在' : '2026.12.04 · SiGNO MICROWAVES SERIES · The Moon Need Not Be Real'} ↗</a></p>
         </div>
         <figure className="cv-screen-portrait"><img src={`${base}/assets/profile/ewan-portrait-formal.webp`} alt="Ewan Qian / 钱誉文" /></figure>
       </section>
