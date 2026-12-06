@@ -1,5 +1,9 @@
 # Portfolio Agent Rules
 
+## Site visual review (2026-12-06)
+Before UI/typography/layout changes read `docs/portfolio-maintenance-os/SITE-DESIGN-STANDARD.md` and `SITE-REVIEW-QUEUE.md`. Use the existing PM and one scoped finding at a time. Preserve all facts, credits, article text, artworks and old URLs. For each changed public page attach actual pinned before/after browser screenshots of the same route, language and viewport, computed style/image diagnostics, CI and post-deploy status. No screenshot = no visual acceptance; CI screenshot creation is not proof of aesthetic quality. Use `scripts/qa-site-evidence.mjs` and the Site review workflow, keep failures and explicitly note missing coverage. Update the queue and START-HERE. Do not merge a visual change based only on build success.
+
+
 ## Session resume and checkpoint
 For “继续”, “有什么能做的”, progress/status requests or a fresh session, read [START-HERE.md](START-HERE.md) first. It is the maintenance checkpoint and task queue, not a factual database. Check newer commits and related open PRs before continuing. Follow its startup and save protocol, update task/checkpoint state after meaningful work, and verify the committed result by reading it back. Never leave the only record of unfinished work in chat. Existing factual, privacy and publication gates below still apply.
 

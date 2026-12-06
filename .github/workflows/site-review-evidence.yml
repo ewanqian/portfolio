@@ -1,0 +1,120 @@
+name: Site review — screenshot evidence
+on:
+  pull_request:
+    branches: [main]
+    paths: ['react/**', 'works/**', 'content/**', 'music/**', 'workshops/**', 'scripts/qa-site-evidence.mjs', '.github/workflows/site-review-evidence.yml', 'docs/portfolio-maintenance-os/SITE-*.md']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: site-review-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+jobs:
+  baseline:
+    if: github.event_name == 'workflow_dispatch' || startsWith(github.head_ref, 'audit/site-standard-')
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {scope: core, shard: 0, shards: 3}
+          - {scope: core, shard: 1, shards: 3}
+          - {scope: core, shard: 2, shards: 3}
+          - {scope: archive, shard: 0, shards: 6}
+          - {scope: archive, shard: 1, shards: 6}
+          - {scope: archive, shard: 2, shards: 6}
+          - {scope: archive, shard: 3, shards: 6}
+          - {scope: archive, shard: 4, shards: 6}
+          - {scope: archive, shard: 5, shards: 6}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install screenshot browser
+        run: |
+          npm install --prefix /tmp/portfolio-browser --no-save --package-lock=false playwright@1.64.1
+          /tmp/portfolio-browser/node_modules/.bin/playwright install --with-deps chromium
+          sudo apt-get install -y -qq fonts-noto-cjk
+      - name: Capture actual production pages
+        env:
+          QA_PLAYWRIGHT: /tmp/portfolio-browser/node_modules/playwright/index.mjs
+          QA_ORIGIN: https://ewanqian.site
+          QA_LABEL: live-baseline
+          QA_SCOPE: ${{ matrix.scope }}
+          QA_SHARD: ${{ matrix.shard }}
+          QA_SHARDS: ${{ matrix.shards }}
+        run: node scripts/qa-site-evidence.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: site-baseline-${{ matrix.scope }}-${{ matrix.shard }}
+          path: reports/site-review-evidence/
+          if-no-files-found: warn
+          retention-days: 90
+  compare:
+    if: github.event_name == 'pull_request' && !startsWith(github.head_ref, 'audit/site-standard-')
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install browser
+        run: |
+          npm install --prefix /tmp/portfolio-browser --no-save --package-lock=false playwright@1.64.1
+          /tmp/portfolio-browser/node_modules/.bin/playwright install --with-deps chromium
+          sudo apt-get install -y -qq fonts-noto-cjk
+      - name: Build pinned before and after revisions
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: |
+          git fetch --depth=1 origin "$BASE_SHA"
+          git worktree add --detach /tmp/portfolio-before "$BASE_SHA"
+          npm ci
+          npm ci --prefix react
+          npm run build --prefix react
+          cd /tmp/portfolio-before
+          npm ci
+          npm ci --prefix react
+          npm run build --prefix react
+      - name: Capture comparable views (base and candidate)
+        env:
+          QA_PLAYWRIGHT: /tmp/portfolio-browser/node_modules/playwright/index.mjs
+          QA_SCOPE: core
+          QA_SHARD: ${{ matrix.shard }}
+          QA_SHARDS: 3
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          set -euo pipefail
+          python3 -m http.server 4174 --bind 127.0.0.1 --directory /tmp/portfolio-before/react/dist >/tmp/site-before.log 2>&1 &
+          BEFORE=$!
+          python3 -m http.server 4175 --bind 127.0.0.1 --directory react/dist >/tmp/site-after.log 2>&1 &
+          AFTER=$!
+          trap 'kill "$BEFORE" "$AFTER" 2>/dev/null || true' EXIT
+          for i in $(seq 1 30); do
+            if curl --silent --fail http://127.0.0.1:4174/ >/dev/null && curl --silent --fail http://127.0.0.1:4175/ >/dev/null; then break; fi
+            sleep 1
+          done
+          set +e
+          QA_LABEL=before QA_SOURCE_SHA="$BASE_SHA" QA_ORIGIN=http://127.0.0.1:4174 node scripts/qa-site-evidence.mjs
+          B=$?
+          QA_LABEL=after QA_SOURCE_SHA="$HEAD_SHA" QA_ORIGIN=http://127.0.0.1:4175 node scripts/qa-site-evidence.mjs
+          A=$?
+          test "$B" -eq 0 && test "$A" -eq 0
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: site-before-after-${{ matrix.shard }}
+          path: reports/site-review-evidence/
+          if-no-files-found: warn
+          retention-days: 90

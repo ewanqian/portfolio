@@ -1,5 +1,12 @@
 # 从这里继续 / Portfolio Resume
 
+## 2026-12-06 · 全站设计标准与视觉审计
+
+- 专项 PM 继续沿用 Issue #93；本轮先做生产截图基线，不直接改写页面。见 [站点设计标准 R0.1](docs/portfolio-maintenance-os/SITE-DESIGN-STANDARD.md) 与 [问题队列](docs/portfolio-maintenance-os/SITE-REVIEW-QUEUE.md)。
+- R00：通过 Site review — screenshot evidence 工作流生成真实浏览器截图、URL清单、DOM/字体诊断；失败和未测明确记录。截图产物未完成前不得宣布视觉验收。
+- R01：Writing 列表与正文；R02：CV 屏幕；随后统一其他模板。每轮以相同 URL、语言、视口的修改前后截图验收，保留旧 URL 与事实数据。
+
+
 ## 2026-12-06 · 公开简介与近期作品更新
 
 - 首页、Profile、Works、CV 入口统一身份和 2026 年精选；新增公开平台链接单元。
