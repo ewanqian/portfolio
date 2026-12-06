@@ -50,12 +50,12 @@ try{
   const result=await evaluate(`(async()=>{
    const cards=[...document.querySelectorAll('.editorial-work-card')]
    const images=await Promise.all(cards.map(async c=>{
-    const image=c.querySelector('img'),link=c.querySelector('a[href]'),rect=image?.getBoundingClientRect()
+    const image=c.querySelector('img'),link=c.querySelector('a[href]'),rect=image?.getBoundingClientRect(),titleCover=c.querySelector('[data-cover-mode="title"]')
     let error=''
     try{if(image)await Promise.race([image.decode(),new Promise((_,rej)=>setTimeout(()=>rej(Error('decode timeout')),7000))])}
     catch(e){error=String(e.message||e)}
     return {title:c.querySelector('h3')?.textContent?.trim(),src:image?.currentSrc||image?.src,
-      naturalWidth:image?.naturalWidth,naturalHeight:image?.naturalHeight,
+      naturalWidth:image?.naturalWidth,naturalHeight:image?.naturalHeight,titleCover:!!titleCover,
       displayedWidth:Math.round(rect?.width||0),displayedHeight:Math.round(rect?.height||0),
       objectFit:image?getComputedStyle(image).objectFit:'',link:link?.href,error}
    }))
@@ -71,7 +71,7 @@ try{
   fs.writeFileSync(path.join(dir,'home-'+mode+'.png'),Buffer.from(img.data,'base64'))
   console.log(mode,JSON.stringify({cards:result.cards,expectedCount,columns:result.columns,bpm:result.hasBpmReport,badImages:result.images.filter(i=>i.error||!i.naturalWidth),overflow:result.horizontalOverflow}))
  }
- const bad=report.samples.flatMap(s=>s.images.filter(x=>x.error||!x.naturalWidth||!x.link||!x.title).map(x=>({mode:s.mode,...x})))
+ const bad=report.samples.flatMap(s=>s.images.filter(x=>x.error||!x.link||!x.title||(x.titleCover ? !x.link.includes('/no-further-input-required.html') : !x.naturalWidth)).map(x=>({mode:s.mode,...x})))
  report.failures=bad
  report.passed=report.samples.every(s=>s.cards===expectedCount&&new Set(s.images.map(i=>i.link)).size===expectedCount&&s.columns===(s.mode==='desktop'?3:2)&&s.hasBpmReport&&s.hasProfileLink&&!s.horizontalOverflow)&&bad.length===0
  fs.writeFileSync(path.join(dir,'report.json'),JSON.stringify(report,null,2)+'\n')

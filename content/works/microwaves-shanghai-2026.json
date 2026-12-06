@@ -1,0 +1,35 @@
+{
+  "id": "microwaves-shanghai-2026",
+  "title": "月球无需真实存在",
+  "titleEn": "The Moon Need Not Be Real",
+  "subtitle": "现场视觉：钱誉文 / 音乐：Izel Yang",
+  "subtitleEn": "Visuals: Ewan Qian / Music: Izel Yang",
+  "years": "2026",
+  "type": "live audiovisual performance",
+  "summary": "2026 年 12 月 4 日，SiGNO MICROWAVES SERIES，The Point Shanghai。以月面、月壳断裂与月相组织现场影像，音乐为 Izel Yang 的《Towards Silence》。",
+  "summaryEn": "Presented at SiGNO MICROWAVES SERIES, The Point Shanghai, on 4 December 2026. Lunar terrain, a fractured shell and lunar phases form the live visuals, with music by Izel Yang (Towards Silence).",
+  "practiceLine": "collaborative-performance",
+  "tags": [
+    "live visuals",
+    "moving image"
+  ],
+  "image": "/works/microwaves-shanghai-2026/media/cover-four-moons-720.webp",
+  "showOnHome": true,
+  "lifecycle": "public_ready",
+  "relatedNodes": [],
+  "relatedWritings": [],
+  "sourceDocs": [
+    "projects/microwaves-shanghai-2026.md"
+  ],
+  "links": [
+    {
+      "text": "作品 / Work",
+      "url": "https://ewanqian.site/works/microwaves-shanghai-2026/index.html"
+    },
+    {
+      "text": "现场精选 / Live excerpt",
+      "url": "https://youtu.be/8OweyseJulI"
+    }
+  ],
+  "priority": 0
+}

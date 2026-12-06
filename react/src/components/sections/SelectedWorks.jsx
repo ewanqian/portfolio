@@ -1,10 +1,13 @@
 import works from '../../data/generated/works'
-import { getDisplayImage, getWorkTargetUrl } from '../../data/siteDisplay'
+import { getWorkTargetUrl } from '../../data/siteDisplay'
 import { homeMainlineWorkIds, pickWorksByIds } from '../../data/siteTaxonomy'
 import { useLanguage } from '../../i18n/LanguageContext.jsx'
 import { localizeWork } from '../../i18n/content.js'
 
+import WorkCover from '../content/WorkCover'
+
 const projectNotes = {
+  'observe-symbiosis-exhibit-2025': { titleZh: '观察与共生', context: '2025–2026 · Exhibitions', contextZh: '2025–2026 · 展览', role: 'Shen Xuan × Ewan Qian', roleZh: '沈轩 × 钱誉文', summary: 'Collaborative generative imagery using terrain data; created in 2025 and exhibited again in 2026.', summaryZh: '以地貌数据与生成影像展开的合作作品，2025 年创作，2026 年继续展出。' },
   titan: {
     titleZh: '柏大辅《TITAN》',
     context: 'BO LIVE Shenzhen · 2025',
@@ -17,16 +20,16 @@ const projectNotes = {
   'drop-flow': {
     context: 'Hangzhou Biennale · 2024–2025',
     contextZh: '杭州艺术与科技国际双年展 · 2024–2025',
-    role: 'Media art / visual system',
-    roleZh: '媒体艺术 / 视觉系统',
+    role: 'VIRTURA collaborative work',
+    roleZh: 'VIRTURA 合作作品',
     summary: 'A long-form audiovisual series developed through realtime image, spatial migration, and public presentation. Its Hangzhou Biennale presentation placed the work in an immersive exhibition and performance context.',
     summaryZh: '持续发展的音画系列，以实时图像、空间迁移与公共呈现为主线。杭州双年展开幕式版本把《滴流》推进到沉浸式展陈与现场语境中。'
   },
   timer: {
     context: 'UFO Terminal · Loading… Access 2 · 2024',
     contextZh: 'UFO Terminal「加载…权限 2」· 2024',
-    role: 'Media artist',
-    roleZh: '媒体艺术',
+    role: 'VIRTURA collaborative work',
+    roleZh: 'VIRTURA 合作作品',
     summary: 'An ongoing work about temporal structure across sound, image, and spatial display. The current representative public version is the circular-screen presentation at UFO Terminal’s Loading… Access 2.',
     summaryZh: '围绕时间、声音、影像结构与空间呈现展开的长期项目；目前最具代表性的公开版本，是 UFO Terminal「加载…权限 2」中的环形屏幕呈现。'
   },
@@ -102,7 +105,7 @@ function ProjectGrid({ items, language }) {
         return (
           <article key={work.id} className={`selected-project-card editorial-work-card selected-project-card-${index + 1}`}>
             <a href={targetUrl} className="selected-project-thumb editorial-work-image" aria-label={title}>
-              <img src={getDisplayImage(work)} alt={title} />
+              <WorkCover work={work} title={title} />
             </a>
             <div className="selected-project-content editorial-work-copy">
               <div className="editorial-work-meta">
@@ -126,7 +129,7 @@ function SelectedWorks() {
   const selectedWorks = pickWorksByIds(works, homeMainlineWorkIds)
 
   return (
-    <section id="works" className="selected-projects-section editorial-work-section">
+    <section id="works" data-curation="canonical" className="selected-projects-section editorial-work-section">
       <div className="container">
         <div className="editorial-work-heading">
           <span>{isZh ? '代表作品' : 'Selected work'}</span>

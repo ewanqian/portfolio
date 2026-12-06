@@ -1,9 +1,12 @@
 import { Link } from 'react-router-dom'
 import { useLanguage } from '../../i18n/LanguageContext.jsx'
 
+import { artistProfile } from '../../data/artistProfile'
+
 function Hero() {
   const { language } = useLanguage()
   const isZh = language === 'zh'
+  const profile = artistProfile[language]
 
   return (
     <section className="editorial-intro" data-page-motion>
@@ -15,10 +18,9 @@ function Hero() {
 
         <div className="editorial-intro-copy">
           <p>
-            {isZh
-              ? '新媒体视觉艺术家 / 现场视觉表演者。以实时图像、空间影像和音画系统组织舞台、屏幕与数字空间。'
-              : 'Media artist / live visual performer working with realtime image, spatial media, and audiovisual systems across stages, screens, and digital environments.'}
+            {profile.role} · {profile.team}
           </p>
+          <p>{profile.short}</p>
           <div className="editorial-intro-meta">
             <span>Media Art</span>
             <span>Live Audiovisual</span>

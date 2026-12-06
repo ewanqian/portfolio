@@ -1,10 +1,10 @@
 export const homeMainlineWorkIds = [
+  'microwaves-shanghai-2026',
+  'no-further-input-required',
+  'observe-symbiosis-exhibit-2025',
   'drop-flow',
   'timer',
-  'titan',
-  'system-ersha-2026',
-  'digital-garden-visual-2025',
-  'china-ai-gala-2026'
+  'titan'
 ]
 export const homeGalleryWorkIds = []
 

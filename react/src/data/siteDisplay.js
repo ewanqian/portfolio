@@ -75,6 +75,7 @@ export function getDisplayImage(item) {
 }
 
 export function getWorkTargetUrl(work) {
+  if (work?.id === 'observe-symbiosis-exhibit-2025') return '/works/observation-and-symbiosis.html'
   if (work?.id === 'xtep-xdna22aw-visual-2022') {
     return '/portfolio/#/projects/xtep-xdna'
   }

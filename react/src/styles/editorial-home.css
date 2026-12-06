@@ -508,3 +508,13 @@
   .editorial-work-summary { font-size: 11px !important; }
   .editorial-work-role { font-size: 10px; }
 }
+
+/* Shared public platform unit and intentional text-only artwork entry. */
+.artist-links-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:24px}
+.artist-link{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;padding:13px 0;border-bottom:1px solid var(--line,#7775);text-decoration:none;color:inherit;min-width:0}
+.artist-link strong{display:block;font-size:14px;font-weight:500;overflow-wrap:anywhere}
+.artist-link small{display:block;font-size:11px;color:var(--muted);margin-top:4px}
+.editorial-title-cover{background:#151515;color:#eee;display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start;width:100%;aspect-ratio:16/9;padding:clamp(12px,2.2vw,28px);box-sizing:border-box;overflow:hidden}
+.editorial-title-cover span{font-size:10px;letter-spacing:.08em}
+.editorial-title-cover strong{font-size:clamp(14px,2.5vw,30px);font-weight:500;line-height:1.18;overflow-wrap:anywhere}
+@media(max-width:480px){.artist-links-grid{grid-template-columns:1fr}}

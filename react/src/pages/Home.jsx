@@ -6,6 +6,9 @@ import Hero from '../components/sections/Hero'
 import SelectedWorks from '../components/sections/SelectedWorks'
 import { useLanguage } from '../i18n/LanguageContext.jsx'
 
+import { artistProfile } from '../data/artistProfile'
+import ArtistLinks from '../components/sections/ArtistLinks'
+
 function HomeInfo() {
   const { language } = useLanguage()
   const isZh = language === 'zh'
@@ -16,9 +19,7 @@ function HomeInfo() {
         <div className="home-info-label">{isZh ? '关于 / About' : 'About'}</div>
         <div className="home-info-copy">
           <p>
-            {isZh
-              ? '钱誉文 / Ewan Qian，上海的新媒体艺术家与实时视听系统创作者，VIRTURA 发起人。实践涵盖音乐现场、异形屏与大型空间影像、建筑点云扫描、XR 空间输入及 AI 辅助实时视觉系统；从作品设计到现场交付，并持续公开创作研究与方法。'
-              : 'Ewan Qian is a Shanghai-based media artist and realtime audiovisual systems creator, and founder of VIRTURA. His practice spans live performance, architectural screens, point-cloud spatial capture, XR input and AI-assisted realtime visual systems, connecting artistic research with production and on-site delivery.'}
+            {artistProfile[language].bio}
           </p>
           <div className="home-info-links">
             <Link to="/profile">{isZh ? '个人资料' : 'Profile'}</Link>
@@ -31,7 +32,6 @@ function HomeInfo() {
             <a href="/works/no-further-input-required.html">{isZh ? '无需进一步输入' : 'No Further Input Required'}</a> 
             <Link to="/apps">{isZh ? '应用 / Playgrounds' : 'Applications / Playgrounds'}</Link>
             <Link to="/writing">{isZh ? '写作' : 'Writing'}</Link>
-            <a href="https://github.com/ewanqian" target="_blank" rel="noreferrer">GitHub</a>
           </div>
         </div>
       </div>
@@ -99,6 +99,7 @@ function Home() {
         <SelectedWorks />
         <CurrentResearch />
         <HomeInfo />
+        <ArtistLinks />
       </main>
       <Footer />
     </>
