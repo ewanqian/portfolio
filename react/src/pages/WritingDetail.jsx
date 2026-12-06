@@ -8,6 +8,7 @@ import ReactorBpmFigures from '../components/content/ReactorBpmFigures.jsx'
 import '../styles/reactor-bpm.css'
 import writings from '../data/generated/writings'
 import '../styles/writing-detail.css'
+import { useLanguage } from '../i18n/LanguageContext.jsx'
 
 function clamp(value, min, max) {
   return Math.min(max, Math.max(min, value))
@@ -288,6 +289,8 @@ const ENTROPY_RUNTIME_CAPTURES = [
 
 function WritingDetail() {
   const { slug } = useParams()
+  const { language } = useLanguage()
+  const zh = language === 'zh'
   const writing = useMemo(() => writings.find((item) => (item.slug || item.id) === slug), [slug])
   const buildMarkdown = writing?.articleMarkdown || ''
   const [runtimeMarkdown, setRuntimeMarkdown] = useState('')
@@ -323,7 +326,10 @@ function WritingDetail() {
   if (!writing || !writing.articlePath) return <Navigate to="/writing" replace />
 
   const markdown = buildMarkdown || runtimeMarkdown
+  const pageTitle = !zh && writing.titleEn ? writing.titleEn : writing.title
+  const pageSummary = !zh && writing.summaryEn ? writing.summaryEn : writing.summary
   const special = writing.id === 'performance-control-model'
+  const bpm = writing.id === 'reactor-bpm-system-2026'
   const renderSectionFigures = (heading) => {
     const matched = (writing.sectionMedia || []).filter((media) => media.afterHeading === heading)
     return matched.length ? <SectionFigures figures={matched} /> : null
@@ -336,24 +342,23 @@ function WritingDetail() {
       <main className={`writing-detail-page ${writing.id === 'reactor-bpm-system-2026' ? 'bpm-reading-page' : ''}`}>
         <section className="section writing-detail-hero">
           <div className="container writing-detail-hero-grid">
-            <div>
-              <Link className="eyebrow workshop-backlink" to="/writing">← Writing</Link>
-              <div className="writing-detail-status">{writing.status === 'published' ? 'Published' : 'Working Draft'} · {writing.date}</div>
-              <h1>{writing.title}</h1>
-              <p className="writing-detail-lead">{writing.summary}</p>
+            <div className="writing-article-header">
+              <div className="writing-article-nav">
+                <Link to="/writing">{zh ? '← 写作' : '← Writing'}</Link>
+                <span className="writing-detail-status">{writing.status === 'published' ? (zh ? '已发表' : 'Published') : (zh ? '研究草案' : 'Working draft')} · <time dateTime={writing.date}>{writing.date}</time></span>
+              </div>
+              <h1>{pageTitle}</h1>
+              <p className="writing-detail-lead">{pageSummary}</p>
+              <div className="writing-article-source">
+                {writing.githubUrl ? <a href={writing.githubUrl} target="_blank" rel="noreferrer">{zh ? '原文 / Markdown' : 'Source / Markdown'} ↗</a> : null}
+                {!zh ? <span>Article body is presented in its original language.</span> : null}
+              </div>
+              {special ? <div className="writing-reading-buttons">
+                <button type="button" onClick={() => scrollToSection('一分钟版本')}>1 MIN</button>
+                <button type="button" onClick={() => scrollToSection('十分钟版本')}>10 MIN</button>
+                <button type="button" onClick={() => scrollToSection('深入阅读')}>DEEP</button>
+              </div> : null}
             </div>
-            <aside className="writing-detail-tools">
-              <strong>Reading mode</strong>
-              {special ? (
-                <div className="writing-reading-buttons">
-                  <button type="button" onClick={() => scrollToSection('一分钟版本')}>1 MIN</button>
-                  <button type="button" onClick={() => scrollToSection('十分钟版本')}>10 MIN</button>
-                  <button type="button" onClick={() => scrollToSection('深入阅读')}>DEEP</button>
-                </div>
-              ) : null}
-              {writing.githubUrl ? <a href={writing.githubUrl} target="_blank" rel="noreferrer">Canonical Markdown ↗</a> : null}
-              <div className="writing-reader-note">正文由 GitHub Markdown 维护；网页负责阅读、图解和交互。</div>
-            </aside>
           </div>
         </section>
 
@@ -387,18 +392,16 @@ function WritingDetail() {
           </section>
         ) : null}
 
-        <section className="section">
-          <div className={`container writing-reader-layout ${writing.id === 'reactor-bpm-system-2026' ? 'bpm-reader-layout' : ''}`}>
+        <section className="section writing-body-section">
+          <div className={`container writing-reader-layout ${writing.id === 'reactor-bpm-system-2026' ? 'bpm-reader-layout' : special ? 'writing-reader-with-aside' : 'writing-reader-single'}`}>
             <div className="bpm-reader-main">
-              {markdown ? <MarkdownReader markdown={markdown} sourcePath={writing.articlePath} renderAfterHeading={writing.sectionMedia?.length ? renderSectionFigures : undefined} /> : <div className="markdown-reader"><h2>Loading canonical text</h2><p>如果 GitHub Raw 暂时不可访问，可以打开右侧 canonical Markdown。</p></div>}
+              {markdown ? <MarkdownReader markdown={markdown} sourcePath={writing.articlePath} pageTitle={pageTitle} editorialHeadings renderAfterHeading={writing.sectionMedia?.length ? renderSectionFigures : undefined} /> : <div className="markdown-reader"><h2>Loading canonical text</h2><p>{zh ? '若原文无法加载，请打开上方 Markdown 链接。' : 'If the article cannot load, open the source link above.'}</p></div>}
             </div>
-            {writing.id === 'reactor-bpm-system-2026'
-              ? <aside className="bpm-reader-aside"><ReactorBpmFigures section="sidebar" /></aside>
-              : <aside className="writing-reader-aside">
-                  <strong>Reader notes</strong>
-                  {special ? <p>先理解状态、反馈、稳定与控制，再决定是否阅读数学描述。</p> : null}
-                  {special ? <><a href="/workshops/personal-av-instrument">Personal A/V Instrument ↗</a><a href="https://github.com/ewanqian/portfolio/issues/59" target="_blank" rel="noreferrer">Current R&D Issue #59 ↗</a></> : null}
-                </aside>}
+            {bpm ? <aside className="bpm-reader-aside"><ReactorBpmFigures section="sidebar" /></aside> : special ? <aside className="writing-reader-aside">
+              <p>先理解状态、反馈、稳定与控制，再决定是否阅读数学描述。</p>
+              <a href="/workshops/personal-av-instrument">Personal A/V Instrument ↗</a>
+              <a href="https://github.com/ewanqian/portfolio/issues/59" target="_blank" rel="noreferrer">Current R&D Issue #59 ↗</a>
+            </aside> : null}
           </div>
         </section>
         {writing.id === 'reactor-bpm-system-2026' ? (

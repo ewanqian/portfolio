@@ -1,5 +1,12 @@
 # 从这里继续 / Portfolio Resume
 
+## 2026-12-06 · R01 Writing 阅读样式
+
+- 实际查看 R00 Core 03 的 Writing / BPM / Performable Music / 八件乐器桌面和手机截图。确认标题过大、标题重复、无用侧栏问题。
+- R01 候选改动：统一标题、字重、正文阅读尺度与目录行；保留正文、图表、源链接、发表状态与历史 URL。见 [交接](docs/portfolio-maintenance-os/handoffs/2026-12-06-r01-writing-editorial.md)。
+- 同一基线和候选版本截图/诊断待运行后审阅，未上线。CV、独立 Sound Organization 页面不在本轮修改范围。
+
+
 ## 2026-12-06 · 全站设计标准与视觉审计
 
 - 专项 PM 继续沿用 Issue #93；本轮先做生产截图基线，不直接改写页面。见 [站点设计标准 R0.1](docs/portfolio-maintenance-os/SITE-DESIGN-STANDARD.md) 与 [问题队列](docs/portfolio-maintenance-os/SITE-REVIEW-QUEUE.md)。

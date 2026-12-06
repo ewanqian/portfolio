@@ -1,5 +1,5 @@
 /* Editorial system, 2026-12. Preserve the source image aspect ratio; keep artwork titles, credits and text on a single typographic scale. */
-:root{--editorial-gutter:clamp(20px,4vw,64px);--editorial-max:1440px;--editorial-body:15px;--editorial-meta:13px;--editorial-title:19px}
+:root{--editorial-gutter:clamp(20px,4vw,64px);--editorial-max:1440px;--editorial-body:15px;--editorial-meta:13px;--editorial-title:19px;--editorial-nav-height:60px;--editorial-page-title:clamp(36px,3.1vw,44px);--editorial-section-title:clamp(22px,1.9vw,28px);--editorial-item-title:clamp(19px,1.45vw,22px);--editorial-reading:16px}
 .topbar{padding:0 var(--editorial-gutter);background:var(--bg);backdrop-filter:none;-webkit-backdrop-filter:none}
 .topbar .container{width:min(var(--editorial-max),100%)}
 .topbar-inner{min-height:60px;gap:24px}
@@ -52,3 +52,5 @@
 .editorial-work-grid a:focus-visible,.artist-link:focus-visible,.home-info-links a:focus-visible{outline:2px solid var(--text);outline-offset:4px}
 @media(max-width:1050px){.editorial-intro-name{grid-column:1 / 7}.editorial-intro-copy{grid-column:7 / 13}.nav{gap:12px}.nav-link{font-size:12px}.editorial-work-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 20px}}
 @media(max-width:760px){.topbar{padding:0 20px}.topbar-inner{min-height:56px}.topbar .nav{background:var(--bg)}.nav-link{font-size:15px}.editorial-intro{padding:88px 0 30px}.editorial-intro-grid,.home-info-grid{grid-template-columns:1fr;gap:16px}.editorial-intro-name,.editorial-intro-copy,.home-info-label,.home-info-copy,.artist-links-grid{grid-column:1 / -1}.editorial-intro-name{font-size:30px;gap:10px}.editorial-intro-copy p{font-size:14px}.editorial-work-grid,.editorial-work-grid.editorial-recent-grid{grid-template-columns:1fr;gap:30px}.editorial-previous-heading{margin-top:48px}.editorial-work-copy h3{font-size:18px!important}.editorial-work-section{padding-bottom:48px}.home-info-section,.home-current-research{padding:32px 0 40px}.artist-links-grid{grid-template-columns:1fr}.editorial-home .container{width:calc(100% - 40px)}}
+
+@media(max-width:760px){:root{--editorial-nav-height:56px;--editorial-page-title:30px;--editorial-section-title:22px;--editorial-item-title:19px;--editorial-reading:16px;--editorial-meta:13px}}

@@ -213,9 +213,13 @@ function parseMarkdown(markdown, sourcePath) {
   return blocks
 }
 
-export default function MarkdownReader({ markdown, sourcePath, renderAfterHeading }) {
+export default function MarkdownReader({ markdown, sourcePath, renderAfterHeading, pageTitle, editorialHeadings = false }) {
   const blocks = useMemo(() => parseMarkdown(markdown, sourcePath), [markdown, sourcePath])
   const headingCounts = new Map()
+  // Do not discard substantive source headings. Suppress only a duplicate leading title.
+  const duplicateTitle = editorialHeadings && blocks[0]?.type === 'heading' && blocks[0].level === 1 && pageTitle && headingId(blocks[0].text) === headingId(pageTitle)
+  const headingLevels = blocks.filter((b, i) => b.type === 'heading' && !(duplicateTitle && i === 0)).map(b => b.level)
+  const baseLevel = editorialHeadings && headingLevels.length ? Math.min(...headingLevels) : 1
 
   return (
     <article className="markdown-reader">
@@ -223,11 +227,12 @@ export default function MarkdownReader({ markdown, sourcePath, renderAfterHeadin
         const key = `${block.type}-${index}`
 
         if (block.type === 'heading') {
-          const Tag = `h${Math.min(block.level + 1, 5)}`
+          const Tag = `h${Math.min(Math.max(2, block.level - baseLevel + 2), 5)}`
           const baseId = headingId(block.text)
           const count = headingCounts.get(baseId) || 0
           headingCounts.set(baseId, count + 1)
           const id = count ? `${baseId}-${count + 1}` : baseId
+          if (duplicateTitle && index === 0) return <Fragment key={key}><span id={id} className="markdown-heading-anchor" />{renderAfterHeading ? renderAfterHeading(block.text) : null}</Fragment>
           return <Fragment key={key}><Tag id={id} className="markdown-heading-anchor">{renderInline(block.text, sourcePath, key)}</Tag>{renderAfterHeading ? renderAfterHeading(block.text) : null}</Fragment>
         }
 
