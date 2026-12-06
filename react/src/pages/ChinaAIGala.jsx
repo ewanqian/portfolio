@@ -68,7 +68,7 @@ function ChinaAIGala() {
         <section className="section">
           <div className="container">
             <div className="editorial-work-heading"><span>{isZh ? '影像与舞台' : 'Stage and imagery'}</span><span>{String(media.length).padStart(2, '0')}</span></div>
-            <div className="project-gallery-grid">
+            <div className="project-gallery-grid project-gallery-preserve-frame">
               {media.map(([filename, zh, en]) => (
                 <article className="project-gallery-card" key={filename}>
                   <div className="project-gallery-image"><img src={prefix + filename} alt={isZh ? zh : en} loading="lazy" /></div>

@@ -1,3 +1,8 @@
+import archiveDates from './generated/archiveDates.js'
+import { archiveYear, archiveMonth, compareArchive } from './archiveChronology.mjs'
+export { archiveYear }
+export const recordArchiveMonth = item => archiveMonth(item, archiveDates)
+
 const imagePathOverrides = {
   '/assets/home/featured-dropflow-hangzhou-biennale-scene.webp': '/portfolio/assets/home/featured-dropflow-main.webp',
   '/portfolio/assets/home/featured-dropflow-main.webp': '/portfolio/assets/home/featured-dropflow-main.webp',
@@ -64,11 +69,6 @@ export function getDisplayImage(item) {
   return imageIdOverrides[item.id] || imagePathOverrides[item.image] || item.image || null
 }
 
-export function archiveYear(value) {
-  const years = String(value || '').match(/(?:19|20)\d{2}/g) || []
-  return Math.max(0, ...years.map(Number))
-}
-
 export function getWorkTargetUrl(work) {
   if (work?.id === 'obs-symbiosis-2025') return '/works/observation-and-symbiosis.html'
   if (work?.id === 'xtep-xdna22aw-visual-2022') {
@@ -112,9 +112,9 @@ export function getNodeTargetUrl(node) {
 }
 
 export function sortWorksForArchive(items) {
-  return [...items].sort((a,b) => archiveYear(b.years) - archiveYear(a.years) || a.title.localeCompare(b.title))
+  return [...items].sort((a,b) => compareArchive(a, b, archiveDates))
 }
 
 export function sortNodesForArchive(items) {
-  return [...items].sort((a,b) => archiveYear(b.year) - archiveYear(a.year) || a.title.localeCompare(b.title))
+  return [...items].sort((a,b) => compareArchive(a, b, archiveDates))
 }

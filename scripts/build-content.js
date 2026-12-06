@@ -5,6 +5,7 @@ import fs from 'fs'
 import path from 'path'
 import { fileURLToPath } from 'url'
 import { validateWritingCatalog } from './validate-writing-publications.mjs'
+import { sourceMonths } from '../react/src/data/archiveChronology.mjs'
 
 const here = path.dirname(fileURLToPath(import.meta.url))
 const repoRoot = path.resolve(here, '..')
@@ -81,6 +82,7 @@ const workshops = readJsonFiles(path.join(contentDir, 'workshops'))
   .map(attachWorkshopReadme)
   .sort((a, b) => (a.order ?? 999) - (b.order ?? 999))
 
+writeGenerated('archiveDates', sourceMonths(JSON.parse(fs.readFileSync(path.join(repoRoot, 'database', 'works.json'), 'utf8'))))
 writeGenerated('works', works)
 writeGenerated('nodes', nodes)
 writeGenerated('assets', assets)

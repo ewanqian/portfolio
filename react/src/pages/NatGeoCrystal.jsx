@@ -71,7 +71,7 @@ function NatGeoCrystal() {
         <section className="section">
           <div className="container">
             <div className="editorial-work-heading"><span>{isZh ? '空间与内容' : 'Space and content'}</span><span>{String(media.length).padStart(2, '0')}</span></div>
-            <div className="project-gallery-grid">
+            <div className="project-gallery-grid project-gallery-preserve-frame">
               {media.map(([src, zh, en]) => (
                 <article className="project-gallery-card" key={src}>
                   <div className="project-gallery-image"><img src={src} alt={isZh ? zh : en} loading="lazy" /></div>

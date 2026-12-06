@@ -5,7 +5,7 @@ import Footer from '../components/layout/Footer'
 import works from '../data/generated/works'
 import nodes from '../data/generated/nodes'
 import WorkCover from '../components/content/WorkCover'
-import { archiveYear, getDisplayImage, getNodeTargetUrl, getWorkTargetUrl, sortNodesForArchive, sortWorksForArchive } from '../data/siteDisplay'
+import { archiveYear, recordArchiveMonth, getDisplayImage, getNodeTargetUrl, getWorkTargetUrl, sortNodesForArchive, sortWorksForArchive } from '../data/siteDisplay'
 import { useLanguage } from '../i18n/LanguageContext.jsx'
 import { localizeNode, localizeWork } from '../i18n/content.js'
 
@@ -42,7 +42,7 @@ const Archive = () => {
   const workIds = new Set(allWorks.map((work) => work.id))
   // Each source work/presentation appears once in its own section. The final list contains only additional history.
   const knownIds = new Set([...workIds, ...publicRecords.map(node => node.id)])
-  const stageRows = backlogRows.filter(([,slug]) => !knownIds.has(slug)).map(([year,slug,title,role,context,image]) => ({id:slug,year,title,role,context,image})).sort((a,b) => archiveYear(b.year)-archiveYear(a.year) || a.title.localeCompare(b.title))
+  const stageRows = backlogRows.filter(([,slug]) => !knownIds.has(slug)).map(([year,slug,title,role,context,image]) => ({id:slug,year,title,role,context,image})).sort((a,b) => archiveYear(b.year)-archiveYear(a.year) || recordArchiveMonth(b)-recordArchiveMonth(a) || a.title.localeCompare(b.title))
 
   return (
     <>
@@ -77,7 +77,7 @@ const Archive = () => {
                 const localizedWork = localizeWork(work, language)
 
                 return (
-                  <article key={work.id} data-record-id={work.id} data-record-year={archiveYear(work.years)} className="archive-item">
+                  <article key={work.id} data-record-id={work.id} data-record-year={archiveYear(work.years)} data-record-month={recordArchiveMonth(work)} className="archive-item">
                     {getDisplayImage(work) ? <div className="archive-item-image"><WorkCover work={work} title={localizedWork.title} lazy /></div> : null}
                     <div className="archive-item-content">
                       <h3>{localizedWork.title}</h3>
@@ -122,7 +122,7 @@ const Archive = () => {
                 const localizedNode = localizeNode(node, language)
 
                 return (
-                  <article key={node.id} data-record-id={node.id} data-record-year={archiveYear(node.year)} className="archive-timeline-row">
+                  <article key={node.id} data-record-id={node.id} data-record-year={archiveYear(node.year)} data-record-month={recordArchiveMonth(node)} className="archive-timeline-row">
                     <div className="archive-row-year">{localizedNode.year}</div>
                     <div>
                       <h3>{localizedNode.title}</h3>
@@ -151,7 +151,7 @@ const Archive = () => {
             </p>
             <div className="archive-timeline-list archive-backlog-list">
               {stageRows.map((item) => (
-                <article key={item.id} data-record-id={item.id} data-record-year={archiveYear(item.year)} className="archive-timeline-row">
+                <article key={item.id} data-record-id={item.id} data-record-year={archiveYear(item.year)} data-record-month={recordArchiveMonth(item)} className="archive-timeline-row">
                   <div className="archive-row-thumb">
                     {item.image ? <img src={item.image} alt="" loading="lazy" /> : null}
                   </div>

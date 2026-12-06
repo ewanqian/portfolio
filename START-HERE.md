@@ -1,5 +1,12 @@
 # 从这里继续 / Portfolio Resume
 
+## 2026-12-07 · R03C — preserve gallery frames and source-backed chronology
+
+- Main `79558f359f56d4f4093afa90c7debdf752495b46`, R03B candidate `65fe2e01bc673f10146333ce51e1fdf1c661fd87`, existing [PR #168](https://github.com/ewanqian/portfolio/pull/168). All four prior CI runs succeeded; [R03B screenshot evidence](https://github.com/ewanqian/portfolio/actions/runs/47658705516), 16 routes / 69 samples / 300 before+after images, 33 → 0 diagnostic anomalies. Previous round visually reviewed key home, Inclusion and zh desktop/mobile sheets; not a full visual approval of all locales/widths. The four project-gallery frames remained cropped (object-fit cover).
+- MEDIA-01/03: scoped 16:9 contain gallery boxes on China AI Gala and NatGeo Crystal only. Preserve all source image bytes, titles and credits; no new assets. Existing galleries elsewhere unchanged. QA now records gallery membership and checks both frames on these exact routes.
+- IA-01: direct stable-ID year/month facts from database/works.json projected at build time; 41 dated source objects, 22/52 static registry entries have matching terminal-year month. React work, production and archive lists plus static project index sort by year then verified month; unknown months follow dated records within the same year, then title. No inferred alias dates, no fake dates, no changed visible fact text. Presentation nodes without exact matching ID remain year-only. Research/writing/workshop chronology and crosswalk review remain open. Browser diagnostics check order in React archive sections.
+- Scope: source change only, new CI and actual same-route visual review pending. R03B previous evidence is baseline, not proof of R03C. No merge before reviewing new screenshots. No article text, CV/PDF, image bytes or historical URLs changed. Rollback: revert scoped commit. Next: compare gallery full-page screenshots, test chronology, confirm deployed routes after merge; separately resolve remaining correct images and typography.
+
 ## 2026-12-06 · R03B — Inclusion original photographs recovered
 
 - Base candidate `e8256875964d3d490a90e8ca9d4580381a709b72`, existing PR #168. Previous build, graph, home QA and screenshot runs 47652997992/47652997991/47652998004/47652998012 succeeded; new candidate requires new actual visual review.

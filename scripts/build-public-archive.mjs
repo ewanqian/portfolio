@@ -3,6 +3,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { sourceMonths, compareArchive } from '../react/src/data/archiveChronology.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const read = p => JSON.parse(fs.readFileSync(path.join(root, p), 'utf8'));
@@ -16,10 +17,11 @@ const sourcesByProject = new Map(ledger.projects.map(p => [p.project_id,p.source
 const mediaByProject = new Map(mediaRegister.assets.map(a => [a.project_id,a]));
 const fullById = new Map(cv.records.map(r => [r.id, r]));
 const records = cv.records.map(r => ({...pick(r, ['id','section','year','project_id','project_url','related_work_ids']),zh:r.cv_zh||r.zh,en:r.cv_en||r.en}));
+const dates = sourceMonths(read('database/works.json'));
 const projects = registry.projects.map(p => ({
   ...pick(p, ['id', 'zh', 'en', 'year', 'category', 'url', 'image']),
   variants: (p.variants || []).map(v => pick(v, ['year', 'title', 'url']))
-}));
+})).sort((a,b)=>compareArchive(a,b,dates));
 const out = path.join(root, 'assets/data');
 fs.mkdirSync(out, { recursive: true });
 for (const [name, value] of Object.entries({
