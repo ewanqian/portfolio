@@ -1207,7 +1207,7 @@ export default [
       "live visuals",
       "moving image"
     ],
-    "image": "/works/microwaves-shanghai-2026/media/cover-performer-2560.webp",
+    "image": "/works/microwaves-shanghai-2026/media/live-moons.webp",
     "showOnHome": true,
     "lifecycle": "public_ready",
     "relatedNodes": [],
@@ -1317,7 +1317,7 @@ export default [
       "documentary",
       "visual effects"
     ],
-    "image": "https://virtura.space/VIRTURA_WEBSITE_ASSETS/06_SYSTEM_ERSHA/detail_03_structure.webp",
+    "image": "/assets/home/system-ersha-structure.webp",
     "showOnHome": false,
     "lifecycle": "completed",
     "relatedNodes": [],
@@ -1362,7 +1362,7 @@ export default [
       "perspective mapping",
       "collaboration"
     ],
-    "image": "https://virtura.space/VIRTURA_WEBSITE_ASSETS/01_AI_GALA/detail_04_final-stage.jpg",
+    "image": "/assets/home/china-ai-gala-final-stage.jpg",
     "showOnHome": false,
     "lifecycle": "completed",
     "relatedNodes": [],

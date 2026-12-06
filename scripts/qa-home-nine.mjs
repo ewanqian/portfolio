@@ -50,7 +50,7 @@ try{
   const result=await evaluate(`(async()=>{
    const cards=[...document.querySelectorAll('.editorial-work-card')]
    const images=await Promise.all(cards.map(async c=>{
-    const image=c.querySelector('img'),link=c.querySelector('a[href]'),rect=image?.getBoundingClientRect(),titleCover=c.querySelector('[data-cover-mode="title"]')
+    const image=c.querySelector('img');if(image)image.loading='eager';const link=c.querySelector('a[href]'),rect=image?.getBoundingClientRect(),titleCover=c.querySelector('[data-cover-mode="title"]')
     let error=''
     try{if(image)await Promise.race([image.decode(),new Promise((_,rej)=>setTimeout(()=>rej(Error('decode timeout')),7000))])}
     catch(e){error=String(e.message||e)}
@@ -71,7 +71,7 @@ try{
   fs.writeFileSync(path.join(dir,'home-'+mode+'.png'),Buffer.from(img.data,'base64'))
   console.log(mode,JSON.stringify({cards:result.cards,expectedCount,columns:result.columns,bpm:result.hasBpmReport,badImages:result.images.filter(i=>i.error||(!i.titleCover&&!i.naturalWidth)),overflow:result.horizontalOverflow}))
  }
- const bad=report.samples.flatMap(s=>s.images.filter(x=>x.error||!x.link||!x.title||(x.titleCover ? !x.link.includes('/no-further-input-required.html') : !x.naturalWidth)).map(x=>({mode:s.mode,...x})))
+ const bad=report.samples.flatMap(s=>s.images.filter(x=>x.error||!x.link||!x.title||(x.titleCover ? !x.link.includes('/no-further-input-required.html') : (!x.naturalWidth||x.naturalWidth<1000))).map(x=>({mode:s.mode,...x})))
  report.failures=bad
  report.passed=report.samples.every(s=>s.cards===expectedCount&&new Set(s.images.map(i=>i.link)).size===expectedCount&&s.hasBpmReport&&!s.hasProfileLink&&s.hasAbout&&s.hasLinks&&s.singleImages&&s.firstIds.join(',')==='microwaves-shanghai-2026,no-further-input-required'&&!s.horizontalOverflow)&&bad.length===0
  fs.writeFileSync(path.join(dir,'report.json'),JSON.stringify(report,null,2)+'\n')

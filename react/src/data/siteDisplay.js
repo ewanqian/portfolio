@@ -2,8 +2,8 @@ const imagePathOverrides = {
   '/assets/home/featured-dropflow-hangzhou-biennale-scene.webp': '/portfolio/assets/home/featured-dropflow-main.webp',
   '/portfolio/assets/home/featured-dropflow-main.webp': '/portfolio/assets/home/featured-dropflow-main.webp',
   '/portfolio/assets/home/featured-perceptual-environments.webp': '/portfolio/assets/raw-library/observation-symbiosis-large.webp',
-  '/portfolio/assets/home/featured-timer-main.webp': '/portfolio/assets/home/archive-timer-clean.webp',
-  '/portfolio/assets/home/featured-timer-visionpro.webp': '/portfolio/assets/home/archive-timer-clean.webp'
+  '/portfolio/assets/home/featured-timer-main.webp': '/portfolio/assets/home/timer-loading-access-2-poster.webp',
+  '/portfolio/assets/home/featured-timer-visionpro.webp': '/portfolio/assets/home/timer-loading-access-2-poster.webp'
 }
 
 const imageIdOverrides = {
@@ -32,9 +32,9 @@ const imageIdOverrides = {
   'rain-singapore-visual-2026': '/portfolio/assets/rain-singapore/gallery/its-raining-wide-05.webp',
   'sre-realtime-liveset-2026': '/portfolio/assets/sre-realtime-liveset/sre-benchmark-all-visible.webp',
   'shanhaifusheng2-visual-2025': '/portfolio/assets/raw-library/floating-life-ii-performance.webp',
-  'timer': '/portfolio/assets/home/archive-timer-clean.webp',
-  'timer-loading-access-2-2024': '/portfolio/assets/home/archive-timer-clean.webp',
-  'timer-series-visual-2024': '/portfolio/assets/home/archive-timer-clean.webp',
+  'timer': '/portfolio/assets/home/timer-loading-access-2-poster.webp',
+  'timer-loading-access-2-2024': '/portfolio/assets/home/timer-loading-access-2-poster.webp',
+  'timer-series-visual-2024': '/portfolio/assets/home/timer-loading-access-2-poster.webp',
   'xtep-xdna22aw-visual-2022': '/portfolio/assets/xtep-xdna/xtep-selected-01.webp',
   'zcool-hp-live-2021': '/portfolio/assets/zcool-hp-g8/zcool-hp-g8-live-collage.webp',
   'vrplay-hackathon-visual-2025': '/portfolio/assets/raw-picks/vrplay-keynote-16x9.webp',
