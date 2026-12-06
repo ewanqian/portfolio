@@ -27,7 +27,7 @@ for(const p of projects){
  if(a.url_or_path!==p.image)e('MEDIA_SOURCE_DRIFT',p.id,a.url_or_path+' vs '+p.image);
  if(seenPaths.has(p.image))e('SHARED_COVER_REQUIRES_EXPLICIT_REVIEW',p.id,'Already used by '+seenPaths.get(p.image));
  seenPaths.set(p.image,p.id);
- if(p.image.startsWith('/assets/')){
+ if(p.image.startsWith('/assets/') || p.image.startsWith('/works/')){
   const location=path.join(root,p.image.slice(1));
   if(!fs.existsSync(location))e('MISSING_IMAGE_FILE',p.id,location);
   else if(fs.statSync(location).size<1000)e('SUSPICIOUS_EMPTY_IMAGE',p.id,location);

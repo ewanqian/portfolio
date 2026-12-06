@@ -1,6 +1,6 @@
 {
   "schema": "ewanqian.evidence-reconciliation.v1",
-  "as_of": "2026-11-07",
+  "as_of": "2026-12-06",
   "policy": {
     "purpose": "Living work-by-work evidence register, expanded from 49 to 50 by restoring Dialogue of Forms as distinct artwork; not evidence of complete external verification for all items.",
     "verification_levels": [
@@ -1403,6 +1403,51 @@
       "credit_review": "arrangement_confirmed_by_artist",
       "priority": "release",
       "next_action": "check_public_player_on_desktop_and_mobile"
+    },
+    {
+      "project_id": "microwaves-shanghai-2026",
+      "display_name": "月球无需真实存在",
+      "category": "Live",
+      "year": "2026",
+      "source_status": "artist_documented_public_performance",
+      "external_search_status": "public_artist_archive_read; organizer programme linked, not independently rechecked",
+      "sources": [
+        {
+          "kind": "artist_archived_project_record",
+          "url": "https://github.com/ewanqian/portfolio/blob/main/projects/microwaves-shanghai-2026.md",
+          "verified_scope": "Date, venue, project title, visual and music credits, artist-supplied documentation",
+          "credit_scope": "artist-confirmed",
+          "checked": "2026-12-06",
+          "state": "source_read"
+        },
+        {
+          "kind": "public_live_excerpt",
+          "url": "https://youtu.be/8OweyseJulI",
+          "verified_scope": "Artist-designated live excerpt",
+          "credit_scope": "linked from project record",
+          "checked": "2026-12-06",
+          "state": "linked; playback not independently checked"
+        },
+        {
+          "kind": "organizer_event_announcement",
+          "url": "https://www.instagram.com/p/DfoqwqfGVDV/",
+          "verified_scope": "Organizer programme reference as recorded by artist",
+          "credit_scope": "programme context",
+          "state": "linked; not independently rechecked"
+        }
+      ],
+      "existing_references": {
+        "public_url": "https://ewanqian.site/works/microwaves-shanghai-2026/index.html",
+        "cover_path": "/works/microwaves-shanghai-2026/media/cover-four-moons-720.webp",
+        "source_docs": [
+          "projects/microwaves-shanghai-2026.md"
+        ],
+        "legacy_ids": []
+      },
+      "media_review": "Artist-selected existing live excerpt frame; no third-party reuse authorization inferred; individual camera credit unresolved",
+      "credit_review": "Visuals, music, curator and event roles from artist-approved project record",
+      "priority": "P2",
+      "next_action": "Confirm camera-specific attribution for external reuse; keep PDF publication separate"
     }
   ]
 }
