@@ -66,9 +66,9 @@
       "year": "2026",
       "category": "Exhibition",
       "url": "https://ewanqian.site/works/no-further-input-required.html",
-      "image": null,
+      "image": "/assets/projects/no-further-input-required/inclusion-landscape.webp",
       "note": "作品页",
-      "image_status": "approved direct portfolio cover missing; organizer photo gallery linked instead; no substitution",
+      "image_status": "owner supplied original Inclusion exhibition photograph; original watermark and aspect retained; wider redistribution rights not independently verified",
       "external_media": [
         {
           "type": "curator_exhibition_gallery",
@@ -177,7 +177,7 @@
       "year": "2026",
       "category": "Production",
       "url": "https://virtura.space/work/natgeo-crystal.html",
-      "image": "https://virtura.space/VIRTURA_WEBSITE_ASSETS/02_NATGEO_CRYSTAL/space-lobby.jpg",
+      "image": "/assets/projects/natgeo-crystal-2026/space-lobby.jpg",
       "note": "项目页"
     },
     {
@@ -187,8 +187,9 @@
       "year": "2026",
       "category": "Production",
       "url": "https://virtura.space/work/ai-gala.html",
-      "image": "https://virtura.space/VIRTURA_WEBSITE_ASSETS/01_AI_GALA/detail_01_mapping.jpg",
-      "note": "合作项目页"
+      "image": "/assets/projects/china-ai-gala-2026/mechanical-arm.jpg",
+      "note": "VIRTURA 合作开场秀；个人职责：机器人影像与机械臂视觉制作。",
+      "image_status": "artist_confirmed_role; selected source frame inspected"
     },
     {
       "id": "kashiwa-titan-2025",
@@ -337,24 +338,26 @@
       "year": "2025–2026",
       "category": "Exhibition",
       "url": "https://ewanqian.site/works/observation-and-symbiosis.html",
-      "image": "/assets/raw-library/observation-symbiosis-large.webp",
+      "image": null,
       "note": "钱誉文×沈轩，青海地貌数据与生成影像；2025 创作，2026 上海《共生协议》及郑州《数字苔原》展出",
       "variants": [
         {
           "legacy_id": "observe-symbiosis-exhibit-2025",
           "title": "Observation and Symbiosis / 深圳坪山",
           "year": "2025",
-          "image": "/assets/home/featured-perceptual-environments.webp",
+          "image": null,
           "source": "react/src/data/generated/works.js",
-          "legacy_url": "https://github.com/ewanqian/portfolio/blob/main/projects/observe-symbiosis-exhibit-2025.md"
+          "legacy_url": "https://github.com/ewanqian/portfolio/blob/main/projects/observe-symbiosis-exhibit-2025.md",
+          "image_status": "withheld pending correct presentation image"
         },
         {
           "legacy_id": "observe-symbiosis-workshop-2026",
           "title": "Observation and Symbiosis / Workshop",
           "year": "2026",
-          "image": "/assets/home/featured-perceptual-environments.webp",
+          "image": null,
           "source": "react/src/data/generated/works.js",
-          "legacy_url": "https://github.com/ewanqian/portfolio/blob/main/projects/observe-symbiosis-workshop-2026.md"
+          "legacy_url": "https://github.com/ewanqian/portfolio/blob/main/projects/observe-symbiosis-workshop-2026.md",
+          "image_status": "withheld pending correct presentation image"
         },
         {
           "legacy_id": "observe-symbiosis-k11-2023",
@@ -381,7 +384,8 @@
           "type": "organizer_republished"
         }
       ],
-      "identity_note": "The 2023 K11 namesake archive has not been merged automatically with this 2025 artwork; edition relationship remains to be verified."
+      "identity_note": "The 2023 K11 namesake archive has not been merged automatically with this 2025 artwork; edition relationship remains to be verified.",
+      "image_status": "withheld after artist identified incorrect image; source retained in repository history"
     },
     {
       "id": "dialogue-of-forms-2025",
@@ -644,7 +648,7 @@
       "category": "Exhibition",
       "url": "https://ewanqian.site/works/glance-thousand-install-2023.html",
       "image": "/assets/glance-thousand-2023/04-staircase-full-installation.jpg",
-      "note": "古桥与青石台阶上的生成视觉投影作品，以花朵、流动的线与光点回应生命、时间和场所记忆。",
+      "note": "安昌光影艺术季 2023《焕然·安昌》光影艺术展；古桥与青石台阶上的生成视觉投影。",
       "variants": [],
       "authors": [
         "钱誉文 / Ewan Qian"

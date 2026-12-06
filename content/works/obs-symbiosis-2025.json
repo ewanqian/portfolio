@@ -13,7 +13,7 @@
     "terrain data",
     "generative imagery"
   ],
-  "image": "/assets/raw-library/observation-symbiosis-large.webp",
+  "image": null,
   "showOnHome": true,
   "lifecycle": "public_ready",
   "relatedNodes": [
@@ -32,5 +32,6 @@
       "url": "https://ewanqian.site/works/observation-and-symbiosis.html"
     }
   ],
-  "priority": 2
+  "priority": 2,
+  "imageStatus": "withheld_pending_correct_image"
 }

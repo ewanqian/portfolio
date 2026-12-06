@@ -12,8 +12,7 @@
     "exhibition",
     "data visualization"
   ],
-  "coverImage": "featured-perceptual-environments.webp",
-  "image": "/assets/home/featured-perceptual-environments.webp",
+  "image": null,
   "showOnHome": false,
   "relatedNodes": [
     "observation-and-symbiosis",
@@ -52,5 +51,6 @@
     "city": "深圳",
     "country": "China"
   },
-  "exhibitionDates": "2025-07-04/2025-11-03"
+  "exhibitionDates": "2025-07-04/2025-11-03",
+  "imageStatus": "withheld_pending_correct_image"
 }

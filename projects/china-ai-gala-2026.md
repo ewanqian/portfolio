@@ -22,3 +22,7 @@ VIRTURA's public page confirms a 2026 China AI Gala “AI Together” opening sh
 - select 3–5 original public-use stills: box stage, robotic figure, mechanical structures, perspective mapping, installed view;
 - no extra project in Work until event identity is resolved;
 - source page contains a public video reference; verify the actual external URL and reuse terms rather than downloading it blindly.
+
+### 2026-12-06 — Personal scope and image correction
+
+Artist-confirmed personal contribution: robotic imagery and mechanical-arm visuals, within the VIRTURA collaborative opening show. The previously selected final-stage frame showing a child and small robot is another contributor's work and must not appear as the cover or personal contribution illustration. Preserve the original historical team asset, but display only inspected role-matched images. The local image files are byte-identical copies of the corresponding original team repository files; no crop, generated substitute, or claim of sole authorship.

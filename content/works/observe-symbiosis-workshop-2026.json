@@ -6,14 +6,27 @@
   "type": "workshop",
   "summary": "《观察与共生》Workshop 把高斯扫描与数字记忆空间的方法公开化，补上作品之外的创作方法层。",
   "practiceLine": "perceptual-environments",
-  "tags": ["workshop", "scan", "method", "digital memory"],
-  "coverImage": "featured-perceptual-environments.webp",
-  "image": "/assets/home/featured-perceptual-environments.webp",
+  "tags": [
+    "workshop",
+    "scan",
+    "method",
+    "digital memory"
+  ],
+  "image": null,
   "showOnHome": false,
-  "relatedNodes": ["observation-and-symbiosis", "observe-symbiosis-pingshan"],
+  "relatedNodes": [
+    "observation-and-symbiosis",
+    "observe-symbiosis-pingshan"
+  ],
   "relatedWritings": [],
-  "displayModes": ["workshop", "talk", "method sharing"],
-  "analysisIds": ["observation-method-sharing"],
+  "displayModes": [
+    "workshop",
+    "talk",
+    "method sharing"
+  ],
+  "analysisIds": [
+    "observation-method-sharing"
+  ],
   "sourceDocs": [
     "projects/observe-symbiosis-workshop-2026.md",
     "projects/observe-symbiosis-exhibit-2025.md",
@@ -27,5 +40,6 @@
       "url": "https://github.com/ewanqian/portfolio/blob/main/projects/observe-symbiosis-workshop-2026.md"
     }
   ],
-  "priority": 14
+  "priority": 14,
+  "imageStatus": "withheld_pending_correct_image"
 }

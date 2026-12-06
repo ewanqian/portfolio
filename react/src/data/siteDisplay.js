@@ -1,3 +1,8 @@
+import archiveDates from './generated/archiveDates.js'
+import { archiveYear, archiveMonth, compareArchive } from './archiveChronology.mjs'
+export { archiveYear }
+export const recordArchiveMonth = item => archiveMonth(item, archiveDates)
+
 const imagePathOverrides = {
   '/assets/home/featured-dropflow-hangzhou-biennale-scene.webp': '/portfolio/assets/home/featured-dropflow-main.webp',
   '/portfolio/assets/home/featured-dropflow-main.webp': '/portfolio/assets/home/featured-dropflow-main.webp',
@@ -7,6 +12,8 @@ const imagePathOverrides = {
 }
 
 const imageIdOverrides = {
+  'china-ai-gala-2026': '/assets/projects/china-ai-gala-2026/mechanical-arm.jpg',
+  'natgeo-crystal-2026': '/assets/projects/natgeo-crystal-2026/space-lobby.jpg',
   'ar-shenzhen-resort-2022': '/portfolio/assets/web-candidates/ar-shenzhen-info-resort-sohu.webp',
   'babel-bottle': '/portfolio/assets/raw-library/event-2025-babel-bottle-new-media-artist-simulator-exhibition.webp',
   'can-festival': '/portfolio/assets/public-nodes/can-festival.webp',
@@ -25,10 +32,6 @@ const imageIdOverrides = {
   'mke-terminal': '/portfolio/assets/mke-terminal/pdf-p02-01.webp',
   'new-media-artist-simulator-2025': '/portfolio/assets/raw-library/project-new-media-artist-simulator-main.webp',
   'ether-fragment-exhibit-2023': '/portfolio/assets/ether-fragment/ether-fragment-westbund-2023.webp',
-  'observation-and-symbiosis': '/portfolio/assets/raw-library/observation-symbiosis-large.webp',
-  'observe-symbiosis-pingshan': '/portfolio/assets/raw-library/observation-symbiosis-large.webp',
-  'observe-symbiosis-exhibit-2025': '/portfolio/assets/raw-library/observation-symbiosis-large.webp',
-  'observe-symbiosis-workshop-2026': '/portfolio/assets/raw-library/observation-symbiosis-large.webp',
   'rain-singapore-visual-2026': '/portfolio/assets/rain-singapore/gallery/its-raining-wide-05.webp',
   'sre-realtime-liveset-2026': '/portfolio/assets/sre-realtime-liveset/sre-benchmark-all-visible.webp',
   'shanhaifusheng2-visual-2025': '/portfolio/assets/raw-library/floating-life-ii-performance.webp',
@@ -41,13 +44,6 @@ const imageIdOverrides = {
   'yujiayun-45ping-visual-2025': '/portfolio/assets/yujiayun-45ping/final-intro-wide/intro-46s-orange-arc.webp',
   'ufo-terminal': '/portfolio/assets/raw-library/ufo-terminal-drop-flow-creation-camp.webp'
 }
-
-const practiceLineOrder = [
-  'spatial-generation',
-  'collaborative-performance',
-  'temporal-structure',
-  'perceptual-environments'
-]
 
 export const homeNodeIds = [
   'drop-flow-hangzhou-biennale',
@@ -66,12 +62,11 @@ export const nodeLinks = {
   'ufo-terminal': '/portfolio/works/drop-flow.html'
 }
 
+// Owner-rejected images stay archived but never render as a public cover.
+export const rejectedCoverIds = new Set(["obs-symbiosis-2025","observation-and-symbiosis","observe-symbiosis-pingshan","observe-symbiosis-exhibit-2025","observe-symbiosis-workshop-2026","observe-symbiosis-k11-2023"])
 export function getDisplayImage(item) {
-  if (!item) {
-    return '/portfolio/assets/public-nodes/ufo-terminal.webp'
-  }
-
-  return imageIdOverrides[item.id] || imagePathOverrides[item.image] || item.image || '/portfolio/assets/public-nodes/ufo-terminal.webp'
+  if (!item || rejectedCoverIds.has(item.id)) return null
+  return imageIdOverrides[item.id] || imagePathOverrides[item.image] || item.image || null
 }
 
 export function getWorkTargetUrl(work) {
@@ -117,41 +112,9 @@ export function getNodeTargetUrl(node) {
 }
 
 export function sortWorksForArchive(items) {
-  return [...items].sort((a, b) => {
-    const homeDelta = Number(b.showOnHome) - Number(a.showOnHome)
-
-    if (homeDelta !== 0) {
-      return homeDelta
-    }
-
-    const aPracticeRank = practiceLineOrder.includes(a.practiceLine) ? practiceLineOrder.indexOf(a.practiceLine) : 999
-    const bPracticeRank = practiceLineOrder.includes(b.practiceLine) ? practiceLineOrder.indexOf(b.practiceLine) : 999
-    const practiceDelta = aPracticeRank - bPracticeRank
-
-    if (practiceDelta !== 0) {
-      return practiceDelta
-    }
-
-    const priorityDelta = (a.priority ?? 999) - (b.priority ?? 999)
-
-    if (priorityDelta !== 0) {
-      return priorityDelta
-    }
-
-    return a.title.localeCompare(b.title)
-  })
+  return [...items].sort((a,b) => compareArchive(a, b, archiveDates))
 }
 
 export function sortNodesForArchive(items) {
-  const rankMap = new Map(homeNodeIds.map((id, index) => [id, index]))
-
-  return [...items].sort((a, b) => {
-    const rankDelta = (rankMap.get(a.id) ?? 999) - (rankMap.get(b.id) ?? 999)
-
-    if (rankDelta !== 0) {
-      return rankDelta
-    }
-
-    return a.title.localeCompare(b.title)
-  })
+  return [...items].sort((a,b) => compareArchive(a, b, archiveDates))
 }

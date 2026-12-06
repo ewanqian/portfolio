@@ -1,5 +1,35 @@
 # 从这里继续 / Portfolio Resume
 
+## 2026-12-07 · R03C — preserve gallery frames and source-backed chronology
+
+- Main `79558f359f56d4f4093afa90c7debdf752495b46`, R03B candidate `65fe2e01bc673f10146333ce51e1fdf1c661fd87`, existing [PR #168](https://github.com/ewanqian/portfolio/pull/168). All four prior CI runs succeeded; [R03B screenshot evidence](https://github.com/ewanqian/portfolio/actions/runs/47658705516), 16 routes / 69 samples / 300 before+after images, 33 → 0 diagnostic anomalies. Previous round visually reviewed key home, Inclusion and zh desktop/mobile sheets; not a full visual approval of all locales/widths. The four project-gallery frames remained cropped (object-fit cover).
+- MEDIA-01/03: scoped 16:9 contain gallery boxes on China AI Gala and NatGeo Crystal only. Preserve all source image bytes, titles and credits; no new assets. Existing galleries elsewhere unchanged. QA now records gallery membership and checks both frames on these exact routes.
+- IA-01: direct stable-ID year/month facts from database/works.json projected at build time; 41 dated source objects, 22/52 static registry entries have matching terminal-year month. React work, production and archive lists plus static project index sort by year then verified month; unknown months follow dated records within the same year, then title. No inferred alias dates, no fake dates, no changed visible fact text. Presentation nodes without exact matching ID remain year-only. Research/writing/workshop chronology and crosswalk review remain open. Browser diagnostics check order in React archive sections.
+- Scope: source change only, new CI and actual same-route visual review pending. R03B previous evidence is baseline, not proof of R03C. No merge before reviewing new screenshots. No article text, CV/PDF, image bytes or historical URLs changed. Rollback: revert scoped commit. Next: compare gallery full-page screenshots, test chronology, confirm deployed routes after merge; separately resolve remaining correct images and typography.
+
+## 2026-12-06 · R03B — Inclusion original photographs recovered
+
+- Base candidate `e8256875964d3d490a90e8ca9d4580381a709b72`, existing PR #168. Previous build, graph, home QA and screenshot runs 47652997992/47652997991/47652998004/47652998012 succeeded; new candidate requires new actual visual review.
+- MEDIA-02: both owner-supplied original photos visually inspected and recovered as Git blobs: landscape 1080×720 / 65002 bytes / `9b9eacbb99f25032620ce122db712375d80e6416`; portrait 1080×1620 / 72216 bytes / `5fa6b377f576a3e92efeb0f4f4842793f0a866e2`. Original watermarks and aspect retained; no AI substitute. Local paths /assets/projects/no-further-input-required/inclusion-landscape.webp and /assets/projects/no-further-input-required/inclusion-portrait.webp. Artist explicitly requests portfolio display; individual photographer and wider redistribution permission not independently verified. Curator source https://semicolonc.art/event/inclusion2026/no-further-input/.
+- Restore cover in canonical content and archive register, add exhibition gallery before long text, preserve development capture and old URLs; tighten homepage QA to reject title placeholder and require exact source dimensions. No CV PDF, article text, factual identity or credits changed.
+- Status: source patch only; CI, screenshot inspection on same routes/viewports, production validation and intra-year chronology still pending. Do not merge before visual acceptance. Rollback by reverting this scoped commit; keep original photos in history.
+
+## 2026-12-06 · R03A screenshot review and P0 static asset follow-up
+
+- Main `79558f359f56d4f4093afa90c7debdf752495b46`; reviewed candidate `f1f2094ad5948018fc6459f90f28846de66b318a` in [PR #168](https://github.com/ewanqian/portfolio/pull/168). [Matched screenshot run 47651336447](https://github.com/ewanqian/portfolio/actions/runs/47651336447): all 3 artifacts downloaded, 16 routes / 69 samples / 150 images per revision; failed samples 33 → 3. Actually examined 16 paired Chinese desktop first folds, Chinese desktop homepage full-page pair, and Chinese/English mobile first-fold pairs for Home, Works and robot/crystal detail. Other views captured but not individually reviewed. These are pinned local builds, not live deployment.
+- AI Gala mechanical-arm frame and Crystal lobby imagery visually present; galleries have real source imagery. Wrong Observation and Symbiosis cover no longer renders on inspected static pages. Homepage desktop 646×431 and 426×284 boxes, source images contain; research titles now more descriptive. Remaining gallery crop, image provenance/redistribution and full locale/viewport checks stay open.
+- The three remaining browser failures are the same NFIR historical development board at desktop/mobile/tablet. Original PNG exists in repo (blob `6c2179b35c9e53e7c19a2f10587fc19fae57bccb`, 51,827 bytes) and was visually inspected as the six-state Processing experiment, NOT Inclusion exhibition photography. Both build copy scripts previously omitted this exact public path. Candidate patch allowlists just that file, preserves old URL, mirrors compatibility path in React, and compares copied bytes to source. Full build and new screenshots pending at the new head; no claim of browser or production pass.
+- MEDIA-02 remains P0 blocked: no verified Inclusion event photo transferred; home title panel still not acceptable. IA-01 only year-descending then title (not exact event chronology); need verified date/month for each supported ID, preserve uncertainty for undated records. R03A not approved to merge; continue on existing PR, avoid duplicate branch. No CV PDF/article/credit changes in this follow-up.
+
+
+## 2026-12-06 · R03A 素材身份与项目索引专项
+
+- 中国 AI 盛典：个人职责经艺术家明确为机器人影像和机械臂视觉；原误用他人段落的封面从展示层撤下。核对并本地保存三张对应原图，矿晶项目另保存三张原图。保留团队合作语境及原始历史素材。
+- 观察与共生、深圳坪山和 Workshop 的原封面被作者否定：暂时撤图，不替换成其他项目。原文件和历史记录保留。近期作品、研究标题、图框、归档排序及重复条目已进入候选修复。
+- Inclusion 外滩大会两张作者提供的真实现场图已在会话文件中找到，但目前连接器无法直接将该附件原始二进制传给 GitHub；尚未写入仓库。禁止宣称已有封面或以文字占位作为最终验收。
+- 本轮候选尚需截图前后对照、构建、档案/媒体校验及线上检查；详见 [R03A 交接](docs/portfolio-maintenance-os/handoffs/2026-12-06-r03a-media-index.md)。旧 PDF、文章与永久链接不变。
+
+
 ## 2026-12-06 · R01 Writing 阅读样式
 
 - 实际查看 R00 Core 03 的 Writing / BPM / Performable Music / 八件乐器桌面和手机截图。确认标题过大、标题重复、无用侧栏问题。

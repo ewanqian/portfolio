@@ -92,19 +92,18 @@ export default [
     "type": "public-node",
     "category": "Digital Environment / Exhibition",
     "summary": "扫描、数字环境、观察系统与共生关系的持续实践。",
-    "image": "/assets/public-nodes/observation-symbiosis.webp",
+    "image": null,
     "relatedWork": null,
     "timelineStage": "environment-exploration",
-    "images": [
-      "observation-symbiosis.webp"
-    ],
+    "images": [],
     "externalLink": "",
     "showOnHome": true,
     "tags": [
       "scan",
       "environment",
       "exhibition"
-    ]
+    ],
+    "imageStatus": "withheld_pending_correct_image"
   },
   {
     "id": "observe-symbiosis-pingshan",
@@ -113,12 +112,10 @@ export default [
     "type": "public-node",
     "category": "Exhibition / Digital Environment",
     "summary": "《观察与共生》进入公共展览语境的重要节点，把扫描环境、生态逻辑与数据可视化合并为可展出的环境结构。",
-    "image": "/assets/home/featured-perceptual-environments.webp",
+    "image": null,
     "relatedWork": "observe-symbiosis-exhibit-2025",
     "timelineStage": "environment-exploration",
-    "images": [
-      "featured-perceptual-environments.webp"
-    ],
+    "images": [],
     "externalLink": "",
     "showOnHome": false,
     "tags": [
@@ -126,7 +123,8 @@ export default [
       "environment",
       "exhibition",
       "pingshan"
-    ]
+    ],
+    "imageStatus": "withheld_pending_correct_image"
   },
   {
     "id": "ufo-terminal",
