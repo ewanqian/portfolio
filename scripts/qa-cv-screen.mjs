@@ -42,8 +42,8 @@ try{
    assert.equal(await page.locator('.cv-screen-downloads a[href$=".pdf"]').count(),2)
    assert.deepEqual(errors,[]);sample.passed=true
   }
-  await page.locator('.cv-screen-downloads a[href$="/profile"]').click()
-  await page.locator('.profile-editorial-hero').waitFor()
+  await page.locator('.cv-screen-downloads a').filter({hasText:'About'}).click()
+  await page.locator('#about').waitFor()
   assert.equal(await page.evaluate(()=>document.documentElement.dataset.siteLang),'en')
   await context.close();page=null
  }

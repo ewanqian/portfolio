@@ -45,7 +45,7 @@ export default function CV() {
           <div className="cv-screen-downloads">
             <a className="button primary" href={pdfUrl('ZH')} target="_blank" rel="noopener noreferrer">{isZh ? '中文 PDF' : 'Chinese PDF'} ↗</a>
             <a className="button" href={pdfUrl('EN')} target="_blank" rel="noopener noreferrer">English PDF ↗</a>
-            <Link className="button" to="/profile">{isZh ? '个人介绍' : 'Artist profile'}</Link>
+            <Link className="button" to="/" state={{ scrollTo: 'about' }}>{isZh ? '关于' : 'About'}</Link>
           </div>
           <p className="cv-release">{isZh ? '中英文 PDF · 2026 年 11 月版 · 各三页' : 'Chinese & English PDFs · November 2026 edition · Three pages each'}</p>
           <p><a href="/works/microwaves-shanghai-2026/index.html">{isZh ? '2026.12.04 · SiGNO MICROWAVES SERIES · 月球无需真实存在' : '2026.12.04 · SiGNO MICROWAVES SERIES · The Moon Need Not Be Real'} ↗</a></p>
