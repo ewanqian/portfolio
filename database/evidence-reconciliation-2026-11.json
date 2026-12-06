@@ -420,7 +420,7 @@
       ],
       "existing_references": {
         "public_url": "https://ewanqian.site/works/observation-and-symbiosis.html",
-        "cover_path": "/assets/raw-library/observation-symbiosis-large.webp",
+        "cover_path": null,
         "legacy_ids": [
           "observe-symbiosis-exhibit-2025",
           "observe-symbiosis-workshop-2026",
@@ -432,7 +432,7 @@
           "projects/observe-symbiosis-exhibit-2025.md"
         ]
       },
-      "media_review": "image_path_registered_rights_and_file_not_fully_audited",
+      "media_review": "Artist identified the assigned Observation and Symbiosis, Pingshan and Workshop images as incorrect. Withhold display covers until distinct verified original media are available; retain source records and bytes.",
       "credit_review": "individual_role_requires_original_credit_or_artist_confirmed_internal_document",
       "priority": "P2-source-discovery",
       "next_action": "assign precise licensed photos and original render to 2025/2026 versions; 2023 K11 namesake relationship not assumed"

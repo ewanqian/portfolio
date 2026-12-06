@@ -312,7 +312,7 @@ export default [
   {
     "id": "glance-thousand-install-2023",
     "title": "一眼万千",
-    "subtitle": "生成视觉 · 古桥投影装置",
+    "subtitle": "安昌光影艺术季 2023《焕然·安昌》 · 生成视觉与古桥投影",
     "years": "2023",
     "type": "light-art-exhibition",
     "summary": "生成的花朵、线状网络与光点被投射到绍兴安昌的古桥及石阶，让经过桥面的人、时间与地方记忆共同进入影像。",
@@ -591,8 +591,7 @@ export default [
       "exhibition",
       "data visualization"
     ],
-    "coverImage": "featured-perceptual-environments.webp",
-    "image": "/assets/home/featured-perceptual-environments.webp",
+    "image": null,
     "showOnHome": false,
     "relatedNodes": [
       "observation-and-symbiosis",
@@ -620,7 +619,8 @@ export default [
         "url": "https://github.com/ewanqian/portfolio/blob/main/projects/observe-symbiosis-exhibit-2025.md"
       }
     ],
-    "priority": 13
+    "priority": 13,
+    "imageStatus": "withheld_pending_correct_image"
   },
   {
     "id": "observe-symbiosis-workshop-2026",
@@ -636,8 +636,7 @@ export default [
       "method",
       "digital memory"
     ],
-    "coverImage": "featured-perceptual-environments.webp",
-    "image": "/assets/home/featured-perceptual-environments.webp",
+    "image": null,
     "showOnHome": false,
     "relatedNodes": [
       "observation-and-symbiosis",
@@ -665,7 +664,8 @@ export default [
         "url": "https://github.com/ewanqian/portfolio/blob/main/projects/observe-symbiosis-workshop-2026.md"
       }
     ],
-    "priority": 14
+    "priority": 14,
+    "imageStatus": "withheld_pending_correct_image"
   },
   {
     "id": "rain-singapore-visual-2026",
@@ -1279,7 +1279,7 @@ export default [
       "terrain data",
       "generative imagery"
     ],
-    "image": "/assets/raw-library/observation-symbiosis-large.webp",
+    "image": null,
     "showOnHome": true,
     "lifecycle": "public_ready",
     "relatedNodes": [
@@ -1298,7 +1298,8 @@ export default [
         "url": "https://ewanqian.site/works/observation-and-symbiosis.html"
       }
     ],
-    "priority": 2
+    "priority": 2,
+    "imageStatus": "withheld_pending_correct_image"
   },
   {
     "id": "system-ersha-2026",
