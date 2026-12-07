@@ -48,6 +48,19 @@ const latticeSourceTo = path.join(root, 'dist', 'projects', 'no-further-input-re
 const latticeSourceCount = copyDirRecursive(latticeSourceFrom, latticeSourceTo)
 console.log(`Copied ${latticeSourceCount} NFI lattice source file(s) → dist/projects/no-further-input-required/NFI_Lattice_Three/`)
 
+// Explicit public asset already referenced by the standalone NFIR artwork page.
+// Preserve its existing URL and original bytes; do not publish the entire project tree.
+const nfirBoardPath = 'projects/no-further-input-required/NFI_Artwork_P3D/captures/A001/front-board.png'
+const nfirBoardSource = path.join(root, nfirBoardPath)
+for (const outputRoot of [path.join(root, 'dist')]) {
+  const target = path.join(outputRoot, nfirBoardPath)
+  fs.mkdirSync(path.dirname(target), { recursive: true })
+  fs.copyFileSync(nfirBoardSource, target)
+  if (!fs.readFileSync(nfirBoardSource).equals(fs.readFileSync(target))) {
+    throw new Error(`NFIR development board differs from source: ${target}`)
+  }
+}
+
 // Personal A/V Instrument demos stay next to their workshop source, then are
 // copied into dist so the canonical editable version remains under workshops/.
 const demoFrom = path.join(root, 'workshops', 'personal-av-instrument', 'demos')

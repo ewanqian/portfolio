@@ -142,6 +142,19 @@ if (fs.existsSync(sourceWorksDir)) {
   console.log(`Copied ${copied.length} standalone work entry(s) → dist/works/ + dist/portfolio/works/: ${copied.join(', ')}`)
 }
 
+// Explicit public asset already referenced by the standalone NFIR artwork page.
+// Preserve its existing URL and original bytes; do not publish the entire project tree.
+const nfirBoardPath = 'projects/no-further-input-required/NFI_Artwork_P3D/captures/A001/front-board.png'
+const nfirBoardSource = path.join(repoRoot, nfirBoardPath)
+for (const outputRoot of [distRoot, portfolioDistRoot]) {
+  const target = path.join(outputRoot, nfirBoardPath)
+  fs.mkdirSync(path.dirname(target), { recursive: true })
+  fs.copyFileSync(nfirBoardSource, target)
+  if (!fs.readFileSync(nfirBoardSource).equals(fs.readFileSync(target))) {
+    throw new Error(`NFIR development board differs from source: ${target}`)
+  }
+}
+
 // Workshop demos remain canonical under workshops/personal-av-instrument/demos.
 // Publish both the short /lab path and the canonical /workshops path so public
 // teaching pages can use stable relative links without maintaining duplicate source.

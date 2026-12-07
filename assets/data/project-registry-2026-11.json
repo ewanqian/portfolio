@@ -18,7 +18,7 @@
       "year": "2026",
       "category": "Exhibition",
       "url": "https://ewanqian.site/works/no-further-input-required.html",
-      "image": null,
+      "image": "/assets/projects/no-further-input-required/inclusion-landscape.webp",
       "variants": []
     },
     {
@@ -76,7 +76,7 @@
       "year": "2026",
       "category": "Production",
       "url": "https://virtura.space/work/natgeo-crystal.html",
-      "image": "https://virtura.space/VIRTURA_WEBSITE_ASSETS/02_NATGEO_CRYSTAL/space-lobby.jpg",
+      "image": "/assets/projects/natgeo-crystal-2026/space-lobby.jpg",
       "variants": []
     },
     {
@@ -86,7 +86,7 @@
       "year": "2026",
       "category": "Production",
       "url": "https://virtura.space/work/ai-gala.html",
-      "image": "https://virtura.space/VIRTURA_WEBSITE_ASSETS/01_AI_GALA/detail_01_mapping.jpg",
+      "image": "/assets/projects/china-ai-gala-2026/mechanical-arm.jpg",
       "variants": []
     },
     {
