@@ -42,13 +42,13 @@ function Workshops() {
           <div className="container workshops-hero-grid">
             <div>
               <div className="eyebrow">Workshops / Public Programs</div>
-              <h1>{isZh ? '从实际举办的工作坊，回到创作现场。' : 'Workshops rooted in delivered practice.'}</h1>
+              <h1>{isZh ? '工作坊与教学资料' : 'Workshops & teaching materials'}</h1>
             </div>
             <div className="workshops-hero-copy">
               <p>
                 {isZh
-                  ? '这里记录已举办的公众工作坊与可复用的教学方法。以活动对外正式名称、实际日期和公开履历为准，不把研发原型或历史策划名称当作额外举办的课程。'
-                  : 'A record of delivered public workshops and the methods behind them. Public event titles, actual dates and verified teaching credits take precedence over earlier proposals and research prototypes.'}
+                  ? '已举办的工作坊按日期整理，包含活动记录与教学资料。研究原型和后续教材另列。'
+                  : 'Past workshops are listed by date, with event records and teaching materials. Research prototypes and further resources are listed separately.'}
               </p>
             </div>
           </div>
@@ -69,7 +69,7 @@ function Workshops() {
         <section className="section workshop-structure-section">
           <div className="container">
             <div className="eyebrow">{isZh ? '研究与后续方法' : 'Research & further methods'}</div>
-            <h2 className="section-title">{isZh ? '教学原型与教材，保留在研究档案中' : 'Teaching prototypes remain in the research archive'}</h2>
+            <h2 className="section-title">{isZh ? '教材与教学研究' : 'Teaching materials & research'}</h2>
             <p>
               {isZh
                 ? '极简输入实验室、场景铸造 Reader 和演出 Copilot 记录的是持续发展的方法、教材与测试，不代表另有同名工作坊已经举办。'

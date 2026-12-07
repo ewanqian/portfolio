@@ -7,6 +7,9 @@ const imagePathOverrides = {
 }
 
 const imageIdOverrides = {
+  'no-further-input-required': '/assets/projects/no-further-input-required/inclusion-landscape.webp',
+  'china-ai-gala-2026': '/assets/projects/china-ai-gala-2026/mechanical-arm.jpg',
+  'natgeo-crystal-2026': '/assets/projects/natgeo-crystal-2026/space-lobby.jpg',
   'ar-shenzhen-resort-2022': '/portfolio/assets/web-candidates/ar-shenzhen-info-resort-sohu.webp',
   'babel-bottle': '/portfolio/assets/raw-library/event-2025-babel-bottle-new-media-artist-simulator-exhibition.webp',
   'can-festival': '/portfolio/assets/public-nodes/can-festival.webp',

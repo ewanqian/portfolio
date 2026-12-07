@@ -49,12 +49,14 @@ const all=[...routes.values()]
 const core=all.filter(x=>!['permanent-record','legacy-page'].includes(x.family))
 const archive=all.filter(x=>['permanent-record','legacy-page'].includes(x.family))
 const writing=core.filter(x=>x.path==='/#/writing'||x.path.startsWith('/#/writing/'))
-const selected=(scope==='writing'?writing:scope==='core'?core:scope==='archive'?archive:all).filter((_,i)=>i%shards===shard)
+const r05Paths=new Set(['/','/#/workshops','/#/works','/#/projects/china-ai-gala','/#/projects/natgeo-crystal','/works/no-further-input-required.html','/works/projects/no-further-input-required.html','/works/projects/china-ai-gala-2026.html','/works/projects/natgeo-crystal-2026.html'])
+const r05=all.filter(x=>r05Paths.has(x.path))
+const selected=(scope==='r05'?r05:scope==='writing'?writing:scope==='core'?core:scope==='archive'?archive:all).filter((_,i)=>i%shards===shard)
 const inventory={schema:'portfolio.site-inventory.v1',sourceCommit:process.env.QA_SOURCE_SHA||process.env.GITHUB_SHA||null,site,total:all.length,core:core.length,archive:archive.length,pages:all,external,ignored,limitations:['Root canonical pages and unique hash routes; mirrored /portfolio URLs are compatibility aliases, not duplicate artwork pages','Unlinked arbitrary assets, workshop demo subroutes and external hosts are outside this first inventory; log new public links during review.']}
 fs.writeFileSync(path.join(out,'inventory.json'),JSON.stringify(inventory,null,2)+'\n')
 const browser=await chromium.launch({headless:true,args:['--no-sandbox']})
 const report={schema:'portfolio.site-evidence.v1',label,scope,shard,shards,site,captureAt:new Date().toISOString(),sourceCommit:inventory.sourceCommit,results:[],limitations:['Chromium only; human composition review pending','Long pages captured at first fold, middle and end, not complete pixel coverage','No autoplay or hardware interaction; external images/links may fail independently','Production observed URL/time is not proof of exact deployed commit']}
-const configs=[{id:'desktop',width:1440,height:900},{id:'mobile',width:390,height:844},...(scope==='writing'?[{id:'tablet',width:768,height:900}]:[])]
+const configs=[{id:'desktop',width:1440,height:900},{id:'mobile',width:390,height:844},...(['writing','r05'].includes(scope)?[{id:'tablet',width:768,height:900}]:[])]
 const languages=scope==='archive'?['zh']:['zh','en']
 const sleep=(ms)=>new Promise(r=>setTimeout(r,ms))
 const safe=s=>s.replace(/[^a-zA-Z0-9._-]/g,'-').replace(/^-+|-+$/g,'').slice(0,110)||'home'
