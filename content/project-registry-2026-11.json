@@ -66,9 +66,9 @@
       "year": "2026",
       "category": "Exhibition",
       "url": "https://ewanqian.site/works/no-further-input-required.html",
-      "image": null,
+      "image": "/assets/projects/no-further-input-required/inclusion-landscape.webp",
       "note": "作品页",
-      "image_status": "approved direct portfolio cover missing; organizer photo gallery linked instead; no substitution",
+      "image_status": "owner supplied original Inclusion exhibition photograph; original watermark and aspect retained; wider redistribution rights not independently verified",
       "external_media": [
         {
           "type": "curator_exhibition_gallery",
@@ -177,7 +177,7 @@
       "year": "2026",
       "category": "Production",
       "url": "https://virtura.space/work/natgeo-crystal.html",
-      "image": "https://virtura.space/VIRTURA_WEBSITE_ASSETS/02_NATGEO_CRYSTAL/space-lobby.jpg",
+      "image": "/assets/projects/natgeo-crystal-2026/space-lobby.jpg",
       "note": "项目页"
     },
     {
@@ -187,8 +187,9 @@
       "year": "2026",
       "category": "Production",
       "url": "https://virtura.space/work/ai-gala.html",
-      "image": "https://virtura.space/VIRTURA_WEBSITE_ASSETS/01_AI_GALA/detail_01_mapping.jpg",
-      "note": "合作项目页"
+      "image": "/assets/projects/china-ai-gala-2026/mechanical-arm.jpg",
+      "note": "VIRTURA 合作开场秀；个人职责：机器人影像与机械臂视觉制作。",
+      "image_status": "artist_confirmed_role; selected source frame inspected"
     },
     {
       "id": "kashiwa-titan-2025",

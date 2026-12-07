@@ -13,11 +13,23 @@ const entries = {
  'titan':{zh:['柏大辅《TITAN》','2025 · BO LIVE 深圳','现场视觉制作'],en:['KASHIWA Daisuke — TITAN','2025 · BO LIVE Shenzhen','Live visual production']},
  'system-ersha-2026':{zh:['SYSTEM × 二砂','2026 · 郑州','空间采集与点云影像'],en:['SYSTEM × ERSHA','2026 · Zhengzhou','Spatial capture and point-cloud imagery']},
  'digital-garden-visual-2025':{zh:['数字游园','2025 · 西安万象城','公共空间影像'],en:['Digital Garden','2025 · Xi’an MixC','Public-space imagery']},
- 'china-ai-gala-2026':{zh:['中国 AI 盛典','2026 · 开场秀','舞台影像制作'],en:['China AI Gala','2026 · Opening show','Stage visual production']}
+ 'china-ai-gala-2026':{zh:['中国 AI 盛典','2026 · 开场秀','机器人影像与机械臂视觉'],en:['China AI Gala','2026 · Opening show','Robotic imagery and mechanical-arm visuals']}
 }
 function ProjectGrid({items,language,featured=false}){
  return <div className={'selected-project-grid editorial-work-grid'+(featured?' editorial-recent-grid':' editorial-previous-grid')}>
   {items.map(work=>{const local=localizeWork(work,language);const [title,context,role]=entries[work.id]?.[language]||[local.title,local.years,local.subtitle];const url=getWorkTargetUrl(work);return <article key={work.id} data-work-id={work.id} className="selected-project-card editorial-work-card"><a href={url} className="selected-project-thumb editorial-work-image" aria-label={title}><WorkCover editorial work={work} title={title} lazy={!featured}/></a><div className="selected-project-content editorial-work-copy"><h3><a href={url}>{title}</a></h3><div className="editorial-work-meta"><span>{context}</span></div><div className="editorial-work-role">{role}</div></div></article>})}
  </div>
 }
-export default function SelectedWorks(){const {language}=useLanguage();const zh=language==='zh';const selected=pickWorksByIds(works,homeMainlineWorkIds);return <section id="works" data-curation="canonical" className="selected-projects-section editorial-work-section"><div className="container"><div className="editorial-work-heading"><h2>{zh?'近期作品':'Recent works'}</h2><span>2026</span></div><ProjectGrid items={selected.slice(0,2)} featured language={language}/><div className="editorial-work-heading editorial-previous-heading"><h2>{zh?'作品与合作':'Works & collaborations'}</h2><a href="#/works">{zh?'全部项目':'All works'} ↗</a></div><ProjectGrid items={selected.slice(2)} language={language}/></div></section>}
+// Keep every existing homepage project; reorganize only its presentation.
+const production = new Set(['system-ersha-2026','digital-garden-visual-2025','china-ai-gala-2026'])
+export default function SelectedWorks({part='all'}){
+ const {language}=useLanguage();const zh=language==='zh';
+ const selected=pickWorksByIds(works,homeMainlineWorkIds),older=selected.slice(2);
+ const recent=<section id="works" data-curation="canonical" className="selected-projects-section editorial-work-section r05-section"><div className="container"><div className="editorial-work-heading"><h2>{zh?'近期作品':'Recent works'}</h2><a href="#/works">{zh?'全部作品':'All works'} ↗</a></div><ProjectGrid items={selected.slice(0,2)} featured language={language}/></div></section>;
+ const historical=<section id="previous-works" className="selected-projects-section editorial-work-section r05-section"><div className="container"><div className="editorial-work-heading"><h2>{zh?'早期作品与现场合作':'Earlier works & live collaborations'}</h2><a href="#/works">{zh?'完整作品目录':'Work index'} ↗</a></div><ProjectGrid items={older.filter(w=>!production.has(w.id))} language={language}/></div></section>;
+ const collaborations=<section id="production" className="selected-projects-section editorial-work-section r05-section"><div className="container"><div className="editorial-work-heading"><h2>{zh?'合作制作':'Collaborative production'}</h2><a href="#/production">{zh?'制作档案':'Production records'} ↗</a></div><ProjectGrid items={older.filter(w=>production.has(w.id)).sort((a,b)=>Number(b.years?.slice(0,4)||0)-Number(a.years?.slice(0,4)||0))} language={language}/></div></section>;
+ if(part==='recent')return recent;
+ if(part==='production')return collaborations;
+ if(part==='earlier')return historical;
+ return <>{recent}{historical}{collaborations}</>;
+}

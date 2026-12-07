@@ -32,14 +32,14 @@
       ],
       "existing_references": {
         "public_url": "https://ewanqian.site/works/no-further-input-required.html",
-        "cover_path": null,
+        "cover_path": "/assets/projects/no-further-input-required/inclusion-landscape.webp",
         "legacy_ids": [],
         "source_docs": []
       },
-      "media_review": "no approved local cover path; curatorial gallery is public, copying source media still requires credit/license review",
+      "media_review": "Owner supplied two original exhibition photographs for portfolio use; watermarks retained; photographer and wider redistribution rights not independently verified.",
       "credit_review": "individual_role_requires_original_credit_or_artist_confirmed_internal_document",
       "priority": "P2-source-discovery",
-      "next_action": "link approved official gallery images from curatorial source, preserve author/copyright and correct reported final length vs old drafts"
+      "next_action": "Verify actual browser display, captions and publication; preserve source credits and clarify individual photographer if available."
     },
     {
       "project_id": "drop-flow",
@@ -159,11 +159,11 @@
       ],
       "existing_references": {
         "public_url": "https://virtura.space/work/natgeo-crystal.html",
-        "cover_path": "https://virtura.space/VIRTURA_WEBSITE_ASSETS/02_NATGEO_CRYSTAL/space-lobby.jpg",
+        "cover_path": "/assets/projects/natgeo-crystal-2026/space-lobby.jpg",
         "legacy_ids": [],
         "source_docs": []
       },
-      "media_review": "image_path_registered_rights_and_file_not_fully_audited",
+      "media_review": "original team file visually inspected and copied byte-for-byte to local repository; external redistribution rights unresolved",
       "credit_review": "individual_role_requires_original_credit_or_artist_confirmed_internal_document",
       "priority": "P1-verify-media-and-role",
       "next_action": "audit exact media, external attribution and official venue records"
@@ -187,12 +187,12 @@
       ],
       "existing_references": {
         "public_url": "https://virtura.space/work/ai-gala.html",
-        "cover_path": "https://virtura.space/VIRTURA_WEBSITE_ASSETS/01_AI_GALA/detail_01_mapping.jpg",
+        "cover_path": "/assets/projects/china-ai-gala-2026/mechanical-arm.jpg",
         "legacy_ids": [],
         "source_docs": []
       },
-      "media_review": "image_path_registered_rights_and_file_not_fully_audited",
-      "credit_review": "individual_role_requires_original_credit_or_artist_confirmed_internal_document",
+      "media_review": "original team file visually inspected and copied byte-for-byte to local repository; external redistribution rights unresolved",
+      "credit_review": "artist confirmed robot imagery and mechanical-arm visuals; other opening-show content must not be attributed to him",
       "priority": "P1-verify-media-and-role",
       "next_action": "audit exact media, external attribution and official venue records"
     },
