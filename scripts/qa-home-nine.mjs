@@ -62,7 +62,7 @@ try{
    const grid=document.querySelector('.editorial-work-grid')
    const research=document.querySelector('.home-current-research')?.innerText||''
    return {title:document.title,cards:cards.length,columns:grid?new Set(cards.map(c=>Math.round(c.getBoundingClientRect().left))).size:0,
-     images,hasBpmReport:research.includes('BPM System 2026'),hasProfileLink:!!document.querySelector('a[href$="/profile"]'),hasAbout:!!document.querySelector('#about'),hasLinks:!!document.querySelector('#artist-links'),firstIds:cards.slice(0,2).map(c=>c.dataset.workId),singleImages:cards.every(c=>c.querySelectorAll('img').length===1),nfiSource:cards.find(c=>c.dataset.workId==='no-further-input-required')?.querySelector('img')?.getAttribute('src')||null,sectionNavigation:document.querySelectorAll('.r05-section-nav button').length,
+     images,hasBpmReport:research.includes('BPM System 2026'),hasProfileLink:!!document.querySelector('a[href$="/profile"]'),hasAbout:!!document.querySelector('#about'),hasLinks:!!document.querySelector('#artist-links'),firstIds:cards.slice(0,2).map(c=>c.dataset.workId),singleImages:cards.every(c=>c.querySelectorAll('img').length===1),nfiSource:cards.find(c=>c.dataset.workId==='no-further-input-required')?.querySelector('img')?.getAttribute('src')||null,sectionNavigation:document.querySelectorAll('.r05-section-nav button').length,headerClearance:(()=>{const a=document.querySelector('.r05-content .editorial-work-heading'),b=document.querySelector('.topbar');return !a||!b?false:a.getBoundingClientRect().top>=b.getBoundingClientRect().bottom-1})(),
      horizontalOverflow:document.documentElement.scrollWidth>innerWidth+2,
      intro:document.querySelector('.editorial-intro-copy')?.innerText?.slice(0,350)}
   })()`)
@@ -73,7 +73,7 @@ try{
  }
  const bad=report.samples.flatMap(s=>s.images.filter(x=>x.error||!x.link||!x.title||(x.titleCover||!x.naturalWidth||x.naturalWidth<1000)).map(x=>({mode:s.mode,...x})))
  report.failures=bad
- report.passed=report.samples.every(s=>s.cards===expectedCount&&new Set(s.images.map(i=>i.link)).size===expectedCount&&s.hasBpmReport&&!s.hasProfileLink&&s.hasAbout&&s.hasLinks&&s.singleImages&&s.nfiSource==='/assets/projects/no-further-input-required/inclusion-landscape.webp'&&s.sectionNavigation===6&&s.firstIds.join(',')==='microwaves-shanghai-2026,no-further-input-required'&&!s.horizontalOverflow)&&bad.length===0
+ report.passed=report.samples.every(s=>s.cards===expectedCount&&new Set(s.images.map(i=>i.link)).size===expectedCount&&s.hasBpmReport&&!s.hasProfileLink&&s.hasAbout&&s.hasLinks&&s.singleImages&&s.nfiSource==='/assets/projects/no-further-input-required/inclusion-landscape.webp'&&s.sectionNavigation===6&&s.headerClearance&&s.firstIds.join(',')==='microwaves-shanghai-2026,no-further-input-required'&&!s.horizontalOverflow)&&bad.length===0
  fs.writeFileSync(path.join(dir,'report.json'),JSON.stringify(report,null,2)+'\n')
  if(!report.passed)process.exitCode=2
 }catch(e){console.error('QA ERROR',String(e));report.error=String(e);fs.writeFileSync(path.join(dir,'report.json'),JSON.stringify(report,null,2)+'\n');process.exitCode=2}
