@@ -1,9 +1,8 @@
-import React from 'react'
 import { Link } from 'react-router-dom'
 import Header from '../components/layout/Header'
 import Footer from '../components/layout/Footer'
 import works from '../data/generated/works'
-import { getDisplayImage, getWorkTargetUrl } from '../data/siteDisplay'
+import { getDisplayImage, getWorkTargetUrl, sortWorksForArchive } from '../data/siteDisplay'
 import { productionWorkIds, pickWorksByIds } from '../data/siteTaxonomy'
 import { useLanguage } from '../i18n/LanguageContext.jsx'
 import { localizeWork } from '../i18n/content.js'
@@ -216,15 +215,13 @@ function ProductionRecordCard({ work, language }) {
 
   return (
     <article className="production-record-card">
-      <a href={target} className="production-record-image" aria-label={localizedWork.title}>
-        <img src={getDisplayImage(work)} alt="" loading="lazy" />
-      </a>
+      {getDisplayImage(work) ? <a href={target} className="production-record-image" aria-label={localizedWork.title}><img src={getDisplayImage(work)} alt="" loading="lazy" /></a> : null}
       <div className="production-record-copy">
         <div className="works-meta-row">
           <span>{localizedWork.years}</span>
-          <span>{localizedWork.type}</span>
+          <span>{localizedWork.subtitle}</span>
         </div>
-        <h3>{localizedWork.title}</h3>
+        <h3><a href={target}>{localizedWork.title}</a></h3>
         <p>{localizedWork.summary}</p>
         <a href={target} className="text-link">{language === 'en' ? 'Open record' : '查看记录'}</a>
       </div>
@@ -240,32 +237,21 @@ const Production = () => {
   const faqs = faqsByLanguage[language]
   const pricingCards = pricingCardsByLanguage[language]
   const contactChecklist = contactChecklistByLanguage[language]
-  const productionWorks = pickWorksByIds(works, productionWorkIds)
+  const productionWorks = sortWorksForArchive(pickWorksByIds(works, productionWorkIds))
 
   return (
     <>
       <Header />
       <main className="page-production">
+        <div className="container index-heading">
+          <h1>{language === 'en' ? 'Production & collaboration' : '制作与合作'}</h1>
+          <nav>{[['services','合作类型','Services'],['delivery','交付规格','Delivery'],
+            ['pricing','报价','Pricing'],['contact','联系','Contact']].map(([id,zh,en])=>
+              <Link key={id} to={'/production#'+id} state={{scrollTo:id}}>{language==='en'?en:zh}</Link>)}</nav>
+        </div>
         <section className="section">
           <div className="container">
-            <div className="eyebrow">Production</div>
-            <h1 className="section-title">{language === 'en' ? 'Production and Collaboration' : '制作与合作'}</h1>
-            <p className="section-intro">
-              {language === 'en'
-                ? 'Production gathers collaboration records, stage visual projects, delivery references, and service formats across live visuals, spatial image work, immersive content, and audiovisual systems.'
-                : 'Production 整理合作记录、舞台视觉项目、交付参考与制作方式，覆盖现场视觉、空间影像、沉浸内容和音画系统。'}
-            </p>
-          </div>
-        </section>
-
-        <section className="section">
-          <div className="container">
-            <h2 className="section-title">{language === 'en' ? 'Production Records' : '制作项目'}</h2>
-            <p className="section-intro">
-              {language === 'en'
-                ? 'Concert visuals, public-space content, festival delivery, and system-facing records are presented here as production references.'
-                : '演唱会视觉、公共空间内容、音乐节交付和系统型项目在这里作为制作参考集中呈现。'}
-            </p>
+            <h2 className="section-title">{language === 'en' ? 'Projects' : '制作项目'}</h2>
             <div className="production-record-grid">
               {productionWorks.map((work) => (
                 <ProductionRecordCard key={work.id} work={work} language={language} />
@@ -320,7 +306,7 @@ const Production = () => {
           </div>
         </section>
 
-        <section className="section">
+        <section id="services" className="section">
           <div className="container">
             <h2 className="section-title">{language === 'en' ? 'Service Categories' : '合作类型 / Service Categories'}</h2>
             <p className="section-intro">
@@ -362,7 +348,7 @@ const Production = () => {
           </div>
         </section>
 
-        <section className="section">
+        <section id="delivery" className="section">
           <div className="container">
             <h2 className="section-title">{language === 'en' ? 'Delivery Specs and Playback Support' : '交付规格与播放支持 / Delivery Specs'}</h2>
             <div className="viewer-specs-grid-full">
@@ -402,7 +388,7 @@ const Production = () => {
           </div>
         </section>
 
-        <section className="section">
+        <section id="pricing" className="section">
           <div className="container">
             <h2 className="section-title">{language === 'en' ? 'Pricing' : 'Pricing / 报价'}</h2>
             <div className="pricing-tiers-full">

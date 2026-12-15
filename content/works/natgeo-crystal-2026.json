@@ -16,7 +16,7 @@
     "experience centre",
     "panorama"
   ],
-  "image": "https://virtura.space/VIRTURA_WEBSITE_ASSETS/02_NATGEO_CRYSTAL/space-lobby.jpg",
+  "image": "/assets/projects/natgeo-crystal-2026/space-lobby.jpg",
   "showOnHome": false,
   "lifecycle": "completed",
   "relatedNodes": [],

@@ -14,7 +14,7 @@ const labels = {
 }
 
 export default function CV() {
-  const { language, setLanguage } = useLanguage()
+  const { language } = useLanguage()
   const isZh = language === 'zh'
   const location = useLocation()
   const title = id => labels[id]?.[isZh ? 0 : 1] || id
@@ -35,10 +35,6 @@ export default function CV() {
         <div className="cv-screen-intro">
           <div className="cv-screen-topline">
             <p className="eyebrow">CURRICULUM VITAE</p>
-            <div className="cv-language" role="group" aria-label={isZh ? '履历语言' : 'CV language'}>
-              <button type="button" aria-pressed={isZh} onClick={() => setLanguage('zh')}>中文</button>
-              <button type="button" aria-pressed={!isZh} onClick={() => setLanguage('en')}>English</button>
-            </div>
           </div>
           <h1>{isZh ? '钱誉文' : 'Ewan Qian'}<span>{isZh ? 'Ewan Qian / 履历' : '钱誉文 / CV'}</span></h1>
           <p className="cv-screen-lead">{isZh ? '独立媒体艺术家、现场视觉创作者，VIRTURA 联合发起人。' : 'Independent media artist, live visual performer and co-founder of VIRTURA.'}</p>

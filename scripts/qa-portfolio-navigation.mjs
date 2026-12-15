@@ -1,0 +1,92 @@
+// Run against a local React production build. External assets and playback are out of scope.
+import assert from 'node:assert/strict'
+import fs from 'node:fs'
+const projectCount = JSON.parse(fs.readFileSync('content/project-registry-2026-11.json')).projects.length
+import { pathToFileURL } from 'node:url'
+const { chromium } = await import(
+  process.env.QA_PLAYWRIGHT ? pathToFileURL(process.env.QA_PLAYWRIGHT).href : 'playwright'
+)
+const origin = (process.env.QA_ORIGIN || 'http://127.0.0.1:4173').replace(/\/$/, '')
+const browser = await chromium.launch({ executablePath: process.env.CHROME_BIN || undefined, headless: true })
+const ids = ['works', 'reading', 'previous-works', 'production', 'about', 'artist-links']
+try {
+  for (const [width, height] of [
+    [390, 844],
+    [768, 900],
+    [1440, 900],
+    [1051, 800],
+    [320, 720],
+  ]) {
+    for (const language of ['zh', 'en']) {
+      const page = await browser.newPage({
+        viewport: { width, height },
+        reducedMotion: language === 'zh' ? 'reduce' : 'no-preference',
+      })
+      page.setDefaultTimeout(4800)
+      await page.addInitScript((lang) => localStorage.setItem('portfolio-lang', lang), language)
+      await page.route('**/*', (route) =>
+        route
+          .request()
+          .url()
+          .startsWith(origin + '/')
+          ? route.continue()
+          : route.abort(),
+      )
+      const runtimeErrors = []
+      page.on('pageerror', (e) => runtimeErrors.push(e.message))
+      await page.goto(origin)
+      const nav = page.locator('.r05-section-nav')
+      const toggle = page.locator('.r05-mobile-directory-toggle')
+      const mobile = width <= 1050
+      const masthead = page.locator('.topbar')
+      assert.ok((await masthead.boundingBox()).height <= 63, 'Top bar height')
+      assert.equal(await toggle.isVisible(), mobile)
+      if (mobile) {
+        await toggle.click()
+        await page.keyboard.press('Escape')
+        assert.equal(await nav.isVisible(), false)
+        assert.ok(await toggle.evaluate((el) => document.activeElement === el))
+        await page.locator('#menuToggle').click()
+        await page.locator('#site-nav').waitFor({ state: 'visible' })
+        await page.keyboard.press('Escape')
+        assert.equal(await page.locator('#site-nav').isVisible(), false)
+      }
+      for (const [i, id] of ids.entries()) {
+        if (mobile) await toggle.click()
+        await nav.locator('button').nth(i).click()
+        await page.waitForFunction((id) => document.activeElement.id === id, id)
+        const rect = await page.locator('#' + id).boundingBox()
+        assert.ok(rect.y >= 54 && rect.y < height, id + ' at ' + rect.y)
+        assert.equal(await nav.isVisible(), !mobile)
+      }
+      await page.goto(origin + '/#/archive')
+      const search = page.locator('input[type="search"]')
+      await search.waitFor()
+      const rows = page.locator('.archive-line')
+      const allIds = await rows.evaluateAll((rs) => rs.map((r) => r.dataset.recordId))
+      assert.equal(new Set(allIds).size, allIds.length)
+      assert.equal(await page.locator('.archive-group').first().locator('.archive-line').count(), projectCount)
+      for (const term of ['外滩', 'Izel Yang', 'TIMER']) {
+        await search.fill(term)
+        assert.ok((await rows.count()) > 0, term)
+      }
+      await search.fill('zzzzzzzzzz')
+      await page.locator('.archive-empty button').click()
+      assert.equal(await rows.count(), allIds.length)
+      await page.locator('.archive-search select').selectOption('Production')
+      assert.ok((await rows.count()) > 0 && (await rows.count()) < projectCount)
+      await page.goto(origin + '/#/production')
+      await page.locator('.index-heading nav a').last().click()
+      await page.waitForFunction(
+        () => document.getElementById('contact')?.getBoundingClientRect().top < innerHeight,
+      )
+      assert.ok((await page.locator('#contact').boundingBox()).y >= 54)
+      assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1), false)
+      assert.deepEqual(runtimeErrors, [])
+      console.log(width, language, allIds.length, 'records • 6 jumps • search, filter, contact OK')
+      await page.close()
+    }
+  }
+} finally {
+  await browser.close()
+}

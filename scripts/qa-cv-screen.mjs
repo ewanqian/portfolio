@@ -22,7 +22,7 @@ try{
   await page.goto(origin+prefix+'/#/cv',{waitUntil:'networkidle'})
   for(const lang of ['zh','en']){
    const sample={prefix,width,lang,chapters:[],errors};report.samples.push(sample)
-   await page.locator('.cv-language button').nth(lang==='zh'?0:1).click()
+   await page.locator('.topbar .language-toggle button').nth(lang==='zh'?0:1).click()
    await page.waitForFunction(l=>document.documentElement.dataset.siteLang===l,lang)
    assert.equal(await page.locator('.cv-screen-row').count(),ids.length)
    const rows=await page.locator('.cv-screen-row').evaluateAll(els=>els.map(e=>({id:e.dataset.recordId,text:e.querySelector('span').textContent,href:e.getAttribute('href')})))

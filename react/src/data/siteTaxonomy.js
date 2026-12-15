@@ -29,7 +29,9 @@ export const productionWorkIds = [
   'digital-garden-visual-2025',
   'ar-shenzhen-resort-2022',
   'hallu-resonance-live-2024',
-  'glance-thousand-install-2023'
+  'china-ai-gala-2026',
+  'natgeo-crystal-2026',
+  'system-ersha-2026'
 ]
 
 export function pickWorksByIds(works, ids) {

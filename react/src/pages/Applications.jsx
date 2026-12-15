@@ -1,5 +1,3 @@
-import { useMemo, useState } from 'react'
-import { Link } from 'react-router-dom'
 import Header from '../components/layout/Header'
 import Footer from '../components/layout/Footer'
 import { useLanguage } from '../i18n/LanguageContext.jsx'
@@ -294,60 +292,27 @@ function ApplicationCard({app,zh}){
     </div>
     <div className="application-availability">{app.platform}</div>
     <div className="application-actions">
-      <a className="application-launch" href={app.href} target="_blank" rel="noopener noreferrer">{zh?'打开应用 / Launch':'Open app / Launch'} <span aria-hidden="true">↗</span></a>
-      <a className="application-source" href={app.github} target="_blank" rel="noopener noreferrer" aria-label={`Open source for ${app.name}`}>SOURCE ↗</a>
+      <a className="application-launch" href={app.href} target="_blank" rel="noopener noreferrer">{zh?'打开应用':'Open app'} <span aria-hidden="true">↗</span></a>
+      <a className="application-source" href={app.github} target="_blank" rel="noopener noreferrer" aria-label={`Open source for ${app.name}`}>{zh?'源代码':'Source'} ↗</a>
     </div>
   </article>
 }
 function Applications(){
   const {language}=useLanguage(),zh=language!=='en'
-  const [query,setQuery]=useState('')
-  const [category,setCategory]=useState('ALL')
-  const [density,setDensity]=useState(4)
-  const filtered=useMemo(()=>PUBLIC_APPLICATIONS.filter(a=>
-    (category==='ALL'||a.category===category)&&
-    [a.name,a.category,a.kind,a.subtitleZh,a.summaryZh,a.platform].join(' ').toLowerCase().includes(query.toLowerCase())
-  ).sort((a,b)=>Date.parse(b.updatedAt)-Date.parse(a.updatedAt)),[query,category])
+  const featured = [...PUBLIC_APPLICATIONS].sort((a,b)=>Date.parse(b.updatedAt)-Date.parse(a.updatedAt))
   return <>
     <Header/>
     <main className="applications-page">
       <div className="applications-container">
-        <div className="applications-nav"><Link to="/">{zh?'← 返回个人主页':'← Back to home'}</Link><span>EWAN QIAN / DIGITAL WORKSPACE</span></div>
-        <header className="applications-hero">
-          <div className="applications-eyebrow">PERSONAL RESEARCH SYSTEM / APPLICATION INDEX</div>
-          <h1>Applications<span className="applications-period">.</span></h1>
-          <p>{zh?'个人作品集只保留两个已公开分享的核心手部交互入口。其他 WebXR 试验从展示目录撤下，原有技术页面和外链保持有效；后续归入独立研究仓库。':'Only two previously shared hand-interaction entry points are featured here. Other WebXR experiments stay accessible at their original URLs and will be organized in a dedicated research repository.'}</p>
-          <div className="applications-count"><span className="applications-dot"></span>{String(PUBLIC_APPLICATIONS.length).padStart(2,'0')} {zh?'个应用 / 持续迭代':'APPLICATIONS / IN DEVELOPMENT'}<span>WEBXR · SPATIAL INPUT · AUDIOVISUAL</span></div>
-        </header>
-        <section className="applications-xr-gateway" aria-label="XR Works research gateway">
-          <div>
-            <div className="applications-eyebrow">XR WORKS / INDEPENDENT RESEARCH</div>
-            <h2>XR Works <span>/ Research & Test Table</span></h2>
-            <p>{zh?'手部追踪、空间输入、可交互视觉与实验性 XR 创作统一归入独立研究仓库。此处仅保留两个曾公开分享的 Demo；新仓库的独立试玩网站将在完成迁移和测试后启用。':'Hand tracking, spatial input, playable visual systems and emerging XR works now have an independent research home. Two legacy demos stay listed here; the standalone test-table website is not deployed yet.'}</p>
-          </div>
-          <a href="https://github.com/ewanqian/xr-works/blob/main/docs/TEST_TABLE.md" target="_blank" rel="noopener noreferrer">{zh?'打开 XR Works / Test Table':'Open XR Works / Test Table'} <span aria-hidden="true">↗</span></a>
-        </section>
-        <div className="applications-toolbar">
-          <span className="applications-sort-label">{zh?'最近更新优先 ↓':'LATEST UPDATE FIRST ↓'}</span>
-          <div className="applications-filters" aria-label={zh?'应用分类':'App categories'}>
-            {['ALL','XR Interaction','AV Performance'].map(c=><button type="button" key={c} aria-pressed={category===c} onClick={()=>setCategory(c)} className={category===c?'active':''}>{c==='ALL'?(zh?'全部 / All':'All'):c}</button>)}
-          </div>
-          <label className="applications-search"><span aria-hidden="true">⌕</span><input value={query} onChange={e=>setQuery(e.target.value)} aria-label={zh?'搜索应用':'Search apps'} placeholder={zh?'查找应用 / Search':'Search applications'}/></label>
-          <div className="applications-density" role="group" aria-label={zh?'每行数量':'Columns per row'}>
-            <span>{zh?'每行':'COLS'}</span>
-            {[4,5,6].map(n=><button type="button" key={n} aria-pressed={density===n} className={density===n?'active':''} onClick={()=>setDensity(n)}>{n}</button>)}
-          </div>
+        <div className="index-heading">
+          <h1>{zh?'应用与实验':'Apps & experiments'}</h1>
+          <nav><a href="https://github.com/ewanqian/xr-works/blob/main/docs/TEST_TABLE.md" target="_blank" rel="noreferrer">
+            {zh?'XR Works 试玩目录':'XR Works test table'} ↗
+          </a></nav>
         </div>
-        <div className="applications-grid" data-density={density}>{filtered.map(app=><ApplicationCard key={app.id} app={app} zh={zh}/>)}</div>
-        {!filtered.length&&<p className="applications-empty">{zh?'没有找到匹配的应用。':'No matching applications.'}</p>}
-        <section className="applications-notes">
-          <div><span className="applications-eyebrow">PUBLIC RESEARCH ENTRIES</span><h2>{zh?'精选入口与技术档案':'Selected entrances and research archive'}</h2></div>
-          <div>
-            <p><strong>Hand / Space / OSC</strong> — {zh?'已公开分享的基础手部追踪与空间 OSC 入口，保持原始链接与协议测试路径。':'Existing public entry for hand tracking and spatial OSC; original URL and protocol tests stay intact.'}</p>
-            <p><strong>Hand / Synth / Space V2</strong> — {zh?'第二个可公开试玩的手部声音控制演示，继续使用原网址。':'The second public hand-controlled sound instrument, continuing at its original URL.'}</p>
-            <p className="applications-small">{zh?'其余实验属于持续开发中的技术草稿，不作为完整艺术作品或个人履历项目展示。旧分享链接不会因目录精简而失效。':'Other experiments are ongoing technical drafts, not completed artworks or CV entries. Existing shared direct links are preserved.'}</p>
-          </div>
-        </section>
+        <div className="applications-grid">
+          {featured.map(app=><ApplicationCard key={app.id} app={app} zh={zh}/>)}
+        </div>
       </div>
     </main>
     <Footer/>

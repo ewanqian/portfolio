@@ -42,7 +42,8 @@ const workshopPublicDirs = [
 ]
 const workshopPublicFiles = [
   '0829.html',
-  'workshop-reader.html'
+  'workshop-reader.html',
+  'poster-archive-2026.html'
 ]
 
 const maxCloudflarePagesFileBytes = 25 * 1024 * 1024
@@ -142,6 +143,19 @@ if (fs.existsSync(sourceWorksDir)) {
   console.log(`Copied ${copied.length} standalone work entry(s) → dist/works/ + dist/portfolio/works/: ${copied.join(', ')}`)
 }
 
+// Explicit public asset already referenced by the standalone NFIR artwork page.
+// Preserve its existing URL and original bytes; do not publish the entire project tree.
+const nfirBoardPath = 'projects/no-further-input-required/NFI_Artwork_P3D/captures/A001/front-board.png'
+const nfirBoardSource = path.join(repoRoot, nfirBoardPath)
+for (const outputRoot of [distRoot, portfolioDistRoot]) {
+  const target = path.join(outputRoot, nfirBoardPath)
+  fs.mkdirSync(path.dirname(target), { recursive: true })
+  fs.copyFileSync(nfirBoardSource, target)
+  if (!fs.readFileSync(nfirBoardSource).equals(fs.readFileSync(target))) {
+    throw new Error(`NFIR development board differs from source: ${target}`)
+  }
+}
+
 // Workshop demos remain canonical under workshops/personal-av-instrument/demos.
 // Publish both the short /lab path and the canonical /workshops path so public
 // teaching pages can use stable relative links without maintaining duplicate source.
@@ -234,3 +248,8 @@ for (const target of [distRoot, portfolioDistRoot]) {
       fs.copyFileSync(source, path.join(target, folder, name));
   }
 }
+
+// The public playground patch requires this exact runtime from the same repository.
+const playgroundRuntime = 'research/performance-control-model/demos/2026-08-24/d5-v12-topological-playground.js'
+fs.mkdirSync(path.dirname(path.join(distRoot, playgroundRuntime)), { recursive: true })
+fs.copyFileSync(path.join(repoRoot, playgroundRuntime), path.join(distRoot, playgroundRuntime))
