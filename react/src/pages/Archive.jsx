@@ -118,9 +118,29 @@ const backlogRows = [
 const projectIds = new Set(registry.projects.map((record) => record.id))
 const workMap = new Map(works.map((work) => [work.id, work]))
 const primary = sortWorksForArchive(registry.projects)
+// These two work records explicitly reference the same dated presentation via relatedNodes.
+// Group only their rendered rows. Both source entries and links stay accessible.
+const linkedPresentations = new Map()
+for (const [workId, nodeId] of [
+  ['observe-symbiosis-exhibit-2025', 'observe-symbiosis-pingshan'],
+  ['drop-flow-visual-2025', 'drop-flow-hangzhou-biennale'],
+]) {
+  const work = workMap.get(workId)
+  const event = nodes.find((node) => node.id === nodeId)
+  if (
+    event &&
+    work?.relatedNodes?.includes(nodeId) &&
+    String(work.years) === String(event.year) &&
+    !projectIds.has(workId)
+  )
+    linkedPresentations.set(workId, event)
+}
+const groupedIds = new Set([...linkedPresentations.values()].map((node) => node.id))
 const additional = sortWorksForArchive([
   ...works.filter((w) => !projectIds.has(w.id)).map((w) => ({ ...w, source: 'work' })),
-  ...nodes.filter((n) => !projectIds.has(n.id) && !workMap.has(n.id)).map((n) => ({ ...n, source: 'node' })),
+  ...nodes
+    .filter((n) => !projectIds.has(n.id) && !workMap.has(n.id) && !groupedIds.has(n.id))
+    .map((n) => ({ ...n, source: 'node' })),
   ...backlogRows
     .filter(([, id]) => !projectIds.has(id) && !workMap.has(id) && !nodes.some((n) => n.id === id))
     .map(([year, id, title, role, context]) => ({ year, id, title, role, context, source: 'history' })),
@@ -192,13 +212,24 @@ function projectRow(item, language) {
 }
 function extraRow(item, language) {
   if (item.source === 'history') return { title: item.title, label: item.role, description: item.context }
+  const event = linkedPresentations.get(item.id)
+  const context = event && localizeNode(event, language)
   const node = item.source === 'node'
   const local = node ? localizeNode(item, language) : localizeWork(item, language)
   return {
     title: local.title,
     label: node ? local.category : local.subtitle,
     description: local.summary,
-    search: [item.title, item.titleEn, item.subtitle],
+    search: [
+      item.title,
+      item.titleEn,
+      item.subtitle,
+      event?.title,
+      context?.title,
+      context?.summary,
+      context?.category,
+    ],
+    context: context && { id: event.id, summary: context.summary, url: getNodeTargetUrl(event) },
     url: node ? getNodeTargetUrl(item) : getWorkTargetUrl(item),
   }
 }
@@ -300,6 +331,13 @@ function Archive() {
                       <div>
                         <h3>{row.url ? <a href={row.url}>{row.title}</a> : row.title}</h3>
                         {row.description && <p>{row.description}</p>}
+                        {row.context && (
+                          <details className="archive-context" data-presentation-id={row.context.id}>
+                            <summary>{zh ? '展览记录' : 'Exhibition notes'}</summary>
+                            <p>{row.context.summary}</p>
+                            {row.context.url && <a href={row.context.url}>{zh ? '相关作品' : 'Related work'} ↗</a>}
+                          </details>
+                        )}
                       </div>
                       <span>{row.label}</span>
                       {row.permalink && row.permalink !== row.url && (

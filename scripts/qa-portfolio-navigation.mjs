@@ -63,7 +63,22 @@ try {
       const search = page.locator('input[type="search"]')
       await search.waitFor()
       const rows = page.locator('.archive-line')
-      const allIds = await rows.evaluateAll((rs) => rs.map((r) => r.dataset.recordId))
+      const readIds = () =>
+        page
+          .locator('.archive-line, .archive-context')
+          .evaluateAll((els) => els.map((el) => el.dataset.recordId || el.dataset.presentationId))
+      const allIds = await readIds()
+      const rowCount = await rows.count()
+      for (const [id, context] of [
+        ['observe-symbiosis-exhibit-2025', 'observe-symbiosis-pingshan'],
+        ['drop-flow-visual-2025', 'drop-flow-hangzhou-biennale'],
+      ]) {
+        const entry = page.locator('[data-record-id="' + id + '"]')
+        const notes = entry.locator('[data-presentation-id="' + context + '"]')
+        assert.equal(await page.locator('[data-record-id="' + context + '"]').count(), 0)
+        await notes.locator('summary').click()
+        assert.ok(await notes.locator('p').isVisible())
+      }
       assert.equal(new Set(allIds).size, allIds.length)
       assert.equal(await page.locator('.archive-group').first().locator('.archive-line').count(), projectCount)
       for (const term of ['外滩', 'Izel Yang', 'TIMER']) {
@@ -72,7 +87,7 @@ try {
       }
       await search.fill('zzzzzzzzzz')
       await page.locator('.archive-empty button').click()
-      assert.equal(await rows.count(), allIds.length)
+      assert.equal(await rows.count(), rowCount)
       // A category is meaningful only if it includes historical and presentation records too.
       const filter = page.locator('.archive-search select')
       const categories = await filter
@@ -81,7 +96,7 @@ try {
       const classified = []
       for (const category of categories) {
         await filter.selectOption(category)
-        const ids = await rows.evaluateAll((rs) => rs.map((r) => r.dataset.recordId))
+        const ids = await readIds()
         assert.ok(ids.length > 0 && ids.length < allIds.length)
         if (category === 'Exhibition') {
           for (const id of ['ether-fragment-exhibit-2023', 'observe-symbiosis-pingshan', 'vaoe-exhibition-2023'])
@@ -100,7 +115,14 @@ try {
       assert.ok((await page.locator('#contact').boundingBox()).y >= 54)
       assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1), false)
       assert.deepEqual(runtimeErrors, [])
-      console.log(width, language, allIds.length, 'records • 6 jumps • search, filter, contact OK')
+      console.log(
+        width,
+        language,
+        rowCount,
+        'rows',
+        allIds.length,
+        'records • 6 jumps • search, filter, contact OK',
+      )
       await page.close()
     }
   }
