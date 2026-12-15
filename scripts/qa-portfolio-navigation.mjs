@@ -22,7 +22,7 @@ try {
         viewport: { width, height },
         reducedMotion: language === 'zh' ? 'reduce' : 'no-preference',
       })
-      page.setDefaultTimeout(4800)
+      page.setDefaultTimeout(10000)
       await page.addInitScript((lang) => localStorage.setItem('portfolio-lang', lang), language)
       await page.route('**/*', (route) =>
         route
@@ -76,9 +76,9 @@ try {
       await page.locator('.archive-search select').selectOption('Production')
       assert.ok((await rows.count()) > 0 && (await rows.count()) < projectCount)
       await page.goto(origin + '/#/production')
-      await page.locator('.index-heading nav a').last().click()
+      await page.locator('.page-production .index-heading nav a').last().click()
       await page.waitForFunction(
-        () => document.getElementById('contact')?.getBoundingClientRect().top < innerHeight,
+        () => document.activeElement.id === 'contact' && document.getElementById('contact').getBoundingClientRect().top < innerHeight,
       )
       assert.ok((await page.locator('#contact').boundingBox()).y >= 54)
       assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1), false)

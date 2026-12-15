@@ -1,5 +1,4 @@
-import { useEffect } from 'react'
-import { Link, useLocation } from 'react-router-dom'
+import { Link } from 'react-router-dom'
 import Header from '../components/layout/Header'
 import Footer from '../components/layout/Footer'
 import { useLanguage } from '../i18n/LanguageContext.jsx'
@@ -16,18 +15,11 @@ const labels = {
 export default function CV() {
   const { language } = useLanguage()
   const isZh = language === 'zh'
-  const location = useLocation()
   const title = id => labels[id]?.[isZh ? 0 : 1] || id
   const base = window.location.pathname.startsWith('/portfolio') ? '/portfolio' : ''
   const recordUrl = id => `${base}/works/records/${id}.html`
   const pdfUrl = lang => `/assets/cv/Ewan_Qian_CV_2026-11_R${cv.release}_${lang}.pdf`
   const byId = new Map(cv.records.map(record => [record.id, record]))
-  useEffect(() => {
-    const id = location.state?.scrollTo || decodeURIComponent(location.hash.slice(1))
-    if (!id) return
-    const frame = requestAnimationFrame(() => document.getElementById(id)?.scrollIntoView({block:'start'}))
-    return () => cancelAnimationFrame(frame)
-  }, [location.key, location.hash, location.state])
   return <>
     <Header />
     <main className="cv-screen">

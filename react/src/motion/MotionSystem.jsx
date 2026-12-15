@@ -56,8 +56,8 @@ function MotionSystem({ children, routeKey }) {
 
     gsap.fromTo(
       'main, [data-page-motion]',
-      { autoAlpha: 0, y: 18 },
-      { autoAlpha: 1, y: 0, duration: 0.75, ease: 'power3.out', overwrite: true }
+      { opacity: 0.75 },
+      { opacity: 1, duration: 0.2, ease: 'power2.out', overwrite: true }
     )
 
     const revealSelector = [
