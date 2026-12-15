@@ -132,6 +132,41 @@ const labels = {
   Exhibition: ['展览', 'Exhibition'],
   Research: ['研究', 'Research'],
 }
+// Facets affect browsing only. Keep each edition's original ID, medium and credits.
+const legacyTypes = {
+  'ar-exhibition': 'Exhibition',
+  'competition-presentation': 'Exhibition',
+  exhibition: 'Exhibition',
+  'immersive-live': 'Live',
+  'live-experiment': 'Live',
+  workshop: 'Research',
+  'current-collaboration': 'Production',
+  'event-visual-system': 'Production',
+  'Museum / Hypertext Installation': 'Exhibition',
+  'Festival / Audiovisual': 'Live',
+  'Live Performance / Audiovisual': 'Live',
+  'Digital Environment / Exhibition': 'Exhibition',
+  'Exhibition / Digital Environment': 'Exhibition',
+  'Live Experiment / Process': 'Live',
+}
+const editionTypes = {
+  'drop-flow-visual-2025': 'Exhibition',
+  'drop-flow-hangzhou-biennale': 'Exhibition',
+  'timer-loading-access-2-2024': 'Live',
+  titan: 'Live',
+  'flatland-mr-content-2025': 'Production',
+  'drop-flow-qingdao-2025': 'Exhibition',
+  'hallu-matrix-exhibit-2024': 'Exhibition',
+  'onefive-chocolove-video-2024': 'Production',
+  'onefive-underground-visual-2023': 'Production',
+  'onefive-overground-visual-2023': 'Production',
+  'observe-symbiosis-k11-2023': 'Exhibition',
+  'vaoe-exhibition-2023': 'Exhibition',
+}
+function archiveCategory(item) {
+  if (!item.source) return item.category
+  return editionTypes[item.id] || legacyTypes[item.type] || legacyTypes[item.category] || item.category
+}
 function projectRow(item, language) {
   const work = workMap.get(item.id)
   const local = work && localizeWork(work, language)
@@ -179,7 +214,7 @@ function Archive() {
   ].map(([name, items, localize]) => ({
     name,
     rows: items
-      .filter((item) => !category || item.category === category)
+      .filter((item) => !category || archiveCategory(item) === category)
       .map((item) => ({
         ...localize(item, language),
         id: item.id,

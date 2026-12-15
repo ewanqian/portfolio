@@ -1,5 +1,12 @@
 # 从这里继续 / Portfolio Resume
 
+## 2026-12-15 · PORT-01 · [PR #170](https://github.com/ewanqian/portfolio/pull/170)
+
+- Base `79558f3`. Reader `c5f9291`, anchor and interaction fix `2bad455`. PR #170 reconciles the reviewed portions of #168, #169 and the invalid data links from #164. Keep their branches as historical references. Release to the custom domain remains pending.
+- Desktop and phone checks covered 241 paths and 560 samples per revision. Tablet checks covered 46 paths and 85 samples. See the [review queue](docs/portfolio-maintenance-os/SITE-REVIEW-QUEUE.md) for CI runs, evidence and remaining limits.
+- Archive categories now include presentations and historical rows. Run `scripts/qa-portfolio-navigation.mjs` against the local build to check every filter, the six directory targets, focus, search and contact navigation. Keep registered IDs and the November CV release unchanged.
+- Next gate is to verify the release on the canonical domain once approved. Outstanding editorial work includes correct replacement media for Observation and Symbiosis, photo credits and usage review. No new project facts or CV edition are implied by this review.
+
 ## 2026-12-06 · R01 Writing 阅读样式
 
 - 实际查看 R00 Core 03 的 Writing / BPM / Performable Music / 八件乐器桌面和手机截图。确认标题过大、标题重复、无用侧栏问题。

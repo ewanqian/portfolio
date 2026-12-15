@@ -73,12 +73,29 @@ try {
       await search.fill('zzzzzzzzzz')
       await page.locator('.archive-empty button').click()
       assert.equal(await rows.count(), allIds.length)
-      await page.locator('.archive-search select').selectOption('Production')
-      assert.ok((await rows.count()) > 0 && (await rows.count()) < projectCount)
+      // A category is meaningful only if it includes historical and presentation records too.
+      const filter = page.locator('.archive-search select')
+      const categories = await filter
+        .locator('option')
+        .evaluateAll((opts) => opts.map((opt) => opt.value).filter(Boolean))
+      const classified = []
+      for (const category of categories) {
+        await filter.selectOption(category)
+        const ids = await rows.evaluateAll((rs) => rs.map((r) => r.dataset.recordId))
+        assert.ok(ids.length > 0 && ids.length < allIds.length)
+        if (category === 'Exhibition') {
+          for (const id of ['ether-fragment-exhibit-2023', 'observe-symbiosis-pingshan', 'vaoe-exhibition-2023'])
+            assert.ok(ids.includes(id), 'Missing exhibition: ' + id)
+        }
+        classified.push(...ids)
+      }
+      assert.deepEqual(classified.sort(), [...allIds].sort(), 'All projects and editions must remain discoverable')
       await page.goto(origin + '/#/production')
       await page.locator('.page-production .index-heading nav a').last().click()
       await page.waitForFunction(
-        () => document.activeElement.id === 'contact' && document.getElementById('contact').getBoundingClientRect().top < innerHeight,
+        () =>
+          document.activeElement.id === 'contact' &&
+          document.getElementById('contact').getBoundingClientRect().top < innerHeight,
       )
       assert.ok((await page.locator('#contact').boundingBox()).y >= 54)
       assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1), false)
