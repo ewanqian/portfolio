@@ -17,8 +17,8 @@
 <script type="importmap">
 {
   "imports": {
-    "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
-    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+    "three": "./vendor/three.module.min.js",
+    "three/addons/": "./vendor/"
   }
 }
 </script>
@@ -26,7 +26,7 @@
 <body>
 <script type="module">
 import * as THREE from 'three';
-import { VRButton } from 'three/addons/webxr/VRButton.js';
+import { VRButton } from 'three/addons/VRButton.js';
 /* =====================================================================
    No Further Input Required — Doubao Build
    One continuous system: ORIGIN -> DIFFERENTIATION -> RELATION ->
