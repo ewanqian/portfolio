@@ -55,7 +55,7 @@ export const homeNodeIds = [
 
 export const nodeLinks = {
   'babel-bottle': '',
-  'can-festival': '/portfolio/works/titan.html',
+  'can-festival': '/works/projects/kashiwa-band-visual-2025.html',
   'drop-flow-hangzhou-biennale': '/portfolio/works/drop-flow.html',
   'observation-and-symbiosis': '',
   'ufo-terminal': '/portfolio/works/drop-flow.html'

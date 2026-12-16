@@ -94,3 +94,9 @@ The rebuilt baseline and reader both produce 44 advisory public wording matches.
 
 ### #170 · Exhibition filter and presentation grouping
 At `f10e8a3` the online preview showed the correct 2023 West Bund and 2025 Pingshan results after selecting Exhibition. It also exposed duplicate headings for Pingshan and the Hangzhou Biennale. Those two work records explicitly link their matching same-year presentation in the source. Show the presentation notes inside their corresponding rows, preserving both IDs, summaries and source links. 80 source IDs now occupy 78 rows (52 projects and 26 other rows). All category results together must cover each of the 80 source IDs once. No other title-based merging.
+
+## 2026-12-16 · Reader checkpoint · not published
+
+The old Performance Archive selected just 01, 05, 06 and 08. The nine video covers now use the April sequence 01–09. Keep Phantom explicitly credited to the separate CAN event. The nine original screenshots are 01–08 and 10. Keep Aurora as a still only. Confirm selection with the artist. The local reader build verifies these covers and checks same-site file existence. Link existence does not prove playback, fragment position, translation, or artwork ownership.
+
+Local preview against a297ee8, Chromium 143 at 390 and 1440. 13 primary paths and 6 compatibility paths each, including React, static TITAN, original Kashiwa alias, permanent project, CV and Atlas links. Shared navigation or footer in 175 works documents per prefix. No exhaustive visual acceptance, no production verification. Keep print and runtime interfaces outside the reader migration. Retain the previous review branch for comparison. No automated merge.

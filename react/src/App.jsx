@@ -45,7 +45,7 @@ function App() {
     window.location.replace(`${base}/works/${slug}.html`)
   }, [pathname])
   useEffect(() => {
-    const targetId = state?.scrollTo || (['/cv', '/production'].includes(pathname) ? hash.slice(1) : null)
+    const targetId = state?.scrollTo || (['/', '/cv', '/production'].includes(pathname) ? hash.slice(1) : null)
     const frame = window.requestAnimationFrame(() => {
       if (targetId) {
         const element = document.getElementById(targetId)

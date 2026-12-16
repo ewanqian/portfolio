@@ -1,3 +1,4 @@
+import { primary } from '../../data/siteMenu.js'
 import { useEffect, useRef, useState } from 'react'
 import { Link, NavLink, useLocation } from 'react-router-dom'
 import { useLanguage } from '../../i18n/LanguageContext.jsx'
@@ -31,28 +32,12 @@ function Header() {
     }
   }, [menuOpen])
 
-  const routeNavItems = [
-    { id: 'work', label: language === 'en' ? 'Works' : '作品', to: '/works', activeOn: ['/works', '/projects'] },
-    { id: 'writing', label: language === 'en' ? 'Writing' : '写作', to: '/writing', activeOn: ['/writing'] },
-    { id: 'production', label: language === 'en' ? 'Production' : '合作', to: '/production' },
-    { id: 'music', label: language === 'en' ? 'Music' : '音乐', href: '/music/reawakening/' },
-    {
-      id: 'archive',
-      label: language === 'en' ? 'Archive' : '归档',
-      to: '/archive',
-      activeOn: ['/archive', '/gaussian-scenes'],
-    },
-    { id: 'atlas', label: language === 'en' ? 'Atlas' : '图谱', href: '/works/atlas.html' },
-    { id: 'cv', label: 'CV', to: '/cv' },
-    { id: 'apps', label: language === 'en' ? 'Apps' : '应用', to: '/apps' },
-    {
-      id: 'workshops',
-      label: language === 'en' ? 'Workshops' : '工作坊',
-      to: '/workshops',
-      activeOn: ['/workshops'],
-    },
-    { id: 'about', label: language === 'en' ? 'About' : '关于', to: '/', state: { scrollTo: 'about' } },
-  ]
+  const routeNavItems = primary.map(([id,zh,en,path])=>({
+    id, label:language==='en'?en:zh,
+    ...(path.startsWith('#') ? {to:path.slice(1)} : {href:'/'+path}),
+    ...(id==='work'?{activeOn:['/works','/projects']}:id==='archive'?{activeOn:['/archive','/gaussian-scenes']}:{}),
+    ...(id==='about'?{to:'/',state:{scrollTo:'about'}}:{})
+  }))
 
   return (
     <header ref={header} className="topbar">
