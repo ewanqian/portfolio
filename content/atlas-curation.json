@@ -107,7 +107,12 @@
         "p-kashiwa-titan-2025",
         "p-entropy-2026",
         "p-timer"
-      ]
+      ],
+      "date": "2026-12-04",
+      "venue": "The Point Shanghai",
+      "role": "现场视觉",
+      "credit": "Izel Yang · Towards Silence",
+      "caption": "SiGNO MICROWAVES SERIES　/　The Point Shanghai"
     },
     "p-rain-singapore-visual-2026": {
       "line": "light",
@@ -123,7 +128,9 @@
       "text": "同济大学，DigitalFUTURES 2026 闭幕音画演出。",
       "related": [
         "p-sre-realtime-2026"
-      ]
+      ],
+      "venue": "同济大学 · 上海",
+      "role": "现场音画演出"
     },
     "p-entropy-2026": {
       "line": "light",
@@ -134,7 +141,9 @@
         "tool"
       ],
       "image": "/assets/entropy/entropy-celestial-dual-screen-runtime.png",
-      "caption": "双屏程序预演"
+      "caption": "双屏程序预演",
+      "venue": "上海",
+      "role": "实时视觉"
     },
     "p-mke-terminal": {
       "line": "pulse",
@@ -157,7 +166,9 @@
       "text": "在上海 C PARK 的开幕首日，钱誉文从 DJ 播放器的波形预判音乐的疏密。控制台的操作后来写入《BPM System 2026》。",
       "also": [
         "tool"
-      ]
+      ],
+      "role": "现场视觉演出",
+      "venue": "C PARK · 上海"
     },
     "p-urkl-2026": {
       "line": "light",
@@ -166,7 +177,9 @@
       "text": "上海宝山体育馆，机器人格斗比赛的现场 VJ 与比赛串场。",
       "related": [
         "p-reactor-2026"
-      ]
+      ],
+      "venue": "宝山体育馆 · 上海",
+      "role": "现场 VJ"
     },
     "p-waves-cross-2026": {
       "line": "pulse",
@@ -175,7 +188,9 @@
       "text": "WAVES CROSS VOL.3 的现场视听演出，地点为上海 Cedar Land。",
       "related": [
         "p-microwaves-shanghai-2026"
-      ]
+      ],
+      "venue": "Cedar Land · 上海",
+      "role": "现场视听"
     },
     "p-china-ai-gala-2026": {
       "line": "light",
@@ -210,7 +225,8 @@
       "stage": "研究中",
       "related": [
         "p-timer"
-      ]
+      ],
+      "role": "研究与写作"
     },
     "p-stage-casting-2026": {
       "line": "tool",
@@ -224,7 +240,8 @@
       "related": [
         "p-flatland-2025",
         "p-sre-realtime-2026"
-      ]
+      ],
+      "role": "研究与工作坊"
     },
     "p-reawakening-2026": {
       "line": "pulse",
@@ -252,7 +269,9 @@
       "related": [
         "p-obs-symbiosis-2025",
         "p-dialogue-of-forms-2025"
-      ]
+      ],
+      "venue": "河南省文化馆 · 郑州",
+      "role": "合作艺术家"
     },
     "p-no-further-input-required": {
       "line": "memory",
@@ -262,7 +281,9 @@
       "also": [
         "tool"
       ],
-      "caption": "外滩大会 · 展览现场"
+      "caption": "外滩大会 · 展览现场",
+      "venue": "外滩大会 AI 概念艺术展 · 上海",
+      "role": "艺术家"
     },
     "p-drop-flow": {
       "line": "pulse",
@@ -273,7 +294,9 @@
         "field"
       ],
       "image": "/assets/home/hero-dropflow-ufo-2025.webp",
-      "caption": "UFO Terminal · 现场"
+      "caption": "UFO Terminal · 现场",
+      "role": "现场音画、沉浸影像与 VR",
+      "venue": "上海 · 杭州 · 重庆"
     },
     "p-transit": {
       "line": "memory",
@@ -291,7 +314,8 @@
       "text": "钱誉文与沈轩将青海地貌的真实数据和计算生成的图像结合。不同场地与历史同名记录分别保留。",
       "also": [
         "field"
-      ]
+      ],
+      "role": "合作艺术家"
     },
     "p-yujiayun-45ping-visual-2025": {
       "line": "light",
@@ -372,7 +396,9 @@
       "text": "为 Story 团队的混合现实项目制作 360° 全景背景影像，涉及 Apple Vision Pro 的格式导入与设备呈现。",
       "related": [
         "p-derive-2024"
-      ]
+      ],
+      "role": "360° 全景背景影像",
+      "venue": "Cupertino"
     },
     "p-vrplay-2025": {
       "line": "field",
@@ -391,7 +417,8 @@
       "text": "钱誉文与沈轩合作，以植物、温室、点云与空间重建组织影像。与《观察与共生》共同在「数字苔原」展出。",
       "also": [
         "field"
-      ]
+      ],
+      "role": "合作艺术家"
     },
     "p-kashiwa-titan-2025": {
       "line": "light",
@@ -402,7 +429,8 @@
         "pulse"
       ],
       "image": "/assets/home/featured-kashiwa-bolive-shenzhen-2.webp",
-      "caption": "深圳 BO LIVE · 现场"
+      "caption": "深圳 BO LIVE · 现场",
+      "role": "现场视觉与空间影像"
     },
     "p-semicolon-c-onefive": {
       "line": "light",
@@ -411,7 +439,8 @@
       "text": "分号 C 时期的合作。2023 年的 Underground 和 Overground 巡演视觉与 2024 年 ChocoLove 歌词视频分开记录。",
       "related": [
         "p-yujiayun-45ping-visual-2025"
-      ]
+      ],
+      "role": "巡演视觉、歌词视频制作"
     },
     "p-derive-2024": {
       "line": "field",
@@ -454,7 +483,9 @@
         "p-kashiwa-titan-2025",
         "p-microwaves-shanghai-2026",
         "p-no-further-input-required"
-      ]
+      ],
+      "role": "视觉设计、现场呈现",
+      "venue": "上海 · 杭州"
     },
     "p-lonely-av-live-2023": {
       "line": "pulse",
@@ -491,7 +522,9 @@
         "memory"
       ],
       "image": "/assets/glance-thousand-2023/04-staircase-full-installation.jpg",
-      "caption": "安昌 · 装置现场"
+      "caption": "安昌 · 装置现场",
+      "venue": "绍兴 · 安昌",
+      "role": "生成视觉与投影装置"
     },
     "p-ether-fragment-2023": {
       "line": "memory",
@@ -622,7 +655,9 @@
       "image": "/assets/reactor-2026/reactor-2026-08.webp",
       "caption": "REACTOR · 演出现场",
       "level": 3,
-      "stage": "履历记录"
+      "stage": "履历记录",
+      "venue": "C PARK · 上海",
+      "role": "现场视觉演出"
     },
     "c-live-027-2026": {
       "parent": "p-entropy-2026",
@@ -777,7 +812,8 @@
       "short": "深圳 · TITAN",
       "image": "/assets/home/featured-kashiwa-bolive-shenzhen-3.webp",
       "caption": "深圳 BO LIVE · 演出现场",
-      "level": 3
+      "level": 3,
+      "role": "现场视觉制作"
     },
     "c-exhibitions-010-2025": {
       "short": "杭州双年展",
@@ -961,7 +997,7 @@
     "a-concept-restage-open-performance-scene": {
       "line": "tool",
       "level": 3,
-      "short": "复演空间",
+      "short": "ReStage 研究",
       "text": "演出结束后，时间轴、空间测量和控制状态能否一起保存，在另一处空间重新运行？这是长期研究提案。",
       "stage": "研究提案",
       "year": 2026,
@@ -1291,7 +1327,10 @@
       "level": 3
     },
     "c-award-hangzhou-2024-timer-live": {
-      "level": 3
+      "level": 3,
+      "display": "杭州国际电子音乐节《控时者》现场展演",
+      "displayEn": "TIMER — Musicacoustica Hangzhou 2024",
+      "displayType": "演出"
     },
     "c-exhibitions-008-2026": {
       "level": 3

@@ -1,5 +1,11 @@
 # Website review board / 网站专项维护
 
+## PORT-01 · R10 · Atlas chronology and entry hierarchy
+
+Scope is the Atlas reader and its compatibility path. The earlier circular image layout obscured labels and hid chronology. Replaced it with a year axis, linked marks and a typeset entry. The three alternate views share the same IDs and filters. Editorial paths may cross and continue through undated entries. The graphic leaves those entries off the axis. Dates within a column are not encoded as positions.
+
+Compared the 89efdb0 build to the candidate at 390, 768 and 1440 pixels in both language settings. Checked nine states per size and setting, including scan, CV, short and long titles and entries with no image. Inspection caught an abbreviated date and crowded mobile titles. Fixed both before the last capture. All 54 final samples have screenshots, title and image diagnostics and no failed image loads, horizontal overflow or page exceptions. Direct links, zoom, filtering, pagination, image enlargement and related reading passed locally. Historical graph warnings remain at 57. Pinned workflow evidence, preview review and post-deploy checks belong on the pull request.
+
 ## PORT-01 · R09 · Visual archive
 
 Changed paths are works/atlas.html, works/timeline.html and /#/cv. Desktop, tablet and mobile rendered in both language settings against b7f2ad5. Old Atlas and timeline had no thumbnails. The Atlas now covers 171 records and five lines with 276 distinct edges. Initial inspection found an undecodable Hangzhou source. Replaced it with the event photograph in shared-project-media. Checked camera controls, route stepping, scan links, chronology filters, search, zoom, deep links, image dialog and CV to TITAN. 33 CV image references include 26 marked project references. The 28 other records keep a category marker. Remaining graph advisories and credit reviews are unchanged. Verify published routes after merge.
