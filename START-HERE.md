@@ -4,7 +4,7 @@
 
 Base 9aecb6f. Edit long-form text under docs/journal and metadata in content/writings. The home reading list and writing index now use the same featured records. Keep the December performance distinct from subsequent tests. The two articles use public image files and text, with no PDF or private playback destinations added. The project register and the issued CV stay unchanged. REACTOR links to the published Day 1 record through content/web-edition.json. The local inventory uses optional filename suggestions only.
 
-Build with npm --prefix react run build. Run npm --prefix react run check:writing and the archive and preservation checks. R08 local reading checks passed. Confirm the deployed assets after merge and keep external playback status separate.
+Regenerate static project and record changes with node scripts/build-project-record-pages.mjs and node scripts/build-public-archive.mjs. Both direct Pages and the Vite projection must show one gallery and reciprocal links. Build with npm --prefix react run build. Run npm --prefix react run check:writing and the archive and preservation checks. R08 local reading checks passed. Confirm the deployed assets after merge and keep external playback status separate.
 
 ## 2026-12-16 · PORT-01 · R07, first release
 

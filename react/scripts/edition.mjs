@@ -1,5 +1,6 @@
 // Public projection: stable IDs and approved records stay in their original registries.
 import fs from 'node:fs'
+import {gallery} from '../../scripts/project-gallery.mjs'
 import path from 'node:path'
 import assert from 'node:assert/strict'
 import {fileURLToPath} from 'node:url'
@@ -43,7 +44,6 @@ function insert(node,html,before=false){
  const parent=node.parentNode
  parent.childNodes.splice(parent.childNodes.indexOf(node)+(before?0:1),0,...parseFragment(html).childNodes)
 }
-const gallery=card=>!card.gallery?.length?'':'<div class="r07-media">'+card.gallery.map(m=>'<figure><a href="'+e(m.src)+'"><img loading="lazy" src="'+e(m.src)+'" alt="'+e(m.caption)+'"></a><figcaption>'+e(m.caption)+(m.credit?' · '+e(m.credit):'')+'</figcaption></figure>').join('')+'</div>'
 export function projectEdition(file,nodes,base){
  const related=Object.entries(edition.projects).find(([,item])=>item.record && file==='works/records/'+item.record+'.html')
  if(related){
@@ -72,6 +72,11 @@ export function projectEdition(file,nodes,base){
      assert.ok(record && fs.existsSync(root+'works/records/'+record.id+'.html'))
      const heading=nodes.find(n=>n.tagName==='h2'&&n.childNodes[0]?.value==='CV / 履历')
      if(heading)heading.parentNode.childNodes=[heading,...parseFragment('<a href="'+base+'works/records/'+record.id+'.html">'+e(record.zh)+' ↗</a>').childNodes]
+   }
+   // The standalone root already contains its own gallery and link. Compose once from current data.
+   for(const node of nodes.filter(n=>n.attrs?.some(a=>a.name==='data-pages-edition'))){
+     const parent=node.parentNode
+     parent.childNodes=parent.childNodes.filter(child=>child!==node)
    }
    if(header&&card.gallery?.length)insert(header,gallery(card))
  }else if(main){
