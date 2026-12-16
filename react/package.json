@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "prebuild": "node ../scripts/build-content.js && node scripts/titan.mjs",
+    "prebuild": "node ../scripts/build-personal-atlas.mjs && node ../scripts/build-content.js && node scripts/titan.mjs",
     "build": "vite build",
     "postbuild": "node scripts/copy-workspace-assets.mjs && node scripts/readers.mjs",
     "lint": "eslint .",
