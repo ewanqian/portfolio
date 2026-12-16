@@ -13,13 +13,25 @@ export function catalog({root,read,nodes,projectIdsOf,categoryLabels}){
  const records=read('assets/data/cv-records-2026-11.json').records
  const writing=fs.readdirSync(path.join(root,'content/writings')).filter(f=>f.endsWith('.json')).sort()
    .map(f=>read('content/writings/'+f)).filter(x=>x.articlePath&&(x.status==='published'||(x.status==='draft'&&x.category==='research')))
+ // Use only an unambiguous production credit. A series may have several different editions.
+ const aliases=read('database/identity-crosswalk-2026-11.json').mappings
+ const works=read('database/works.json')
+ const titan=read('assets/data/titan-tracks.json')
+ function metadata(id){
+  const candidates=works.filter(w=>w.id===id||aliases.some(a=>a.legacy_id===w.id&&a.root_project_id===id))
+  const work=candidates.length===1?candidates[0]:null
+  const context=edition[id]?.context?.split(' · ').slice(1).join(' · ')
+  const place=['China','Official Release'].includes(work?.location)?null:work?.location
+  return {role:edition[id]?.role||work?.role||'',venue:(context==='开场秀'?'':context)||place||'',
+    ...(id==='kashiwa-titan-2025'?{date:titan.date.replaceAll('.','-'),venue:titan.venue}:{})}
+ }
  const items=[], edges=[], seen=new Set(), by=new Map()
  const kindId=new Set(lines.map(l=>l.id))
  function add(id,kind,data){
   assert(!by.has(id)&&/^[a-z0-9-]+$/.test(id),'Duplicate or invalid ID '+id)
   const ext=overrides[id]||{}
   const obj={id,kind,level:1,...data}
-  for(const key of ['line','text','short','stage','level','parent','caption','image','year','also','workshop'])if(Object.hasOwn(ext,key))obj[key]=ext[key]
+  for(const key of ['line','text','short','stage','level','parent','caption','image','year','also','workshop','date','venue','role','credit','display','displayEn','displayType'])if(Object.hasOwn(ext,key))obj[key]=ext[key]
   obj.year=yof(obj.year||obj.date)
   if(obj.parent){
    const project=by.get(obj.parent)
@@ -46,7 +58,7 @@ export function catalog({root,read,nodes,projectIdsOf,categoryLabels}){
  }
  for(const p of projects){
   const feature=p.url?.startsWith('https://ewanqian.site/works/')?p.url.slice('https://ewanqian.site'.length):''
-  add('p-'+p.id,'project',{title:p.zh,en:p.en,date:p.year,type:categories[p.category]||'项目',stage:p.category==='Research'?'研究中':'作品记录',
+  add('p-'+p.id,'project',{title:p.zh,en:p.en,date:p.year,...metadata(p.id),type:categories[p.category]||'项目',stage:p.category==='Research'?'研究中':'作品记录',
     image:edition[p.id]?.cover||p.image||'',href:'/works/projects/'+p.id+'.html',feature})
  }
  for(const r of records){
@@ -57,10 +69,10 @@ export function catalog({root,read,nodes,projectIdsOf,categoryLabels}){
   const scene=x.type==='spatial-fragment'
   const desc=scene?'':x.summary_zh||x.description_zh||x.role_zh||[x.venue_zh,x.city_zh].filter(Boolean).join(' · ')
   add('a-'+x.id,scene?'scan':'term',{title:x.title_zh||x.name_zh||x.title_en,en:x.title_en||'',date:x.date||x.period||x.year||'',
-    type:categoryLabels[x.type]||'档案',image:x.image_path||'',text:desc,stage:scene?'空间记录':'档案词条',
+    venue:x.venue_zh||x.city_zh||'',role:x.role_zh||'',type:categoryLabels[x.type]||'档案',image:x.image_path||'',text:desc,stage:scene?'空间记录':'档案词条',
     href:'/works/atlas/'+x.id+'.html',feature:scene?x.source_url:''})
  }
- for(const x of writing)add('w-'+x.id,'writing',{title:x.title,en:x.titleEn||'',text:x.summary,date:x.date,
+ for(const x of writing)add('w-'+x.id,'writing',{title:x.title,en:x.titleEn||'',text:x.summary,textEn:x.summaryEn||'',date:x.date,
    type:x.status==='draft'?'提案':'写作',stage:x.status==='draft'?'研究提案':'已发表',image:x.cover||'',caption:x.cover?'文章配图':'',
    href:x.publicationUrl||'/#/writing/'+(x.slug||x.id)})
  function join(one,two,type){
@@ -92,6 +104,10 @@ export function catalog({root,read,nodes,projectIdsOf,categoryLabels}){
  const cv={}
  for(const n of items){
   const linked=edges.filter(([s,t])=>s===n.id||t===n.id)
+  if(n.id==='c-live-031-2025'||n.id==='a-performance-titan-bolive-2025'){
+   n.date=titan.date.replaceAll('.','-')
+   n.venue=titan.venue
+  }
   if(n.workshop)n.feature='/#/workshops/'+n.workshop
   if(n.kind==='cv'){
    const target=n.parent||linked.flatMap(e=>e.slice(0,2)).find(id=>id!==n.id&&by.get(id).kind==='project')

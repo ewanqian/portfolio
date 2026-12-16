@@ -1,5 +1,11 @@
 # 从这里继续 / Portfolio Resume
 
+## PORT-01 · R10 · Atlas reader
+
+The public Atlas at /works/atlas.html has four views. The chart plots 163 dated items by start year. The timeline and index include eight undated records. Every source, date, photo and reading path is resolved by scripts/atlas-catalog.mjs from the existing registries and content/atlas-curation.json. Keep the 171 stable IDs, public routes and 276 editorial links. Photos retain their full frame in the reader. No thumbnail sprite is needed to draw the chart. The exhibition image and the project reference have distinct captions.
+
+After updates run node scripts/build-personal-atlas.mjs, npm --prefix react run build, npm run audit:atlas, npm run audit:graph and npm run audit:preservation. Include works/atlas.html in the commit. Verify /portfolio/works/atlas.html, a CV deep link, the 12.04 review and the scan destinations. The source CV and public writing remain independent. Check PR evidence, CI and public asset parity before closing PORT-01. The remaining image queue includes 28 CV entries without a picture and 26 using labelled project references.
+
 ## PORT-01 · R09 · Personal Atlas
 
 Based on b7f2ad5. The visual index joins project, display CV, public term, scan and writing IDs at build time. The record keys are p-, c-, a- and w- respectively. The former term pages stay at their permanent addresses. Use content/atlas-curation.json for routing, reading order, narrative, levels and explicitly reviewed links. Never infer a performance photo from its parent. Inherited images are project references. A glyph is a category marker. It does not document an event. The Master CV, original artwork and earlier editions are unchanged.
