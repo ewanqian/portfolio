@@ -64,5 +64,27 @@ for(const [component,key,menu] of [['Header','primary',primary],['Footer','secon
  if(!source.includes('data/siteMenu.js')||!source.includes(key+'.map(')||!menu.some(row=>row[0]==='atlas'&&row[3]===atlas))fail('SITE_NAV_MISSING_ATLAS',file);
 }
 if(html('react/src/pages/Archive.jsx').includes("'/portfolio/assets/raw-library/onefive-classy-crush-signed.webp'"))fail('MISATTRIBUTED_ARCHIVE_COVER','@onefive signed sleeve is a cabinet item, not an MV cover');
-console.log(JSON.stringify({atlas_nodes:ids.length,cv_records:records.length,collection_items:collection.length,errors:issues},null,2));
+const graph=JSON.parse(html('works/atlas.html').match(/id="atlas-data">([^<]+)<\/script>/)[1]);
+const cardMap=new Map(graph.items.map(n=>[n.id,n]));
+const previews=read('assets/data/atlas-cv.json');
+const roots=read('assets/data/project-registry-2026-11.json').projects;
+const pageIds=[...ids.map(id=>'a-'+id),...records.map(n=>'c-'+n.id),...roots.map(n=>'p-'+n.id)];
+const writingFiles=fs.readdirSync('content/writings').filter(n=>n.endsWith('.json')).map(n=>read('content/writings/'+n));
+for(const r of writingFiles)if(r.articlePath&&(r.status==='published'||(r.status==='draft'&&r.category==='research')))pageIds.push('w-'+r.id);
+if(graph.items.length!==cardMap.size||cardMap.size!==pageIds.length)fail('GRAPH_COUNT',cardMap.size);
+for(const id of pageIds)if(!cardMap.has(id))fail('NOT_INDEXED',id);
+for(const n of graph.items){
+ if(!graph.edges.some(([a,b])=>a===n.id||b===n.id))fail('DISCONNECTED',n.id);
+ if(n.image)requireFile(n.image.slice(1));
+ if(n.inherited&&(!n.parent||!n.caption.includes('关联项目图')))fail('PHOTO_SCOPE',n.id);
+ if(n.kind==='scan'&&!n.feature?.startsWith('https://superspl.at/scene/'))fail('SCAN_DESTINATION',n.id);
+}
+for(const [a,b] of graph.edges)if(a===b||!cardMap.has(a)||!cardMap.has(b))fail('BROKEN_EDGE',[a,b]);
+for(const r of records){
+ const n=cardMap.get('c-'+r.id);
+ if(!previews[r.id]||previews[r.id].image!==(n?.image||''))fail('CV_PREVIEW',r.id);
+ if(!html('works/timeline.html').includes('atlas.html?node=c-'+r.id))fail('TIMELINE_GRAPH_LINK',r.id);
+}
+for(const f of ['atlas.css','atlas.js','previews.js'])requireFile('assets/atlas/'+f);
+console.log(JSON.stringify({visual_records:cardMap.size,connections:graph.edges.length,atlas_nodes:ids.length,cv_records:records.length,collection_items:collection.length,errors:issues},null,2));
 if(issues.length)process.exitCode=1;

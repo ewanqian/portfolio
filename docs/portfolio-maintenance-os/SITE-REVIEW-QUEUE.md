@@ -1,5 +1,9 @@
 # Website review board / 网站专项维护
 
+## PORT-01 · R09 · Visual archive
+
+Changed paths are works/atlas.html, works/timeline.html and /#/cv. Desktop, tablet and mobile rendered in both language settings against b7f2ad5. Old Atlas and timeline had no thumbnails. The Atlas now covers 171 records and five lines with 276 distinct edges. Initial inspection found an undecodable Hangzhou source. Replaced it with the event photograph in shared-project-media. Checked camera controls, route stepping, scan links, chronology filters, search, zoom, deep links, image dialog and CV to TITAN. 33 CV image references include 26 marked project references. The 28 other records keep a category marker. Remaining graph advisories and credit reviews are unchanged. Verify published routes after merge.
+
 ## 2026-12-16 · PORT-01 · Reading and live documentation
 
 R08 links the Moon review, Works & Notes, BPM, REACTOR, the TITAN tests and the longer About text. Checked desktop, tablet and phone in both navigation languages against 9aecb6f. The two new article paths previously redirected to the index. The writing harness returned 102 samples with no failed samples. Reviewed the article layouts, album controls, full text and mobile credits. The local comparison includes 11 paths, both builds and three widths. Check the public site after deployment. External platform playback and the remaining historical graph warnings are independent follow-ups.

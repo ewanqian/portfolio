@@ -3,6 +3,7 @@ import Header from '../components/layout/Header'
 import Footer from '../components/layout/Footer'
 import { useLanguage } from '../i18n/LanguageContext.jsx'
 import cv from '../data/generated/cv.js'
+import atlas from '../../../assets/data/atlas-cv.json'
 import './CV.css'
 
 const labels = {
@@ -33,6 +34,7 @@ export default function CV() {
           <div className="cv-screen-downloads">
             <a className="button primary" href={pdfUrl('ZH')} target="_blank" rel="noopener noreferrer">{isZh ? '中文 PDF' : 'Chinese PDF'} ↗</a>
             <a className="button" href={pdfUrl('EN')} target="_blank" rel="noopener noreferrer">English PDF ↗</a>
+            <a className="button" href={base+'/works/atlas.html?kind=cv'}>{isZh?'图像履历':'Visual CV'} ↗</a>
             <Link className="button" to="/" state={{ scrollTo: 'about' }}>{isZh ? '关于' : 'About'}</Link>
           </div>
           <p className="cv-release">{isZh ? '中英文 PDF · 2026 年 11 月版 · 各三页' : 'Chinese & English PDFs · November 2026 edition · Three pages each'}</p>
@@ -53,7 +55,14 @@ export default function CV() {
             <header className="cv-screen-section-heading"><span>{String(index+1).padStart(2,'0')}</span><h2>{title(section.id)}</h2></header>
             <div className="cv-screen-rows">{section.record_ids.map(id => {
               const record=byId.get(id)
-              return <a className="cv-screen-row" key={id} data-record-id={id} href={recordUrl(id)}><time>{record.year}</time><span>{isZh ? record.zh : record.en}</span><span aria-hidden="true">↗</span></a>
+              const node=atlas[id]
+              const label=(isZh?'在图谱中查看 · ':'View in Atlas · ')+(isZh?record.zh:record.en)
+              return <div className="cv-atlas-pair" key={id}>
+                <a className="cv-atlas-cover" href={base+'/works/atlas.html?node=c-'+id} aria-label={label} title={node?.caption||label}>
+                  {node?.image ? <img src={base+node.image} alt={node.caption} loading="lazy" decoding="async" /> : <span>{isZh ? {education:'教育',awards:'荣誉',exhibitions:'展览',live:'演出',production:'制作',research:'研究',workshops:'工作坊'}[section.id] : 'Atlas'}　◎</span>}
+                </a>
+                <a className="cv-screen-row" key={id} data-record-id={id} href={recordUrl(id)}><time>{record.year}</time><span>{isZh ? record.zh : record.en}</span><span aria-hidden="true">↗</span></a>
+              </div>
             })}</div>
           </section>)}
         </div>

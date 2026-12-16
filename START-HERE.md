@@ -1,5 +1,11 @@
 # 从这里继续 / Portfolio Resume
 
+## PORT-01 · R09 · Personal Atlas
+
+Based on b7f2ad5. The visual index joins project, display CV, public term, scan and writing IDs at build time. The record keys are p-, c-, a- and w- respectively. The former term pages stay at their permanent addresses. Use content/atlas-curation.json for routing, reading order, narrative, levels and explicitly reviewed links. Never infer a performance photo from its parent. Inherited images are project references. A glyph is a category marker. It does not document an event. The Master CV, original artwork and earlier editions are unchanged.
+
+From the repo root run node scripts/build-personal-atlas.mjs. After changing images regenerate the preview cache with node scripts/build-atlas-previews.mjs (FFmpeg). Then npm --prefix react run build and npm run audit:atlas. Keep the generated works/atlas.html, works/timeline.html and assets/data/atlas-cv.json in sync with both publication paths. Check the direct and /portfolio/ versions. Missing pictures remain a curatorial queue. Do not reuse withdrawn Observation or @onefive images.
+
 ## 2026-12-16 · PORT-01 · R08 writing and shows
 
 Base 9aecb6f. Edit long-form text under docs/journal and metadata in content/writings. The home reading list and writing index now use the same featured records. Keep the December performance distinct from subsequent tests. The two articles use public image files and text, with no PDF or private playback destinations added. The project register and the issued CV stay unchanged. REACTOR links to the published Day 1 record through content/web-edition.json. The local inventory uses optional filename suggestions only.

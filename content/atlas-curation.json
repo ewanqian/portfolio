@@ -1,0 +1,1336 @@
+{
+  "version": 1,
+  "lines": [
+    {
+      "id": "pulse",
+      "title": "声音与身体",
+      "en": "Time & gesture",
+      "color": "#f2cb76",
+      "question": "一段声音的时间结构，怎样在身体移动之后留下痕迹？",
+      "path": [
+        "p-watermusic-multi-visual-2022",
+        "p-lonely-av-live-2023",
+        "p-timer",
+        "a-scene-gaussian-scene-timer-0531",
+        "p-drop-flow",
+        "a-performance-drop-flow-room719-2025",
+        "p-kashiwa-titan-2025",
+        "p-microwaves-shanghai-2026",
+        "w-moon-performance-review-2026"
+      ]
+    },
+    {
+      "id": "field",
+      "title": "空间与扫描",
+      "en": "Space & capture",
+      "color": "#91d7b8",
+      "question": "从石桥到温室，采集的位置和观看的位置怎样改变作品？",
+      "path": [
+        "p-matrix-navi-2022",
+        "p-ar-shenzhen-2022",
+        "p-glance-thousand-install-2023",
+        "p-vaoe-2023",
+        "p-derive-2024",
+        "a-scene-gaussian-scene-shinjuku-greenhouse",
+        "p-dialogue-of-forms-2025",
+        "p-system-ersha-2026",
+        "w-restage-re-executable-performance-space"
+      ]
+    },
+    {
+      "id": "light",
+      "title": "舞台与光",
+      "en": "Stage & light",
+      "color": "#ff9678",
+      "question": "当光穿过纱幕、雾气和观众，屏幕以外的空间发生了什么？",
+      "path": [
+        "p-zcool-hp-live-2021",
+        "p-xtep-xdna22aw-visual-2022",
+        "p-xiexindance-sixiang-gong-visual-2022",
+        "p-illusion-resonance-2024",
+        "p-digital-garden-visual-2025",
+        "p-kashiwa-titan-2025",
+        "p-china-ai-gala-2026",
+        "p-reactor-2026",
+        "p-entropy-2026",
+        "p-microwaves-shanghai-2026"
+      ]
+    },
+    {
+      "id": "memory",
+      "title": "生成与记忆",
+      "en": "Systems & memory",
+      "color": "#c9abf7",
+      "question": "地形、植物和历史输入怎样在一个系统里继续生长？",
+      "path": [
+        "p-ether-fragment-2023",
+        "c-exhibitions-019-2023",
+        "p-obs-symbiosis-2025",
+        "p-dialogue-of-forms-2025",
+        "p-transit",
+        "p-digital-tundra-2026",
+        "p-no-further-input-required",
+        "a-concept-no-further-input-required"
+      ]
+    },
+    {
+      "id": "tool",
+      "title": "演出工具与方法",
+      "en": "Instruments & methods",
+      "color": "#8dbdf7",
+      "question": "把一次现场操作保留下来，需要保存哪些参数、时间和空间关系？",
+      "path": [
+        "c-education-hen-an-university-2017-2021",
+        "c-education-aalto-introduction-to-vr-2024",
+        "a-concept-performance-control-model",
+        "p-stage-casting-2026",
+        "a-workshop-stage-replica-20261031",
+        "p-reactor-2026",
+        "w-reactor-bpm-system-2026",
+        "w-after-bpm-system-from-sync-to-work-2026",
+        "w-moon-performance-review-2026",
+        "w-restage-re-executable-performance-space"
+      ]
+    }
+  ],
+  "nodes": {
+    "p-microwaves-shanghai-2026": {
+      "line": "pulse",
+      "level": 3,
+      "short": "月球无需真实存在",
+      "text": "钱誉文负责现场视觉，Izel Yang 带来《Towards Silence》。一段 6K 月面影像被分成相邻的时间切片，改变延迟，月相就在舞台上重新排列。",
+      "also": [
+        "field",
+        "tool"
+      ],
+      "related": [
+        "p-kashiwa-titan-2025",
+        "p-entropy-2026",
+        "p-timer"
+      ]
+    },
+    "p-rain-singapore-visual-2026": {
+      "line": "light",
+      "level": 2,
+      "short": "Rain · 新加坡",
+      "text": "Rain 新加坡跨年专场的舞台影像制作。项目档案保留了歌曲段落对应的现场画面。",
+      "caption": "舞台影像"
+    },
+    "p-digitalfutures-2026": {
+      "line": "pulse",
+      "level": 2,
+      "short": "DigitalFUTURES",
+      "text": "同济大学，DigitalFUTURES 2026 闭幕音画演出。",
+      "related": [
+        "p-sre-realtime-2026"
+      ]
+    },
+    "p-entropy-2026": {
+      "line": "light",
+      "level": 3,
+      "short": "ENTROPY",
+      "text": "超宽主屏与顶部屏幕形成两个观看方向。从星体到航行界面，画面的重心在两块屏幕之间移动。",
+      "also": [
+        "tool"
+      ],
+      "image": "/assets/entropy/entropy-celestial-dual-screen-runtime.png",
+      "caption": "双屏程序预演"
+    },
+    "p-mke-terminal": {
+      "line": "pulse",
+      "level": 2,
+      "short": "MKE Terminal",
+      "text": "Mikael Lind、KASHIWA Daisuke 与钱誉文的合作记录。可与 TITAN 中的音乐分析及视觉编排对照阅读。",
+      "also": [
+        "light"
+      ],
+      "image": "",
+      "caption": "",
+      "related": [
+        "p-kashiwa-titan-2025"
+      ]
+    },
+    "p-reactor-2026": {
+      "line": "light",
+      "level": 3,
+      "short": "REACTOR",
+      "text": "在上海 C PARK 的开幕首日，钱誉文从 DJ 播放器的波形预判音乐的疏密。控制台的操作后来写入《BPM System 2026》。",
+      "also": [
+        "tool"
+      ]
+    },
+    "p-urkl-2026": {
+      "line": "light",
+      "level": 1,
+      "short": "URKL",
+      "text": "上海宝山体育馆，机器人格斗比赛的现场 VJ 与比赛串场。",
+      "related": [
+        "p-reactor-2026"
+      ]
+    },
+    "p-waves-cross-2026": {
+      "line": "pulse",
+      "level": 1,
+      "short": "WAVES CROSS",
+      "text": "WAVES CROSS VOL.3 的现场视听演出，地点为上海 Cedar Land。",
+      "related": [
+        "p-microwaves-shanghai-2026"
+      ]
+    },
+    "p-china-ai-gala-2026": {
+      "line": "light",
+      "level": 2,
+      "short": "中国 · AI 盛典",
+      "text": "开场秀影像的视觉制作。机械臂与箱体舞台的图像保留在项目页中。"
+    },
+    "p-natgeo-crystal-2026": {
+      "line": "light",
+      "level": 2,
+      "short": "矿晶空间影像",
+      "text": "中国国家地理矿晶项目的空间影像制作，可从展厅照片查看矿物影像与建筑表面的关系。",
+      "related": [
+        "p-system-ersha-2026",
+        "p-digital-garden-visual-2025"
+      ]
+    },
+    "p-system-ersha-2026": {
+      "line": "field",
+      "level": 3,
+      "short": "SYSTEM × 二砂",
+      "text": "在郑州二砂包豪斯建筑群采集空间数据，将工业建筑的梁柱、墙面与空隙转为点云影像。",
+      "also": [
+        "light"
+      ]
+    },
+    "p-performable-music-2026": {
+      "line": "tool",
+      "level": 3,
+      "short": "可表演音乐",
+      "text": "从音乐的组织方式出发，研究哪些结构能在演出时被重新触发和调整。读本与研究提案分别收录。",
+      "stage": "研究中",
+      "related": [
+        "p-timer"
+      ]
+    },
+    "p-stage-casting-2026": {
+      "line": "tool",
+      "level": 3,
+      "short": "场景铸造",
+      "text": "把人物、屏幕、光源和观看位置放进空间草稿，先预演一段现场，再调整操作方式。相关工作坊与持续研究分别建档。",
+      "also": [
+        "field"
+      ],
+      "stage": "研究中",
+      "related": [
+        "p-flatland-2025",
+        "p-sre-realtime-2026"
+      ]
+    },
+    "p-reawakening-2026": {
+      "line": "pulse",
+      "level": 2,
+      "short": "复苏",
+      "text": "《Reawakening》的发行记录。可沿声音与身体这一线索，对照现场音画作品的时间组织。",
+      "caption": "发行封面",
+      "related": [
+        "w-sound-organization",
+        "p-performable-music-2026"
+      ]
+    },
+    "p-sre-realtime-2026": {
+      "line": "tool",
+      "level": 2,
+      "short": "实时音画系统",
+      "text": "以实时程序测试音画状态和现场操作，项目页收录系统原型。",
+      "stage": "原型"
+    },
+    "p-digital-tundra-2026": {
+      "line": "memory",
+      "level": 2,
+      "short": "数字苔原",
+      "text": "河南省文化馆的展览记录。钱誉文与沈轩的《观察与共生》和《形态的对话》在此共同展出。",
+      "related": [
+        "p-obs-symbiosis-2025",
+        "p-dialogue-of-forms-2025"
+      ]
+    },
+    "p-no-further-input-required": {
+      "line": "memory",
+      "level": 3,
+      "short": "无需进一步输入",
+      "text": "单通道生成影像。输入停止以后，已经积累的痕迹继续参与下一次图像生成。作品在外滩大会 AI 概念艺术展呈现。",
+      "also": [
+        "tool"
+      ],
+      "caption": "外滩大会 · 展览现场"
+    },
+    "p-drop-flow": {
+      "line": "pulse",
+      "level": 3,
+      "short": "Drop Flow",
+      "text": "《滴流》把动作捕捉、实时音画与空间影像放在一起。沿杭州双年展、重庆异形屏与 UFO Terminal 三个版本，比较同一件作品如何适应不同的空间。",
+      "also": [
+        "field"
+      ],
+      "image": "/assets/home/hero-dropflow-ufo-2025.webp",
+      "caption": "UFO Terminal · 现场"
+    },
+    "p-transit": {
+      "line": "memory",
+      "level": 2,
+      "short": "箱中温室",
+      "text": "Greenhouse in Transit。把温室作为可以带走的空间来观察，与东京的植物采集、点云和重建作品并读。",
+      "also": [
+        "field"
+      ]
+    },
+    "p-obs-symbiosis-2025": {
+      "line": "memory",
+      "level": 3,
+      "short": "观察与共生",
+      "text": "钱誉文与沈轩将青海地貌的真实数据和计算生成的图像结合。不同场地与历史同名记录分别保留。",
+      "also": [
+        "field"
+      ]
+    },
+    "p-yujiayun-45ping-visual-2025": {
+      "line": "light",
+      "level": 2,
+      "short": "余佳运 · 45㎡",
+      "text": "宁波奥体中心体育馆。钱誉文参与演唱会开场及舞台视觉制作。",
+      "related": [
+        "p-rain-singapore-visual-2026",
+        "p-digital-garden-visual-2025"
+      ]
+    },
+    "p-kashiwa-band-visual-2025": {
+      "line": "light",
+      "level": 2,
+      "short": "CAN Festival",
+      "text": "柏大辅舟山演出的舞台视觉，与深圳 BO LIVE 分场记录。可在 TITAN 的影像索引中找到舟山版 Phantom。",
+      "related": [
+        "p-kashiwa-titan-2025"
+      ]
+    },
+    "p-wavefilm-hackathon-staff-2025": {
+      "line": "tool",
+      "level": 1,
+      "short": "海浪电影周",
+      "text": "艺动 AI 电影黑客松的现场秩序维护、协调与活动执行。",
+      "related": [
+        "p-new-media-artist-simulator-2025"
+      ]
+    },
+    "p-westbund-ambient-visual-2025": {
+      "line": "light",
+      "level": 1,
+      "short": "西岸漩心",
+      "text": "上海西岸漩心的环境视觉制作。可与演唱会中正面观看的舞台画面对照。",
+      "related": [
+        "p-digital-garden-visual-2025"
+      ]
+    },
+    "p-new-media-artist-simulator-2025": {
+      "line": "memory",
+      "level": 2,
+      "short": "新媒体艺术家模拟器",
+      "text": "杭州中心美术馆「巴别瓶」展览中的作品。图为群展海报。",
+      "also": [
+        "tool"
+      ],
+      "caption": "「巴别瓶」群展海报"
+    },
+    "p-shanhaifusheng2-visual-2025": {
+      "line": "light",
+      "level": 2,
+      "short": "山海浮生 II",
+      "text": "爱丁堡艺穗节《山海浮生 II：八荒祭》的部分舞台视觉制作。",
+      "caption": "演出海报",
+      "related": [
+        "p-xiexindance-sixiang-gong-visual-2022"
+      ]
+    },
+    "p-digital-garden-visual-2025": {
+      "line": "light",
+      "level": 2,
+      "short": "数字游园",
+      "text": "西安万象城。钱誉文使用 Unity VFX Graph 参与实时视觉开发。"
+    },
+    "p-future-string-tianhua-2025": {
+      "line": "pulse",
+      "level": 1,
+      "short": "未来弦诗",
+      "text": "中央音乐学院王楚婷博士毕业音乐会，《未来弦诗》《天华流光》的视听与新媒体视觉制作。",
+      "related": [
+        "p-watermusic-multi-visual-2022"
+      ]
+    },
+    "p-flatland-2025": {
+      "line": "field",
+      "level": 2,
+      "short": "Flatland",
+      "text": "为 Story 团队的混合现实项目制作 360° 全景背景影像，涉及 Apple Vision Pro 的格式导入与设备呈现。",
+      "related": [
+        "p-derive-2024"
+      ]
+    },
+    "p-vrplay-2025": {
+      "line": "field",
+      "level": 1,
+      "short": "WORLD REMIX",
+      "text": "XR 黑客松的活动主视觉、动态与静态物料及周边视觉制作。",
+      "caption": "活动视觉",
+      "related": [
+        "p-flatland-2025"
+      ]
+    },
+    "p-dialogue-of-forms-2025": {
+      "line": "memory",
+      "level": 3,
+      "short": "形态的对话",
+      "text": "钱誉文与沈轩合作，以植物、温室、点云与空间重建组织影像。与《观察与共生》共同在「数字苔原」展出。",
+      "also": [
+        "field"
+      ]
+    },
+    "p-kashiwa-titan-2025": {
+      "line": "light",
+      "level": 3,
+      "short": "TITAN",
+      "text": "柏大辅、村田有希在深圳 BO LIVE 演出。钱誉文把近处的折角纱幕、远处的冰屏和雾气之间的光路作为画面的不同层次。",
+      "also": [
+        "pulse"
+      ],
+      "image": "/assets/home/featured-kashiwa-bolive-shenzhen-2.webp",
+      "caption": "深圳 BO LIVE · 现场"
+    },
+    "p-semicolon-c-onefive": {
+      "line": "light",
+      "level": 2,
+      "short": "@onefive",
+      "text": "分号 C 时期的合作。2023 年的 Underground 和 Overground 巡演视觉与 2024 年 ChocoLove 歌词视频分开记录。",
+      "related": [
+        "p-yujiayun-45ping-visual-2025"
+      ]
+    },
+    "p-derive-2024": {
+      "line": "field",
+      "level": 3,
+      "short": "Dérive",
+      "text": "《双城记》从城市扫描进入空间叙事，在上海西岸 FutureLab 展出，可与后续高斯采集对照。",
+      "also": [
+        "memory"
+      ],
+      "caption": "展览海报"
+    },
+    "p-illusion-resonance-2024": {
+      "line": "light",
+      "level": 2,
+      "short": "幻觉共振",
+      "text": "在 THE BOXX 的沉浸式投影空间执行现场视觉。同期的《幻觉矩阵》另有展览记录。",
+      "caption": "活动记录"
+    },
+    "p-illusion-matrix-2024": {
+      "line": "field",
+      "level": 2,
+      "short": "幻觉矩阵",
+      "text": "THE BOXX 沉浸式多媒体 XR 展的参展作品。与同场地的现场演出《幻觉共振》分开收录。",
+      "related": [
+        "p-illusion-resonance-2024"
+      ]
+    },
+    "p-timer": {
+      "line": "pulse",
+      "level": 3,
+      "short": "TIMER",
+      "text": "《控时者》把节拍、频段和时间结构变成可观看的空间关系。从环形屏幕到高斯场景，再沿演出和研究记录进入《滴流》。",
+      "also": [
+        "field",
+        "tool"
+      ],
+      "image": "/assets/home/timer-loading-access-2-poster.webp",
+      "caption": "加载…权限 2 · 展览现场",
+      "related": [
+        "p-kashiwa-titan-2025",
+        "p-microwaves-shanghai-2026",
+        "p-no-further-input-required"
+      ]
+    },
+    "p-lonely-av-live-2023": {
+      "line": "pulse",
+      "level": 2,
+      "short": "孤独？",
+      "text": "上海广播艺术中心的舞台视觉制作。可与 2024 年以声音结构为出发点的 TIMER 并读。"
+    },
+    "p-life-praise-install-2023": {
+      "line": "field",
+      "level": 1,
+      "short": "生命的礼赞",
+      "text": "为上海世纪汇广场的气膜装置制作视觉内容。",
+      "related": [
+        "p-meta-speaker-install-2022",
+        "p-glance-thousand-install-2023"
+      ]
+    },
+    "p-nature-numeral-install-2023": {
+      "line": "memory",
+      "level": 1,
+      "short": "数字空间与自然共生",
+      "text": "上海奉贤天街的影像装置制作与展陈。",
+      "related": [
+        "p-transit",
+        "p-glance-thousand-install-2023"
+      ]
+    },
+    "p-glance-thousand-install-2023": {
+      "line": "field",
+      "level": 3,
+      "short": "一眼万千",
+      "text": "绍兴安昌，粒子生成的花朵、光点和线网投在青石台阶与桥面上。经过古桥的人也进入了画面。",
+      "also": [
+        "memory"
+      ],
+      "image": "/assets/glance-thousand-2023/04-staircase-full-installation.jpg",
+      "caption": "安昌 · 装置现场"
+    },
+    "p-ether-fragment-2023": {
+      "line": "memory",
+      "level": 2,
+      "short": "以太碎片",
+      "text": "在上海西岸艺术与设计博览会 DREAM·video 展映的影像作品。",
+      "related": [
+        "p-obs-symbiosis-2025"
+      ]
+    },
+    "p-vaoe-2023": {
+      "line": "field",
+      "level": 3,
+      "short": "虚拟航线",
+      "text": "上海南昌路 312 号个人展。四组影像与通过二维码进入的增强现实项目，构成多条观看路径。"
+    },
+    "p-watermusic-multi-visual-2022": {
+      "line": "pulse",
+      "level": 2,
+      "short": "Water Music",
+      "text": "CHINATIME 汉堡音乐会，谭盾《Water Music》的多媒体视觉制作。"
+    },
+    "p-xiexindance-sixiang-gong-visual-2022": {
+      "line": "light",
+      "level": 2,
+      "short": "四相 · 汞",
+      "text": "谢欣舞蹈剧场新锐编舞专场，参与《四相》《汞》的舞台影像制作与内容交付。",
+      "caption": "演出海报"
+    },
+    "p-xtep-xdna22aw-visual-2022": {
+      "line": "light",
+      "level": 2,
+      "short": "XTEP XDNA",
+      "text": "上海时装周，制作开场影像、部分单元视频，并参与现场投影适配。"
+    },
+    "p-meta-speaker-install-2022": {
+      "line": "field",
+      "level": 1,
+      "short": "元语者",
+      "text": "西岸凤巢 AI PLAZA 的地面数字艺术装置《元语者·棱镜现实》。",
+      "related": [
+        "p-matrix-navi-2022"
+      ]
+    },
+    "p-matrix-navi-2022": {
+      "line": "field",
+      "level": 2,
+      "short": "矩阵导航",
+      "text": "上海青年艺术博览会的 VR 参展作品，将头部位移传感和投影装置结合。"
+    },
+    "p-migu-olympic-vfx-2022": {
+      "line": "light",
+      "level": 1,
+      "short": "咪咕冬奥",
+      "text": "北京冬奥会期间的中国移动咪咕影像项目，参与部分视觉特效与后期制作。",
+      "related": [
+        "p-xtep-xdna22aw-visual-2022"
+      ]
+    },
+    "p-ar-shenzhen-2022": {
+      "line": "field",
+      "level": 2,
+      "short": "AR 深圳计划",
+      "text": "深圳光影艺术季，香蜜公园的增强现实作品，陈瑛楠与钱誉文合作。"
+    },
+    "p-zcool-hp-live-2021": {
+      "line": "light",
+      "level": 2,
+      "short": "ZCOOL × HP",
+      "text": "ZCOOL CUBE 发布会上的音画互动表演与实时多媒体视觉呈现。",
+      "caption": "活动记录"
+    },
+    "p-rythem-newyear-live-2021": {
+      "line": "light",
+      "level": 1,
+      "short": "Rythem",
+      "text": "上海新天地跨年演出的实时舞台视觉与多媒体视频制作。",
+      "related": [
+        "p-zcool-hp-live-2021"
+      ]
+    },
+    "c-exhibitions-012-2025": {
+      "parent": "p-new-media-artist-simulator-2025",
+      "level": 2
+    },
+    "c-exhibitions-014-2024": {
+      "parent": "p-illusion-matrix-2024",
+      "level": 2
+    },
+    "c-exhibitions-016-2024": {
+      "parent": "p-derive-2024",
+      "level": 2
+    },
+    "c-exhibitions-017-2023": {
+      "parent": "p-ether-fragment-2023",
+      "level": 2
+    },
+    "c-exhibitions-019-2023": {
+      "parent": "p-obs-symbiosis-2025",
+      "inherit": false,
+      "level": 2,
+      "contextOnly": true,
+      "text": "上海 K11「看见生命力」艺术展的影像装置。保留 2023 年展出记录，可分别查看其后同名作品的不同场次。"
+    },
+    "c-exhibitions-020-2023": {
+      "parent": "p-life-praise-install-2023",
+      "level": 1
+    },
+    "c-exhibitions-021-2023": {
+      "parent": "p-nature-numeral-install-2023",
+      "level": 1
+    },
+    "c-exhibitions-022-2022": {
+      "parent": "p-matrix-navi-2022",
+      "level": 1
+    },
+    "c-exhibitions-024-2022": {
+      "parent": "p-meta-speaker-install-2022",
+      "level": 1
+    },
+    "c-live-025-2026": {
+      "parent": "p-urkl-2026",
+      "level": 1
+    },
+    "c-live-026-2026": {
+      "parent": "p-reactor-2026",
+      "short": "REACTOR 开幕",
+      "image": "/assets/reactor-2026/reactor-2026-08.webp",
+      "caption": "REACTOR · 演出现场",
+      "level": 3,
+      "stage": "履历记录"
+    },
+    "c-live-027-2026": {
+      "parent": "p-entropy-2026",
+      "short": "ENTROPY 现场",
+      "level": 3
+    },
+    "c-live-028-2026": {
+      "parent": "p-waves-cross-2026",
+      "level": 1
+    },
+    "c-live-029-2026": {
+      "parent": "p-digitalfutures-2026",
+      "level": 2
+    },
+    "c-live-032-2025": {
+      "parent": "p-kashiwa-band-visual-2025",
+      "image": "/assets/raw-library/event-2025-can-festival-zhoushan-01.webp",
+      "caption": "舟山现场",
+      "level": 2
+    },
+    "c-live-035-2024": {
+      "parent": "p-illusion-resonance-2024",
+      "level": 2
+    },
+    "c-live-036-2023": {
+      "parent": "p-lonely-av-live-2023",
+      "level": 2
+    },
+    "c-workshops-040-2026": {
+      "parent": "p-obs-symbiosis-2025",
+      "short": "高斯扫描工作坊",
+      "line": "field",
+      "level": 3,
+      "inherit": false,
+      "related": [
+        "a-note-gaussian-spatial-workflow-note"
+      ],
+      "contextOnly": true,
+      "text": "在愚见观池艺术空间分享高斯扫描方法，讨论如何将空间采集与个人记忆放在一起。"
+    },
+    "c-production-045-2025": {
+      "parent": "p-flatland-2025",
+      "level": 2
+    },
+    "c-production-046-2025": {
+      "parent": "p-vrplay-2025",
+      "level": 1
+    },
+    "c-production-047-2025": {
+      "parent": "p-future-string-tianhua-2025",
+      "level": 1
+    },
+    "c-production-048-2025": {
+      "parent": "p-shanhaifusheng2-visual-2025",
+      "level": 1
+    },
+    "c-production-049-2025": {
+      "parent": "p-rain-singapore-visual-2026",
+      "short": "Singland · Rain",
+      "inherit": false,
+      "level": 1,
+      "contextOnly": true,
+      "text": "参与新加坡 Singland Festival 的开场短片和 Rain 演出视觉制作。履历与跨年项目按各自档案年份保留。"
+    },
+    "c-production-050-2025": {
+      "parent": "p-yujiayun-45ping-visual-2025",
+      "level": 2
+    },
+    "c-production-051-2025": {
+      "parent": "p-digital-garden-visual-2025",
+      "level": 2
+    },
+    "c-production-054-2022": {
+      "parent": "p-watermusic-multi-visual-2022",
+      "level": 1
+    },
+    "c-production-055-2022": {
+      "parent": "p-migu-olympic-vfx-2022",
+      "level": 1
+    },
+    "c-production-056-2022": {
+      "parent": "p-xiexindance-sixiang-gong-visual-2022",
+      "level": 1
+    },
+    "c-production-057-2022": {
+      "parent": "p-xtep-xdna22aw-visual-2022",
+      "level": 1
+    },
+    "c-research-060-2026": {
+      "parent": "p-stage-casting-2026",
+      "short": "场景铸造研究",
+      "line": "tool",
+      "level": 3
+    },
+    "c-education-hen-an-university-2017-2021": {
+      "short": "数字媒体艺术",
+      "line": "tool",
+      "level": 2,
+      "text": "数字媒体艺术专业。毕业论文《基于扩展现实的虚拟舞台设计研究》，从舞台设计出发讨论扩展现实。"
+    },
+    "c-education-aalto-introduction-to-vr-2024": {
+      "short": "Aalto · VR",
+      "line": "field",
+      "level": 2,
+      "text": "在芬兰阿尔托大学暑期学校参加 Introduction to VR 短期课程。可沿空间线索查看后续城市采集与混合现实实践。"
+    },
+    "c-workshops-037-2026": {
+      "short": "舞台复刻",
+      "line": "tool",
+      "level": 3,
+      "related": [
+        "p-stage-casting-2026"
+      ],
+      "workshop": "stage-replica"
+    },
+    "c-workshops-038-2026": {
+      "short": "实时视听系统",
+      "line": "tool",
+      "level": 2,
+      "related": [
+        "p-sre-realtime-2026",
+        "w-performable-music"
+      ]
+    },
+    "c-workshops-039-2026": {
+      "short": "极简输入",
+      "line": "tool",
+      "level": 2,
+      "related": [
+        "p-stage-casting-2026",
+        "p-sre-realtime-2026"
+      ],
+      "workshop": "gamified-ai-new-media-art-engineer-101"
+    },
+    "c-workshops-041-2025": {
+      "short": "游戏化 AI",
+      "line": "tool",
+      "level": 2,
+      "related": [
+        "p-new-media-artist-simulator-2025"
+      ]
+    },
+    "c-live-030-2026": {
+      "short": "Found Video",
+      "line": "light",
+      "related": [
+        "p-reactor-2026"
+      ],
+      "level": 2
+    },
+    "c-live-031-2025": {
+      "short": "深圳 · TITAN",
+      "image": "/assets/home/featured-kashiwa-bolive-shenzhen-3.webp",
+      "caption": "深圳 BO LIVE · 演出现场",
+      "level": 3
+    },
+    "c-exhibitions-010-2025": {
+      "short": "杭州双年展",
+      "image": "/assets/shared-project-media/2026/dropflow-hangzhou-performance.jpg",
+      "caption": "杭州双年展 · 现场",
+      "level": 3
+    },
+    "c-live-033-2025": {
+      "short": "UFO Terminal",
+      "image": "/assets/drop-flow/optimized/ufo-stage-01.webp",
+      "caption": "UFO Terminal · 现场",
+      "level": 3
+    },
+    "c-exhibitions-015-2024": {
+      "short": "加载…权限 2",
+      "image": "/assets/shared-project-media/2026/timer-ufo-stage.jpg",
+      "caption": "加载…权限 2 · 展览现场",
+      "level": 3
+    },
+    "c-exhibitions-007-2026": {
+      "short": "外滩大会",
+      "level": 3
+    },
+    "c-exhibitions-011-2025": {
+      "image": "/assets/drop-flow/optimized/luminous-festival-poster.webp",
+      "caption": "流光绘影 · 活动海报",
+      "level": 2
+    },
+    "a-series-timer": {
+      "parent": "p-timer"
+    },
+    "a-event-timer-hangzhou-2024": {
+      "parent": "p-timer",
+      "related": [
+        "c-live-034-2024",
+        "c-award-hangzhou-2024-timer-live"
+      ]
+    },
+    "a-event-timer-permission-2-2024": {
+      "parent": "p-timer",
+      "related": [
+        "c-exhibitions-015-2024"
+      ]
+    },
+    "a-award-chinagraph-2024": {
+      "parent": "p-timer",
+      "related": [
+        "c-award-chinagraph-2024-timer"
+      ]
+    },
+    "a-series-drop-flow": {
+      "parent": "p-drop-flow"
+    },
+    "a-performance-drop-flow-room719-2025": {
+      "parent": "p-drop-flow",
+      "related": [
+        "c-live-033-2025"
+      ]
+    },
+    "a-award-drop-flow-composition-2025": {
+      "parent": "p-drop-flow",
+      "related": [
+        "c-awards-004-2025"
+      ]
+    },
+    "a-award-drop-flow-luminous-2025": {
+      "parent": "p-drop-flow",
+      "related": [
+        "c-awards-005-2025",
+        "c-exhibitions-011-2025"
+      ]
+    },
+    "a-event-drop-flow-biennale-2025": {
+      "parent": "p-drop-flow",
+      "related": [
+        "c-exhibitions-010-2025"
+      ]
+    },
+    "a-research-timer-to-drop-flow": {
+      "parent": "p-timer",
+      "level": 3,
+      "short": "TIMER → 滴流",
+      "line": "pulse",
+      "related": [
+        "p-drop-flow",
+        "p-timer",
+        "w-restage-re-executable-performance-space"
+      ]
+    },
+    "a-performance-titan-bolive-2025": {
+      "parent": "p-kashiwa-titan-2025",
+      "related": [
+        "c-live-031-2025"
+      ]
+    },
+    "a-work-ether-fragment": {
+      "parent": "p-ether-fragment-2023",
+      "related": [
+        "c-exhibitions-017-2023"
+      ]
+    },
+    "a-event-westbund-dreamvideo-2023": {
+      "parent": "p-ether-fragment-2023"
+    },
+    "a-exhibition-vaoe-2023": {
+      "parent": "p-vaoe-2023",
+      "related": [
+        "c-exhibitions-018-2023"
+      ]
+    },
+    "a-exhibition-ai-plaza-prism-2022": {
+      "parent": "p-meta-speaker-install-2022"
+    },
+    "a-work-observation-and-symbiosis": {
+      "parent": "p-obs-symbiosis-2025"
+    },
+    "a-event-observation-sanlitun": {
+      "parent": "p-obs-symbiosis-2025"
+    },
+    "a-event-observation-shenzhen-2025": {
+      "parent": "p-obs-symbiosis-2025",
+      "related": [
+        "c-exhibitions-013-2025"
+      ]
+    },
+    "a-event-hangzhou-center-babel-bottle-2025": {
+      "parent": "p-new-media-artist-simulator-2025",
+      "related": [
+        "c-exhibitions-012-2025"
+      ]
+    },
+    "a-production-china-ai-gala-2026": {
+      "parent": "p-china-ai-gala-2026",
+      "related": [
+        "c-production-043-2026"
+      ]
+    },
+    "a-production-natgeo-crystal-2026": {
+      "parent": "p-natgeo-crystal-2026",
+      "related": [
+        "c-production-044-2026"
+      ]
+    },
+    "a-workshop-stage-replica-20261031": {
+      "related": [
+        "c-workshops-037-2026",
+        "p-stage-casting-2026",
+        "w-scene-forge-reader-02"
+      ],
+      "line": "tool",
+      "level": 2
+    },
+    "a-workshop-gamified-ai-new-media-art-engineer-101-20260829": {
+      "related": [
+        "c-workshops-039-2026"
+      ],
+      "line": "tool",
+      "level": 2,
+      "text": "2026 年 8 月 29 日，上海 MANA。以极简输入搭建实时视听系统，钱誉文参与主讲。"
+    },
+    "a-workshop-gamified-ai-life-2025": {
+      "related": [
+        "c-workshops-041-2025"
+      ],
+      "line": "tool",
+      "level": 2
+    },
+    "a-performance-found-vj-battle-2026": {
+      "related": [
+        "c-live-030-2026"
+      ],
+      "line": "light"
+    },
+    "a-collaboration-ro-urban-resonance": {
+      "line": "light",
+      "related": [
+        "p-derive-2024"
+      ],
+      "text": "钱誉文与 Georgy Robakidze（RÖ）的持续音画研究。可与城市采集及空间叙事相关的作品并读。"
+    },
+    "a-concept-restage-open-performance-scene": {
+      "line": "tool",
+      "level": 3,
+      "short": "复演空间",
+      "text": "演出结束后，时间轴、空间测量和控制状态能否一起保存，在另一处空间重新运行？这是长期研究提案。",
+      "stage": "研究提案",
+      "year": 2026,
+      "related": [
+        "w-restage-re-executable-performance-space",
+        "p-timer",
+        "p-drop-flow",
+        "p-stage-casting-2026",
+        "w-moon-performance-review-2026"
+      ]
+    },
+    "a-concept-stage-casting-04-spatial-performance-instrument": {
+      "line": "tool",
+      "level": 2,
+      "short": "Stage Casting 04",
+      "text": "研究 Vision Pro 与 WebXR 的空间输入，探索手势怎样改变实时演出状态。",
+      "stage": "研究记录",
+      "year": 2026,
+      "related": [
+        "p-stage-casting-2026",
+        "w-restage-re-executable-performance-space",
+        "w-scene-forge-reader-02"
+      ]
+    },
+    "a-concept-performance-control-model": {
+      "line": "tool",
+      "level": 2,
+      "short": "演出控制模型",
+      "text": "把乐句、状态与操作分开考虑，研究哪些变化适合在演出中由人接手。",
+      "stage": "研究记录",
+      "related": [
+        "p-sre-realtime-2026",
+        "p-performable-music-2026",
+        "w-reactor-bpm-system-2026",
+        "w-restage-re-executable-performance-space"
+      ]
+    },
+    "a-concept-spatial-media-systems": {
+      "line": "field",
+      "level": 2,
+      "short": "空间媒体系统",
+      "text": "空间采集、场景构建、实时控制和空间输出如何衔接？",
+      "stage": "研究记录",
+      "related": [
+        "p-system-ersha-2026",
+        "p-flatland-2025",
+        "w-restage-re-executable-performance-space"
+      ]
+    },
+    "a-concept-entropy-field-index-2026": {
+      "line": "light",
+      "level": 2,
+      "short": "FIELD INDEX",
+      "text": "ENTROPY 沉浸式现场的视觉制作与系统记录。",
+      "stage": "研究记录",
+      "year": 2026,
+      "related": [
+        "p-entropy-2026",
+        "w-entropy-two-screen-2026"
+      ]
+    },
+    "a-concept-no-further-input-required": {
+      "line": "memory",
+      "level": 2,
+      "short": "输入的痕迹",
+      "text": "从此前的输入中累积痕迹，观察系统如何继续生成图像。",
+      "stage": "研究记录",
+      "year": 2026,
+      "related": [
+        "p-no-further-input-required"
+      ]
+    },
+    "a-scene-gaussian-scene-timer-0531": {
+      "short": "TIMER · 0531",
+      "text": "将 TIMER 作品影像转换为可从空间内观看的高斯场景。",
+      "line": "field",
+      "level": 2,
+      "caption": "高斯场景预览",
+      "related": [
+        "a-note-gaussian-spatial-workflow-note",
+        "p-timer",
+        "w-restage-re-executable-performance-space"
+      ]
+    },
+    "a-scene-gaussian-scene-dropflow-collection-rooms719": {
+      "short": "ROOMS 719",
+      "text": "《滴流》Rooms 719 时期的成员影像拼接，以高斯场景的形式保存。",
+      "line": "field",
+      "level": 2,
+      "caption": "高斯场景预览",
+      "related": [
+        "a-note-gaussian-spatial-workflow-note",
+        "p-drop-flow",
+        "c-live-033-2025",
+        "w-restage-re-executable-performance-space"
+      ]
+    },
+    "a-scene-gaussian-scene-shinjuku-greenhouse": {
+      "short": "新宿御苑温室",
+      "text": "傍晚在新宿御苑温室花园采集的空间。沿扫描方法对照《形态的对话》。",
+      "line": "field",
+      "level": 2,
+      "caption": "高斯场景预览",
+      "related": [
+        "a-note-gaussian-spatial-workflow-note",
+        "p-dialogue-of-forms-2025",
+        "p-transit"
+      ]
+    },
+    "a-scene-gaussian-scene-tokyo-tower-garden-2": {
+      "short": "东京塔下花园",
+      "text": "东京塔一带的花园扫描。与新宿温室、涩谷街区对照观看。",
+      "line": "field",
+      "level": 2,
+      "caption": "高斯场景预览",
+      "related": [
+        "a-note-gaussian-spatial-workflow-note",
+        "a-scene-gaussian-scene-shinjuku-greenhouse",
+        "a-scene-gaussian-scene-shibuya-sakura-stage"
+      ]
+    },
+    "a-scene-gaussian-scene-shibuya-sakura-stage": {
+      "short": "涩谷 Sakura Stage",
+      "text": "涩谷 Sakura Stage 的城市空间扫描。",
+      "line": "field",
+      "level": 2,
+      "caption": "高斯场景预览",
+      "related": [
+        "a-note-gaussian-spatial-workflow-note",
+        "p-derive-2024",
+        "a-scene-gaussian-scene-shinjuku-greenhouse"
+      ]
+    },
+    "a-note-gaussian-spatial-workflow-note": {
+      "line": "field",
+      "short": "高斯工作流",
+      "text": "空间采集与高斯场景的工作笔记。下列五个场景可以分别打开原始空间。"
+    },
+    "a-note-kashiwa-production-notes-v01": {
+      "line": "light",
+      "parent": "p-kashiwa-titan-2025"
+    },
+    "a-note-kashiwa-visual-gene-library": {
+      "line": "light",
+      "parent": "p-kashiwa-titan-2025"
+    },
+    "a-note-drop-flow-note": {
+      "line": "pulse",
+      "parent": "p-drop-flow"
+    },
+    "w-restage-re-executable-performance-space": {
+      "line": "tool",
+      "short": "ReStage 提案",
+      "level": 3,
+      "related": [
+        "p-timer",
+        "p-drop-flow",
+        "p-stage-casting-2026",
+        "w-moon-performance-review-2026",
+        "a-concept-restage-open-performance-scene"
+      ]
+    },
+    "w-reactor-bpm-system-2026": {
+      "line": "tool",
+      "short": "BPM System",
+      "level": 3,
+      "related": [
+        "p-reactor-2026",
+        "w-after-bpm-system-from-sync-to-work-2026",
+        "w-moon-performance-review-2026"
+      ],
+      "image": "/assets/reactor-2026/reactor-beatlink-waveform-square.jpg",
+      "caption": "Beat Link Trigger · 操作截帧"
+    },
+    "w-moon-performance-review-2026": {
+      "line": "tool",
+      "short": "12.04 复盘",
+      "level": 3,
+      "related": [
+        "p-microwaves-shanghai-2026",
+        "p-reactor-2026",
+        "w-restage-re-executable-performance-space"
+      ]
+    },
+    "w-sound-organization": {
+      "line": "pulse",
+      "short": "声音的组织",
+      "level": 3,
+      "related": [
+        "p-performable-music-2026",
+        "p-timer",
+        "w-performable-music"
+      ]
+    },
+    "w-performable-music": {
+      "line": "tool",
+      "short": "可表演音乐",
+      "level": 2,
+      "related": [
+        "p-performable-music-2026",
+        "p-stage-casting-2026",
+        "c-research-060-2026"
+      ]
+    },
+    "w-after-bpm-system-from-sync-to-work-2026": {
+      "line": "tool",
+      "short": "BPM 之后",
+      "level": 2,
+      "related": [
+        "p-reactor-2026",
+        "w-reactor-bpm-system-2026"
+      ]
+    },
+    "w-scene-forge-reader-02": {
+      "line": "tool",
+      "short": "场景铸造读本",
+      "level": 2,
+      "related": [
+        "p-stage-casting-2026",
+        "c-workshops-037-2026",
+        "c-workshops-039-2026"
+      ]
+    },
+    "w-entropy-two-screen-2026": {
+      "line": "light",
+      "short": "双屏视觉",
+      "level": 2,
+      "related": [
+        "p-entropy-2026",
+        "p-reactor-2026"
+      ],
+      "image": "/assets/entropy/entropy-spacecraft-orthographic-runtime.png",
+      "caption": "双屏程序预演"
+    },
+    "w-works-and-notes-01": {
+      "line": "memory",
+      "short": "作品与笔记",
+      "level": 2,
+      "related": [
+        "p-glance-thousand-install-2023",
+        "p-kashiwa-titan-2025",
+        "p-microwaves-shanghai-2026"
+      ]
+    },
+    "w-pm-2026-agent-music-systems": {
+      "line": "tool",
+      "level": 1,
+      "related": [
+        "w-performable-music",
+        "p-performable-music-2026",
+        "w-sound-organization"
+      ]
+    },
+    "w-pm-human-agent-studio-reader": {
+      "line": "tool",
+      "level": 1,
+      "related": [
+        "w-performable-music",
+        "p-performable-music-2026",
+        "w-sound-organization"
+      ]
+    },
+    "w-pm-musical-expectation": {
+      "line": "tool",
+      "level": 1,
+      "related": [
+        "w-performable-music",
+        "p-performable-music-2026",
+        "w-sound-organization"
+      ]
+    },
+    "w-pm-agent-composition-grammar": {
+      "line": "tool",
+      "level": 1,
+      "related": [
+        "w-performable-music",
+        "p-performable-music-2026",
+        "w-sound-organization"
+      ]
+    },
+    "w-pm-history-of-programmable-music": {
+      "line": "tool",
+      "level": 1,
+      "related": [
+        "w-performable-music",
+        "p-performable-music-2026",
+        "w-sound-organization"
+      ]
+    },
+    "w-pm-narrative-mv-runtime": {
+      "line": "tool",
+      "level": 1,
+      "related": [
+        "w-performable-music",
+        "p-performable-music-2026",
+        "w-sound-organization"
+      ]
+    },
+    "w-pm-seven-audiovisual-lineages": {
+      "line": "tool",
+      "level": 1,
+      "related": [
+        "w-performable-music",
+        "p-performable-music-2026",
+        "w-sound-organization"
+      ]
+    },
+    "w-pm-eight-instruments-sixteen-works": {
+      "line": "tool",
+      "level": 1,
+      "related": [
+        "w-performable-music",
+        "p-performable-music-2026",
+        "w-sound-organization"
+      ]
+    },
+    "c-awards-003-2025": {
+      "level": 3
+    },
+    "c-awards-004-2025": {
+      "level": 1
+    },
+    "c-awards-005-2025": {
+      "level": 2
+    },
+    "c-award-chinagraph-2024-timer": {
+      "level": 3
+    },
+    "c-award-hangzhou-2024-timer-live": {
+      "level": 3
+    },
+    "c-exhibitions-008-2026": {
+      "level": 3
+    },
+    "c-exhibitions-009-2026": {
+      "level": 2
+    },
+    "c-exhibitions-013-2025": {
+      "level": 1
+    },
+    "c-exhibitions-018-2023": {
+      "level": 3
+    },
+    "c-exhibitions-023-2022": {
+      "level": 2
+    },
+    "c-live-034-2024": {
+      "level": 3
+    },
+    "c-production-042-2026": {
+      "level": 3
+    },
+    "c-production-043-2026": {
+      "level": 2
+    },
+    "c-production-044-2026": {
+      "level": 2
+    },
+    "c-production-052-2024": {
+      "level": 1
+    },
+    "c-production-053-2023": {
+      "level": 1
+    },
+    "c-research-058-2024": {
+      "level": 2
+    },
+    "c-research-059-2025": {
+      "level": 2
+    }
+  }
+}
