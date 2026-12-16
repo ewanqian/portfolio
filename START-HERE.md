@@ -1,5 +1,11 @@
 # 从这里继续 / Portfolio Resume
 
+## 2026-12-16 · PORT-01 · R08 writing and shows
+
+Base 9aecb6f. Edit long-form text under docs/journal and metadata in content/writings. The home reading list and writing index now use the same featured records. Keep the December performance distinct from subsequent tests. The two articles use public image files and text, with no PDF or private playback destinations added. The project register and the issued CV stay unchanged. REACTOR links to the published Day 1 record through content/web-edition.json. The local inventory uses optional filename suggestions only.
+
+Build with npm --prefix react run build. Run npm --prefix react run check:writing and the archive and preservation checks. R08 local reading checks passed. Confirm the deployed assets after merge and keep external playback status separate.
+
 ## 2026-12-16 · PORT-01 · R07, first release
 
 This release includes the full reader and gallery checkpoints (#170 and #171); do not replay those or #168/#169 on top. Use the root record IDs in content/web-edition.json for display data. Keep the existing registries authoritative and the PDF snapshot immutable. The three home layouts are reader (default), feature and index, selected via ?layout= before the hash. For intake see cms/INTAKE.md. No private intake output belongs here. See the review queue for coverage.

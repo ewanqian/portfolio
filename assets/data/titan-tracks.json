@@ -227,5 +227,27 @@
         "浪险 / 丫丫 / 洋葱"
       ]
     ]
-  }
+  },
+  "production": [
+    {
+      "title": "01 Lead ＋ 02 Green · 测试 / Test",
+      "bilibili": "https://www.bilibili.com/video/BV1c7QuBWETY"
+    },
+    {
+      "title": "03 Haze · 测试 / Test",
+      "bilibili": "https://www.bilibili.com/video/BV152QMByEft"
+    },
+    {
+      "title": "06 Amb · 测试 / Test",
+      "bilibili": "https://www.bilibili.com/video/BV17kQMB7EMw"
+    },
+    {
+      "title": "灯光测试效果 3 / Lighting test 3",
+      "bilibili": "https://www.bilibili.com/video/BV1fnQuBnEkv"
+    },
+    {
+      "title": "制作笔记附片 / Production notes",
+      "bilibili": "https://www.bilibili.com/video/BV1StFazWEEN"
+    }
+  ]
 }

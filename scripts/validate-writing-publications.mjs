@@ -74,6 +74,21 @@ export function validateWritingCatalog(repoRoot = defaultRoot) {
       errors.push(name + ': internal project-management document cannot be a Published Writing article')
     }
 
+    const images = [
+      ...(entry.cover ? [entry.cover] : []),
+      ...(entry.albums || []).flatMap(album => {
+        if (!album.title || !album.items?.length || album.items.some(item => !item.caption)) {
+          errors.push(name + ': album needs a title, images and captions')
+        }
+        return (album.items || []).map(item => item.src)
+      }),
+      ...Array.from(markdown.matchAll(/^!\[[^\]]+\]\((\/(?:assets|works)\/[^)]+)\)$/gm), m => m[1]),
+    ]
+    for (const src of images) {
+      if (!/^\/(?:assets|works)\/[\w./-]+\.(?:webp|png|jpe?g)$/i.test(src) || src.includes('..') || !fs.statSync(path.join(repoRoot,src), {throwIfNoEntry:false})?.isFile()) {
+        errors.push(name + ': missing or invalid article image ' + src)
+      }
+    }
     for (const media of entry.sectionMedia || []) {
       if (!media.afterHeading || !markdown.split('\n').some((line) => line.replace(/^#{1,4}\s+/, '').trim() === media.afterHeading)) {
         errors.push(name + ': sectionMedia anchor must match an existing Markdown heading')

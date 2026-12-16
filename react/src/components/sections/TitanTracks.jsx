@@ -35,5 +35,13 @@ export default function TitanTracks({base, standalone=false}) {
       <div className="tt-index">{archive.tracks.filter(t=>t.original).map(t=>
         <a key={t.id} href={asset(t.original)}><span>{t.id}　{t.title}</span><span>↗</span></a>)}</div>
     </div>
+    <section id="production-records" className="tt-production">
+      <h2>排练、测试与制作 / Behind the performance</h2>
+      <div className="tt-index">{archive.production.map(item =>
+        <a key={item.bilibili} href={item.bilibili} target="_blank" rel="noopener noreferrer">
+          <span>{item.title}</span><span>Bilibili ↗</span>
+        </a>
+      )}</div>
+    </section>
   </section>
 }

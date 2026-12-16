@@ -20,3 +20,6 @@
  .r05-home[data-layout=index] .editorial-work-copy{display:grid;grid-template-columns:1fr 38%;align-items:baseline;gap:0 15px}
  .r05-home[data-layout=index] .editorial-work-copy h3{grid-row:span 2}
 }
+.artist-extended {margin:18px 0 25px}
+.artist-extended summary {width:fit-content;cursor:pointer;font-size:16px;line-height:2;text-decoration:underline;text-underline-offset:5px}
+#about .artist-extended p {margin:18px 0;font-size:clamp(16px,1.22vw,19px);line-height:1.95;max-width:44em}

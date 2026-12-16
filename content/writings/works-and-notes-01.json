@@ -1,0 +1,22 @@
+{
+  "id": "works-and-notes-01",
+  "slug": "works-and-notes-01",
+  "title": "作品与笔记 01｜月球、全息声林与安昌古桥",
+  "titleEn": "Works & Notes 01 — The Moon, TITAN and a Stone Bridge",
+  "type": "图文辑 / Works & Notes",
+  "category": "essay",
+  "date": "2026-12",
+  "summary": "上海的月相、深圳的折角纱幕、绍兴古桥的石阶。三组图像，三处现场，附制作笔记与作者原文节选。",
+  "summaryEn": "Three places to make an image, from the lunar performance in Shanghai to the scrims of Shenzhen and the stone steps of Anchang.",
+  "articlePath": "docs/journal/works-and-notes-01.md",
+  "githubUrl": "https://github.com/ewanqian/portfolio/blob/main/docs/journal/works-and-notes-01.md",
+  "status": "published",
+  "featured": true,
+  "order": -1,
+  "projects": [
+    "microwaves-shanghai-2026",
+    "kashiwa-titan-2025",
+    "glance-thousand-install-2023"
+  ],
+  "cover": "/assets/glance-thousand-2023/01-bridge-stairs-wide.jpg"
+}

@@ -3,6 +3,7 @@ import '../../styles/markdown-reader.css'
 
 function resolveRepositoryHref(href, sourcePath) {
   if (!href) return '#'
+  if (/^\/(?![\/\\])/.test(href)) return href
   if (/^(https?:|mailto:|tel:|#)/i.test(href)) return href
 
   const sourceDir = (sourcePath || '').split('/').slice(0, -1)
@@ -172,7 +173,16 @@ function parseMarkdown(markdown, sourcePath) {
       return
     }
 
-    if (trimmed.startsWith('> ')) {
+    const picture = trimmed.match(/^!\[([^\]]+)\]\((\/(?:assets|works)\/[\w./-]+\.(?:png|jpe?g|webp))\)$/i)
+    if (picture && !picture[2].includes('..')) {
+      flushParagraph()
+      flushList()
+      flushQuote()
+      blocks.push({ type: 'figure', text: picture[1], src: picture[2] })
+      return
+    }
+
+    if (trimmed === '>' || trimmed.startsWith('> ')) {
       flushParagraph()
       flushList()
       quote.push(trimmed.slice(2))
@@ -234,6 +244,15 @@ export default function MarkdownReader({ markdown, sourcePath, renderAfterHeadin
           const id = count ? `${baseId}-${count + 1}` : baseId
           if (duplicateTitle && index === 0) return <Fragment key={key}><span id={id} className="markdown-heading-anchor" />{renderAfterHeading ? renderAfterHeading(block.text) : null}</Fragment>
           return <Fragment key={key}><Tag id={id} className="markdown-heading-anchor">{renderInline(block.text, sourcePath, key)}</Tag>{renderAfterHeading ? renderAfterHeading(block.text) : null}</Fragment>
+        }
+
+        if (block.type === 'figure') {
+          return <figure className="journal-figure" key={key}>
+            <a href={block.src} target="_blank" rel="noreferrer">
+              <img alt={block.text} src={block.src} loading="lazy" decoding="async" />
+            </a>
+            <figcaption>{block.text}</figcaption>
+          </figure>
         }
 
         if (block.type === 'paragraph') {

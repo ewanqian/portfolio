@@ -1,3 +1,4 @@
+import writings from '../data/generated/writings'
 import edition from '../data/edition.js'
 import './Edition.css'
 
@@ -29,6 +30,10 @@ function HomeInfo() {
         </div>
         <div className="home-info-copy">
           <p>{artistProfile[language].bio}</p>
+          <details className="artist-extended">
+            <summary>{zh ? '完整介绍' : 'Long biography'}</summary>
+            {artistProfile[language].extended.split('\n\n').map(paragraph => <p key={paragraph}>{paragraph}</p>)}
+          </details>
           <div className="home-info-links">
             <Link to="/cv">CV</Link>
             <a href={edition.portrait} download="Ewan-Qian-Artist-Photo.png">{zh?'艺术家肖像':'Artist photo'} ↓</a>
@@ -45,31 +50,12 @@ function HomeInfo() {
 function CurrentResearch() {
   const { language } = useLanguage()
   const zh = language === 'zh'
-  const entries = [
-    [
-      'reactor-bpm-system-2026',
-      zh
-        ? 'BPM System 2026｜从视频素材到实时演出控制系统'
-        : 'BPM System 2026 — From Video Clips to Realtime Performance Control',
-      zh
-        ? 'REACTOR Opening 现场实践：DJ 波形、BPM、相位和 Cue。'
-        : 'REACTOR Opening: DJ waveforms, BPM, phase and cueing.',
-    ],
-    [
-      'entropy-two-screen-2026',
-      zh
-        ? 'ENTROPY — Atmospheric Escape：双屏幕的视觉世界'
-        : 'ENTROPY — Atmospheric Escape: A Two-Screen Visual World',
-      zh
-        ? '超宽主屏与顶部屏幕的视觉组织。'
-        : 'Visual composition across an ultra-wide display and ceiling screen.',
-    ],
-    [
-      'performable-music',
-      zh ? 'Performable Music / 可表演音乐' : 'Performable Music',
-      zh ? '研究提案 · 音乐结构与实时控制实验。' : 'Research proposal · musical structure and real-time control.',
-    ],
-  ]
+  const entries = writings.filter(item => item.articlePath && item.status === 'published' && item.featured)
+    .sort((a,b) => (a.order ?? 999) - (b.order ?? 999))
+  for (const id of ['after-bpm-system-from-sync-to-work-2026', 'entropy-two-screen-2026', 'performable-music']) {
+    const item = writings.find(entry => entry.id === id && entry.articlePath)
+    if (item && !entries.includes(item)) entries.push(item)
+  }
   return (
     <section id="reading" className="home-current-research r05-section" aria-labelledby="home-research-heading">
       <div className="container home-info-grid">
@@ -78,10 +64,12 @@ function CurrentResearch() {
         </h2>
         <div className="home-info-copy home-research-content">
           <div className="home-research-notes">
-            {entries.map(([id, title, description]) => (
-              <article key={id} className="home-research-note">
-                <Link to={'/writing/' + id}>{title}</Link>
-                <p>{description}</p>
+            {entries.map(item => (
+              <article key={item.id} className="home-research-note">
+                {item.publicationUrl
+                  ? <a href={item.publicationUrl}>{zh ? item.title : item.titleEn || item.title}</a>
+                  : <Link to={'/writing/' + (item.slug || item.id)}>{zh ? item.title : item.titleEn || item.title}</Link>}
+                <p>{item.date}　{item.status === 'draft' && (zh ? '研究草案 · ' : 'Draft · ')}{zh ? item.summary : item.summaryEn || item.summary}</p>
               </article>
             ))}
           </div>

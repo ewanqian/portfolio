@@ -27,3 +27,4 @@ html[lang^=en] .tt-reader [lang=zh-CN],html:not([lang^=en]) .tt-reader [lang=en]
 .tt-reader .tt-image{display:block}
 @media(max-width:910px){.tt-lead,.tt-post{grid-template-columns:1fr}.tt-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.tt-reader p{max-width:none}}
 @media(max-width:580px){.tt-reader{padding:22px 0 48px}.tt-grid,.tt-live{grid-template-columns:1fr}.tt-lead,.tt-live,.tt-post{gap:20px}.tt-reader section{margin-top:32px}.tt-kicker{gap:4px}.tt-reader h3{font-size:19px}.tt-reader .tt-caption{font-size:12px}}
+.tt-reader .tt-production{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:24px;margin:36px 0}.tt-reader .tt-production .tt-index a{gap:10px}.tt-production .tt-index a span:last-child{white-space:nowrap}@media(max-width:720px){.tt-reader .tt-production{grid-template-columns:1fr;gap:12px}}

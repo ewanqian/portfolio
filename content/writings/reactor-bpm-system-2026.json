@@ -32,5 +32,53 @@
       "caption": "从控制台回到现场：舞台屏幕、灯光和观众处于同一空间。",
       "credit": "Ewan Qian · 现场摄影"
     }
+  ],
+  "projects": [
+    "reactor-2026"
+  ],
+  "cover": "/assets/reactor-2026/reactor-2026-06.webp",
+  "albums": [
+    {
+      "title": "BPM Sync 2026 · 九图导读",
+      "titleEn": "BPM Sync 2026 · Visual guide",
+      "items": [
+        {
+          "src": "/assets/field-notes-2026/bpm-01.png",
+          "caption": "封面"
+        },
+        {
+          "src": "/assets/field-notes-2026/bpm-02.png",
+          "caption": "三种时间"
+        },
+        {
+          "src": "/assets/field-notes-2026/bpm-03.png",
+          "caption": "DJ波形阅读"
+        },
+        {
+          "src": "/assets/field-notes-2026/bpm-04.png",
+          "caption": "节拍同步解释"
+        },
+        {
+          "src": "/assets/field-notes-2026/bpm-05.png",
+          "caption": "剪辑与效果同步"
+        },
+        {
+          "src": "/assets/field-notes-2026/bpm-06.png",
+          "caption": "Arena图层组织"
+        },
+        {
+          "src": "/assets/field-notes-2026/bpm-07.png",
+          "caption": "同步方案"
+        },
+        {
+          "src": "/assets/field-notes-2026/bpm-08.png",
+          "caption": "控制器与排练"
+        },
+        {
+          "src": "/assets/field-notes-2026/bpm-09.png",
+          "caption": "专业参考与结语"
+        }
+      ]
+    }
   ]
 }
