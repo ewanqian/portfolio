@@ -1,0 +1,368 @@
+{
+  "education-hen-an-university-2017-2021": {
+    "image": "",
+    "caption": "",
+    "line": "tool",
+    "short": "数字媒体艺术"
+  },
+  "education-aalto-introduction-to-vr-2024": {
+    "image": "",
+    "caption": "",
+    "line": "field",
+    "short": "Aalto · VR"
+  },
+  "awards-003-2025": {
+    "image": "/assets/home/hero-dropflow-ufo-2025.webp",
+    "caption": "关联项目图 · Drop Flow / UFO Terminal · 现场",
+    "line": "pulse",
+    "short": "Drop Flow · 荣誉"
+  },
+  "awards-004-2025": {
+    "image": "/assets/home/hero-dropflow-ufo-2025.webp",
+    "caption": "关联项目图 · Drop Flow / UFO Terminal · 现场",
+    "line": "pulse",
+    "short": "Drop Flow · 荣誉"
+  },
+  "awards-005-2025": {
+    "image": "/assets/home/hero-dropflow-ufo-2025.webp",
+    "caption": "关联项目图 · Drop Flow / UFO Terminal · 现场",
+    "line": "pulse",
+    "short": "Drop Flow · 荣誉"
+  },
+  "award-chinagraph-2024-timer": {
+    "image": "/assets/home/timer-loading-access-2-poster.webp",
+    "caption": "关联项目图 · TIMER / 加载…权限 2 · 展览现场",
+    "line": "pulse",
+    "short": "TIMER · 荣誉"
+  },
+  "award-hangzhou-2024-timer-live": {
+    "image": "/assets/home/timer-loading-access-2-poster.webp",
+    "caption": "关联项目图 · TIMER / 加载…权限 2 · 展览现场",
+    "line": "pulse",
+    "short": "TIMER · 荣誉"
+  },
+  "exhibitions-007-2026": {
+    "image": "/assets/projects/no-further-input-required/inclusion-landscape.webp",
+    "caption": "关联项目图 · 无需进一步输入 / 外滩大会 · 展览现场",
+    "line": "memory",
+    "short": "外滩大会"
+  },
+  "exhibitions-008-2026": {
+    "image": "",
+    "caption": "",
+    "line": "memory",
+    "short": "数字苔原 · 展览"
+  },
+  "exhibitions-009-2026": {
+    "image": "",
+    "caption": "",
+    "line": "memory",
+    "short": "观察与共生 · 展览"
+  },
+  "exhibitions-010-2025": {
+    "image": "/assets/shared-project-media/2026/dropflow-hangzhou-performance.jpg",
+    "caption": "杭州双年展 · 现场",
+    "line": "pulse",
+    "short": "杭州双年展"
+  },
+  "exhibitions-011-2025": {
+    "image": "/assets/drop-flow/optimized/luminous-festival-poster.webp",
+    "caption": "流光绘影 · 活动海报",
+    "line": "pulse",
+    "short": "Drop Flow · 展览"
+  },
+  "exhibitions-012-2025": {
+    "image": "/assets/raw-library/event-2025-babel-bottle-new-media-artist-simulator-exhibition.webp",
+    "caption": "关联项目图 · 新媒体艺术家模拟器 / 「巴别瓶」群展海报",
+    "line": "memory",
+    "short": "新媒体艺术家模拟器 · 展览"
+  },
+  "exhibitions-013-2025": {
+    "image": "",
+    "caption": "",
+    "line": "memory",
+    "short": "观察与共生 · 展览"
+  },
+  "exhibitions-014-2024": {
+    "image": "",
+    "caption": "",
+    "line": "field",
+    "short": "幻觉矩阵 · 展览"
+  },
+  "exhibitions-015-2024": {
+    "image": "/assets/shared-project-media/2026/timer-ufo-stage.jpg",
+    "caption": "加载…权限 2 · 展览现场",
+    "line": "pulse",
+    "short": "加载…权限 2"
+  },
+  "exhibitions-016-2024": {
+    "image": "/assets/raw-library/derive-dual-city-poster.webp",
+    "caption": "关联项目图 · Dérive / 展览海报",
+    "line": "field",
+    "short": "Dérive · 展览"
+  },
+  "exhibitions-017-2023": {
+    "image": "/assets/ether-fragment/ether-fragment-westbund-2023.webp",
+    "caption": "关联项目图 · 以太碎片 / 项目档案",
+    "line": "memory",
+    "short": "以太碎片 · 展览"
+  },
+  "exhibitions-018-2023": {
+    "image": "",
+    "caption": "",
+    "line": "field",
+    "short": "虚拟航线 · 展览"
+  },
+  "exhibitions-019-2023": {
+    "image": "",
+    "caption": "",
+    "line": "memory",
+    "short": "观察与共生 · 展览"
+  },
+  "exhibitions-020-2023": {
+    "image": "",
+    "caption": "",
+    "line": "field",
+    "short": "生命的礼赞 · 展览"
+  },
+  "exhibitions-021-2023": {
+    "image": "",
+    "caption": "",
+    "line": "memory",
+    "short": "数字空间与自然共生 · 展览"
+  },
+  "exhibitions-022-2022": {
+    "image": "",
+    "caption": "",
+    "line": "field",
+    "short": "矩阵导航 · 展览"
+  },
+  "exhibitions-023-2022": {
+    "image": "/assets/web-candidates/ar-shenzhen-info-resort-sohu.webp",
+    "caption": "关联项目图 · AR 深圳计划 / 项目档案",
+    "line": "field",
+    "short": "AR 深圳计划 · 展览"
+  },
+  "exhibitions-024-2022": {
+    "image": "",
+    "caption": "",
+    "line": "field",
+    "short": "元语者 · 展览"
+  },
+  "live-025-2026": {
+    "image": "",
+    "caption": "",
+    "line": "light",
+    "short": "URKL · 演出"
+  },
+  "live-026-2026": {
+    "image": "/assets/reactor-2026/reactor-2026-08.webp",
+    "caption": "REACTOR · 演出现场",
+    "line": "light",
+    "short": "REACTOR 开幕"
+  },
+  "live-027-2026": {
+    "image": "/assets/entropy/entropy-celestial-dual-screen-runtime.png",
+    "caption": "关联项目图 · ENTROPY / 双屏程序预演",
+    "line": "light",
+    "short": "ENTROPY 现场"
+  },
+  "live-028-2026": {
+    "image": "",
+    "caption": "",
+    "line": "pulse",
+    "short": "WAVES CROSS · 演出"
+  },
+  "live-029-2026": {
+    "image": "",
+    "caption": "",
+    "line": "pulse",
+    "short": "DigitalFUTURES · 演出"
+  },
+  "live-030-2026": {
+    "image": "",
+    "caption": "",
+    "line": "light",
+    "short": "Found Video"
+  },
+  "live-031-2025": {
+    "image": "/assets/home/featured-kashiwa-bolive-shenzhen-3.webp",
+    "caption": "深圳 BO LIVE · 演出现场",
+    "line": "light",
+    "short": "深圳 · TITAN"
+  },
+  "live-032-2025": {
+    "image": "/assets/raw-library/event-2025-can-festival-zhoushan-01.webp",
+    "caption": "舟山现场",
+    "line": "light",
+    "short": "CAN Festival · 演出"
+  },
+  "live-033-2025": {
+    "image": "/assets/drop-flow/optimized/ufo-stage-01.webp",
+    "caption": "UFO Terminal · 现场",
+    "line": "pulse",
+    "short": "UFO Terminal"
+  },
+  "live-034-2024": {
+    "image": "/assets/home/timer-loading-access-2-poster.webp",
+    "caption": "关联项目图 · TIMER / 加载…权限 2 · 展览现场",
+    "line": "pulse",
+    "short": "TIMER · 演出"
+  },
+  "live-035-2024": {
+    "image": "/assets/raw-library/ewan-event-phantom-resonance.webp",
+    "caption": "关联项目图 · 幻觉共振 / 活动记录",
+    "line": "light",
+    "short": "幻觉共振 · 演出"
+  },
+  "live-036-2023": {
+    "image": "/assets/raw-library/event-2023-10-lonely-audiovisual-shanghai-broadcast-02.webp",
+    "caption": "关联项目图 · 孤独？ / 项目档案",
+    "line": "pulse",
+    "short": "孤独？ · 演出"
+  },
+  "workshops-037-2026": {
+    "image": "",
+    "caption": "",
+    "line": "tool",
+    "short": "舞台复刻"
+  },
+  "workshops-038-2026": {
+    "image": "",
+    "caption": "",
+    "line": "tool",
+    "short": "实时视听系统"
+  },
+  "workshops-039-2026": {
+    "image": "",
+    "caption": "",
+    "line": "tool",
+    "short": "极简输入"
+  },
+  "workshops-040-2026": {
+    "image": "",
+    "caption": "",
+    "line": "field",
+    "short": "高斯扫描工作坊"
+  },
+  "workshops-041-2025": {
+    "image": "",
+    "caption": "",
+    "line": "tool",
+    "short": "游戏化 AI"
+  },
+  "production-042-2026": {
+    "image": "/assets/home/system-ersha-structure.webp",
+    "caption": "关联项目图 · SYSTEM × 二砂 / 项目档案",
+    "line": "field",
+    "short": "SYSTEM × 二砂 · 制作"
+  },
+  "production-043-2026": {
+    "image": "/assets/projects/china-ai-gala-2026/mechanical-arm.jpg",
+    "caption": "关联项目图 · 中国 · AI 盛典 / 项目档案",
+    "line": "light",
+    "short": "中国 · AI 盛典 · 制作"
+  },
+  "production-044-2026": {
+    "image": "/assets/projects/natgeo-crystal-2026/space-lobby.jpg",
+    "caption": "关联项目图 · 矿晶空间影像 / 项目档案",
+    "line": "light",
+    "short": "矿晶空间影像 · 制作"
+  },
+  "production-045-2025": {
+    "image": "",
+    "caption": "",
+    "line": "field",
+    "short": "Flatland · 制作"
+  },
+  "production-046-2025": {
+    "image": "/assets/home/vrplay-world-remix-2025.webp",
+    "caption": "关联项目图 · WORLD REMIX / 活动视觉",
+    "line": "field",
+    "short": "WORLD REMIX · 制作"
+  },
+  "production-047-2025": {
+    "image": "",
+    "caption": "",
+    "line": "pulse",
+    "short": "未来弦诗 · 制作"
+  },
+  "production-048-2025": {
+    "image": "/assets/raw-library/floating-life-ii-performance.webp",
+    "caption": "关联项目图 · 山海浮生 II / 演出海报",
+    "line": "light",
+    "short": "山海浮生 II · 制作"
+  },
+  "production-049-2025": {
+    "image": "",
+    "caption": "",
+    "line": "light",
+    "short": "Singland · Rain"
+  },
+  "production-050-2025": {
+    "image": "/assets/yujiayun-45ping/final-intro-wide/intro-46s-orange-arc.webp",
+    "caption": "关联项目图 · 余佳运 · 45㎡ / 项目档案",
+    "line": "light",
+    "short": "余佳运 · 45㎡ · 制作"
+  },
+  "production-051-2025": {
+    "image": "/assets/digital-garden/digital-garden-xian-mixc-01.webp",
+    "caption": "关联项目图 · 数字游园 / 项目档案",
+    "line": "light",
+    "short": "数字游园 · 制作"
+  },
+  "production-052-2024": {
+    "image": "",
+    "caption": "",
+    "line": "light",
+    "short": "@onefive · 制作"
+  },
+  "production-053-2023": {
+    "image": "",
+    "caption": "",
+    "line": "light",
+    "short": "@onefive · 制作"
+  },
+  "production-054-2022": {
+    "image": "/assets/raw-library/chinatime-water-music-visual.webp",
+    "caption": "关联项目图 · Water Music / 项目档案",
+    "line": "pulse",
+    "short": "Water Music · 制作"
+  },
+  "production-055-2022": {
+    "image": "",
+    "caption": "",
+    "line": "light",
+    "short": "咪咕冬奥 · 制作"
+  },
+  "production-056-2022": {
+    "image": "/assets/raw-library/xiexin-sixiang-poster.webp",
+    "caption": "关联项目图 · 四相 · 汞 / 演出海报",
+    "line": "light",
+    "short": "四相 · 汞 · 制作"
+  },
+  "production-057-2022": {
+    "image": "/assets/xtep-xdna/xtep-selected-01.webp",
+    "caption": "关联项目图 · XTEP XDNA / 项目档案",
+    "line": "light",
+    "short": "XTEP XDNA · 制作"
+  },
+  "research-058-2024": {
+    "image": "/assets/home/timer-loading-access-2-poster.webp",
+    "caption": "关联项目图 · TIMER / 加载…权限 2 · 展览现场",
+    "line": "pulse",
+    "short": "TIMER · 研究"
+  },
+  "research-059-2025": {
+    "image": "/assets/home/hero-dropflow-ufo-2025.webp",
+    "caption": "关联项目图 · Drop Flow / UFO Terminal · 现场",
+    "line": "pulse",
+    "short": "Drop Flow · 研究"
+  },
+  "research-060-2026": {
+    "image": "",
+    "caption": "",
+    "line": "tool",
+    "short": "场景铸造研究"
+  }
+}
