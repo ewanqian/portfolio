@@ -1,5 +1,9 @@
 # 从这里继续 / Portfolio Resume
 
+## 2026-12-16 · PORT-01 · R07, first release
+
+This release includes the full reader and gallery checkpoints (#170 and #171); do not replay those or #168/#169 on top. Use the root record IDs in content/web-edition.json for display data. Keep the existing registries authoritative and the PDF snapshot immutable. The three home layouts are reader (default), feature and index, selected via ?layout= before the hash. For intake see cms/INTAKE.md. No private intake output belongs here. See the review queue for coverage.
+
 ## 2026-12-16 · PORT-01 · Reader checkpoint, pending review
 
 Based on a297ee8. This branch includes the #170 reader, the TITAN gallery and a build-time navigation pass. Use npm ci --prefix react and npm run build --prefix react. The static TITAN pages are generated from TitanReader, TitanTracks and assets/data/titan-tracks.json. Edit these sources, not generated HTML. See the review queue for coverage. The independent CV release remains untouched. CMS migration and publishing are pending review.

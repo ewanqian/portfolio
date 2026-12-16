@@ -47,3 +47,14 @@
 .eq-context{width:min(90%,1280px);margin:12px auto 0;display:flex;gap:20px;flex-wrap:wrap;font:13px/1.6 Arial,sans-serif}
 .eq-context a,.eq-context button{cursor:pointer;background:none;font:inherit;color:inherit;padding:0;border:0}
 .eq-context button[aria-pressed=true]{text-decoration:underline;text-underline-offset:5px}
+
+.r07-context,.r07-byline,.r07-detail,.r07-process{font:400 14px/1.65 "IBM Plex Sans","Noto Sans SC",Arial,sans-serif;letter-spacing:normal}
+.r07-context{display:flex;flex-wrap:wrap;gap:22px;border-top:1px solid color-mix(in srgb,currentColor 20%,transparent);padding:22px 0;margin:36px auto;width:90%;max-width:1200px}
+.r07-detail,.r07-process{display:block;margin:16px 0}
+.r07-process summary{cursor:pointer}
+.r07-media{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:24px 18px;margin:22px auto;max-width:1280px}
+.r07-media img,.eq-doc .r07-media figure img{width:100%;height:auto;object-fit:contain;display:block}
+.r07-media figure{margin:0}
+.r07-media a,.r07-media figcaption{font:13px/2 system-ui,sans-serif;color:inherit}
+.eq-doc .summary span[lang=en]{display:block;margin-top:14px;font-size:15px;line-height:1.65}
+.eq-doc header .summary{font:16px/1.8 system-ui,sans-serif;max-width:68ch;letter-spacing:0}

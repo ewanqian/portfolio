@@ -1,3 +1,4 @@
+import { applyEdition } from '../data/edition.js'
 import Header from '../components/layout/Header'
 import Footer from '../components/layout/Footer'
 import works from '../data/generated/works'
@@ -25,7 +26,7 @@ function targetFor(work) {
 }
 
 function SelectedCard({ work, language, index }) {
-  const item = localizeWork(work, language)
+  const item = applyEdition(localizeWork(work, language),language)
   const target = targetFor(work)
   return (
     <article className="editorial-work-card">
@@ -52,7 +53,7 @@ function SelectedCard({ work, language, index }) {
 }
 
 function IndexRow({ work, language }) {
-  const item = localizeWork(work, language)
+  const item = applyEdition(localizeWork(work, language),language)
   const target = targetFor(work)
   return (
     <article className="work-index-row">

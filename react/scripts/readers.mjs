@@ -1,3 +1,4 @@
+import {projectEdition} from './edition.mjs'
 // Compose public reading pages at the final build step, after all generators.
 // No private documents, print layouts, audiovisual works or demo UI are imported.
 import {parse,parseFragment,serialize} from 'parse5'
@@ -40,6 +41,7 @@ function compose(file,root){
  const find=name=>nodes.find(n=>n.tagName===name)
  const body=find('body'),head=find('head')
  const base='../'.repeat(file.split('/').length-1)
+ projectEdition(file,nodes,base)
  const links=items=>items.map(([,zh,en,url])=>'<a href="'+(url==='music/reawakening/'?'/':base)+url+'" data-eq-en="'+en+'" data-eq-zh="'+zh+'">'+zh+'</a>').join('')
  const docPage=editorial.test(file),tt=file.startsWith('works/titan')
  if(docPage||feature.test(file)){
@@ -71,6 +73,11 @@ function compose(file,root){
  fs.writeFileSync(path.join(root,file),serialize(doc))
 }
 for(const root of [dist,dist+'/portfolio']){
+ const captures='projects/no-further-input-required/NFI_Artwork_P3D/captures/A001/'
+ for(let i=1;i<=6;i++){
+   const f=captures+'0'+i+'-front.png'
+   fs.copyFileSync(path.join(src,f),path.join(root,f))
+ }
  for(const f of ['reader.css','reader.js'])fs.copyFileSync(path.join(src,'react/scripts',f),path.join(root,'assets',f))
  // Keep workshop wrappers, including their extra lesson links. Ship only their public children.
  for(const f of ['0829.html','workshop-reader.html',...fs.readdirSync(src+'react/public/workshop-demos').map(n=>'workshop-demos/'+n)]){

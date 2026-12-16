@@ -1,3 +1,4 @@
+import {display} from '../data/edition.js'
 import { useState } from 'react'
 import registry from '../../../assets/data/project-registry-2026-11.json'
 import { Link } from 'react-router-dom'
@@ -190,12 +191,13 @@ function archiveCategory(item) {
 function projectRow(item, language) {
   const work = workMap.get(item.id)
   const local = work && localizeWork(work, language)
+  const edition = display(item.id)
   const direct = (work && getWorkTargetUrl(work)) || item.url
   const permalink = '/works/projects/' + item.id + '.html'
   return {
-    title: (language === 'en' && /[一-龥]/.test(item.en) && local?.title) || item[language] || item.zh,
+    title: edition?.[language] || (language === 'en' && /[一-龥]/.test(item.en) && local?.title) || item[language] || item.zh,
     label: labels[item.category]?.[language === 'zh' ? 0 : 1] || item.category,
-    description: local?.subtitle,
+    description: (language==='zh'?edition?.role:edition?.roleEn)||local?.subtitle,
     search: [
       item.zh,
       item.en,
@@ -236,8 +238,16 @@ function extraRow(item, language) {
 function Archive() {
   const { language } = useLanguage()
   const zh = language === 'zh'
-  const [query, setQuery] = useState('')
-  const [category, setCategory] = useState('')
+  const [query, setQuery] = useState(()=>new URLSearchParams(location.hash.split('?')[1]).get('q')||'')
+  const [category, setCategory] = useState(()=>new URLSearchParams(location.hash.split('?')[1]).get('type')||'')
+  function update(q,type) {
+    setQuery(q)
+    setCategory(type)
+    const params=new URLSearchParams()
+    if(q)params.set('q',q)
+    if(type)params.set('type',type)
+    window.history.replaceState(window.history.state,'','#/archive'+(params.size?'?'+params:''))
+  }
   const words = query.trim().toLowerCase().split(/\s+/)
   const sections = [
     [zh ? '项目' : 'Projects', primary, projectRow],
@@ -278,14 +288,14 @@ function Archive() {
             <input
               type="search"
               value={query}
-              onChange={(e) => setQuery(e.target.value)}
+              onChange={(e) => update(e.target.value,category)}
               placeholder={zh ? '搜索项目、地点或年份' : 'Search title, place or year'}
               aria-label={zh ? '搜索档案' : 'Search archive'}
             />
             <select
               aria-label={zh ? '项目类型' : 'Project type'}
               value={category}
-              onChange={(e) => setCategory(e.target.value)}
+              onChange={(e) => update(query,e.target.value)}
             >
               <option value="">{zh ? '全部记录' : 'All records'}</option>
               {Object.entries(labels).map(([key, label]) => (
@@ -304,8 +314,7 @@ function Archive() {
               <button
                 type="button"
                 onClick={() => {
-                  setQuery('')
-                  setCategory('')
+                  update('','')
                 }}
               >
                 {zh ? '清除筛选' : 'Clear filters'}

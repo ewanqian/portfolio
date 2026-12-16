@@ -1,0 +1,103 @@
+{
+  "schema": "portfolio.edition.v1",
+  "layout": "reader",
+  "portrait": "/assets/portraits/ewan-qian-artist-portrait-2026-original.png",
+  "artist": {
+    "zh": {
+      "role": "独立媒体艺术家 / 现场视觉创作者",
+      "team": "VIRTURA 创作团队联合发起人",
+      "short": "制作动态影像，进行现场视听与生成系统实验。",
+      "bio": "钱誉文（Ewan Qian），独立媒体艺术家、现场视觉创作者，VIRTURA 创作团队联合发起人。创作涉及动态影像、现场视听、空间影像与生成系统。近期尝试以声音信号、程序规则和空间数据组织影像，并开发用于个人创作与演出的工具。"
+    },
+    "en": {
+      "role": "Independent media artist / live visual performer",
+      "team": "Co-founder of VIRTURA",
+      "short": "Moving images, live visuals and experiments with generative systems.",
+      "bio": "Ewan Qian is an independent media artist, live visual performer and co-founder of VIRTURA. His work spans moving images, live audiovisual performance, spatial imagery and generative systems. Recent experiments use sound signals, computational rules and spatial data to compose images and develop tools for his own creative and performance practice."
+    }
+  },
+  "home": [
+    "microwaves-shanghai-2026",
+    "no-further-input-required",
+    "drop-flow",
+    "timer",
+    "kashiwa-titan-2025",
+    "system-ersha-2026",
+    "digital-garden-visual-2025",
+    "china-ai-gala-2026"
+  ],
+  "projects": {
+    "microwaves-shanghai-2026": {
+      "zh": "月球无需真实存在",
+      "en": "The Moon Need Not Be Real",
+      "context": "2026 · The Point Shanghai",
+      "contextEn": "2026 · The Point Shanghai",
+      "role": "现场视觉 · 音乐：Izel Yang",
+      "roleEn": "Live visuals · Music: Izel Yang",
+      "cover": "/works/microwaves-shanghai-2026/media/live-moons.webp"
+    },
+    "no-further-input-required": {
+      "zh": "无需进一步输入",
+      "en": "No Further Input Required",
+      "context": "2026 · 外滩大会 AI 概念艺术展",
+      "contextEn": "2026 · Inclusion AI Concept Art Exhibition",
+      "role": "单通道生成影像",
+      "roleEn": "Single-channel generative moving image",
+      "cover": "/assets/projects/no-further-input-required/inclusion-landscape.webp"
+    },
+    "drop-flow": {
+      "zh": "Drop Flow / 滴流",
+      "en": "Drop Flow",
+      "context": "2024–2025 · 杭州双年展",
+      "contextEn": "2024–2025 · Hangzhou Biennale",
+      "role": "团队合作",
+      "roleEn": "Collective work",
+      "cover": "/assets/home/hero-dropflow-ufo-2025.webp"
+    },
+    "timer": {
+      "zh": "TIMER / 控时者",
+      "en": "TIMER",
+      "context": "2024 · UFO Terminal",
+      "contextEn": "2024 · UFO Terminal",
+      "role": "团队合作",
+      "roleEn": "Collective work",
+      "cover": "/assets/home/timer-loading-access-2-poster.webp"
+    },
+    "kashiwa-titan-2025": {
+      "zh": "柏大辅《TITAN》",
+      "en": "KASHIWA Daisuke — TITAN",
+      "context": "2025 · BO LIVE 深圳",
+      "contextEn": "2025 · BO LIVE Shenzhen",
+      "role": "现场视觉制作",
+      "roleEn": "Live visual production",
+      "cover": "/assets/raw-picks/titan-bolive-clean-16x9.webp"
+    },
+    "system-ersha-2026": {
+      "zh": "SYSTEM × 二砂",
+      "en": "SYSTEM × ERSHA",
+      "context": "2026 · 郑州",
+      "contextEn": "2026 · Zhengzhou",
+      "role": "空间采集与点云影像",
+      "roleEn": "Spatial capture and point-cloud imagery",
+      "cover": "/assets/home/system-ersha-structure.webp"
+    },
+    "digital-garden-visual-2025": {
+      "zh": "数字游园",
+      "en": "Digital Garden",
+      "context": "2025 · 西安万象城",
+      "contextEn": "2025 · Xi’an MixC",
+      "role": "公共空间影像",
+      "roleEn": "Public-space imagery",
+      "cover": "/assets/digital-garden/digital-garden-xian-mixc-01.webp"
+    },
+    "china-ai-gala-2026": {
+      "zh": "中国 AI 盛典",
+      "en": "China AI Gala",
+      "context": "2026 · 开场秀",
+      "contextEn": "2026 · Opening show",
+      "role": "机器人影像与机械臂视觉",
+      "roleEn": "Robotic imagery and mechanical-arm visuals",
+      "cover": "/assets/projects/china-ai-gala-2026/mechanical-arm.jpg"
+    }
+  }
+}

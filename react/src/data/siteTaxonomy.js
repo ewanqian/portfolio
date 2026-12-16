@@ -1,13 +1,4 @@
-export const homeMainlineWorkIds = [
-  "microwaves-shanghai-2026",
-  "no-further-input-required",
-  "drop-flow",
-  "timer",
-  "titan",
-  "system-ersha-2026",
-  "digital-garden-visual-2025",
-  "china-ai-gala-2026"
-]
+export { homeOrder as homeMainlineWorkIds } from './edition.js'
 export const homeGalleryWorkIds = []
 
 export const galleryWorkIds = [

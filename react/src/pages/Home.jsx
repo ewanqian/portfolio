@@ -1,3 +1,6 @@
+import edition from '../data/edition.js'
+import './Edition.css'
+
 import { useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import Header from '../components/layout/Header'
@@ -8,19 +11,27 @@ import ArtistLinks from '../components/sections/ArtistLinks'
 import { useLanguage } from '../i18n/LanguageContext.jsx'
 import { artistProfile } from '../data/artistProfile'
 
+const layout = new URLSearchParams(window.location.search).get('layout')
+const mode = ['feature','index','reader'].includes(layout) ? layout : edition.layout
+
 function HomeInfo() {
   const { language } = useLanguage()
   const zh = language === 'zh'
   return (
     <section className="home-info-section" id="about" aria-labelledby="about-title">
       <div className="container home-info-grid">
-        <h2 className="home-info-label" id="about-title">
+        <div className="about-photo"><h2 className="home-info-label" id="about-title">
           {zh ? '关于' : 'About'}
         </h2>
+          <a href={edition.portrait} aria-label={zh?'打开艺术家肖像原图':'View original artist portrait'}>
+            <img src={edition.portrait} alt="钱誉文 / Ewan Qian" width="1290" height="1290" loading="lazy" />
+          </a>
+        </div>
         <div className="home-info-copy">
           <p>{artistProfile[language].bio}</p>
           <div className="home-info-links">
             <Link to="/cv">CV</Link>
+            <a href={edition.portrait} download="Ewan-Qian-Artist-Photo.png">{zh?'艺术家肖像':'Artist photo'} ↓</a>
             <Link to="/archive">{zh ? '完整档案' : 'Archive'}</Link>
             <a href="/works/atlas.html">{zh ? '图谱' : 'Atlas'}</a>
             <Link to="/writing">{zh ? '写作' : 'Writing'}</Link>
@@ -176,7 +187,7 @@ export default function Home() {
   return (
     <>
       <Header />
-      <main className="editorial-home r05-home">
+      <main className="editorial-home r05-home" data-layout={mode}>
         <div className="r05-shell">
           <HomeDirectory />
           <div className="r05-content">
