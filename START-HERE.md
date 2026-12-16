@@ -1,5 +1,9 @@
 # 从这里继续 / Portfolio Resume
 
+## 2026-12-16 · PORT-01 · Reader checkpoint, pending review
+
+Based on a297ee8. This branch includes the #170 reader, the TITAN gallery and a build-time navigation pass. Use npm ci --prefix react and npm run build --prefix react. The static TITAN pages are generated from TitanReader, TitanTracks and assets/data/titan-tracks.json. Edit these sources, not generated HTML. See the review queue for coverage. The independent CV release remains untouched. CMS migration and publishing are pending review.
+
 ## 2026-12-15 · PORT-01 · [PR #170](https://github.com/ewanqian/portfolio/pull/170)
 
 - Base `79558f3`. Reader `c5f9291`, anchor and interaction fix `2bad455`. PR #170 reconciles the reviewed portions of #168, #169 and the invalid data links from #164. Keep their branches as historical references. Release to the custom domain remains pending.
