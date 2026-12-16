@@ -8,6 +8,7 @@ import { sourceMonths, compareArchive } from '../react/src/data/archiveChronolog
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const read = p => JSON.parse(fs.readFileSync(path.join(root, p), 'utf8'));
 const pick = (obj, keys) => Object.fromEntries(keys.filter(k => obj[k] !== undefined).map(k => [k, obj[k]]));
+const edition = Object.entries(read('content/web-edition.json').projects);
 const cv = read('content/cv-records-2026-11.json');
 const registry = read('content/project-registry-2026-11.json');
 const ledger = read('database/evidence-reconciliation-2026-11.json');
@@ -40,7 +41,8 @@ for (const r of records) {
   // A record headline is a title, not the entire raw archival paragraph.
   html = html.replace(new RegExp('<h1>[^<]*</h1>'), '<h1>'+escape(r.zh)+'</h1>');
   html = html.replace(new RegExp('<title>[^<]*</title>'), '<title>'+escape(r.zh)+' — Ewan Qian Archive</title>');
-  const ids = [...new Set([full.project_id,...(full.related_work_ids||[])].filter(Boolean))];
+  const displayLinks=edition.filter(([,item])=>item.record===r.id).map(([id])=>id);
+  const ids = [...new Set([full.project_id,...displayLinks,...(full.related_work_ids||[])].filter(Boolean))];
   const parent = ids.map(id=>projectById.get(id)).filter(Boolean);
   const own = typeof full.external_evidence==='string'&&full.external_evidence.startsWith('https://')?[full.external_evidence]:[];
   const sourceUrls = [...new Set([...own,...ids.flatMap(id=>(sourcesByProject.get(id)||[]).map(s=>s.url).filter(u=>typeof u==='string'&&u.startsWith('https://')))])].slice(0,8);

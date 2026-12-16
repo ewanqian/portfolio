@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from 'react'
 import { Link, Navigate, useParams } from 'react-router-dom'
+import JournalTools, { Albums } from '../components/content/JournalTools.jsx'
 import Header from '../components/layout/Header'
 import Footer from '../components/layout/Footer'
 import MarkdownReader from '../components/content/MarkdownReader.jsx'
@@ -349,6 +350,7 @@ function WritingDetail() {
               </div>
               <h1>{pageTitle}</h1>
               <p className="writing-detail-lead">{pageSummary}</p>
+              {writing.cover && <JournalTools key={writing.id} writing={writing} markdown={markdown} zh={zh} />}
               <div className="writing-article-source">
                 {writing.githubUrl ? <a href={writing.githubUrl} target="_blank" rel="noreferrer">{zh ? '原文 / Markdown' : 'Source / Markdown'} ↗</a> : null}
                 {!zh ? <span>Article body is presented in its original language.</span> : null}
@@ -404,6 +406,7 @@ function WritingDetail() {
             </aside> : null}
           </div>
         </section>
+        {writing.albums?.length > 0 && <Albums key={writing.id} albums={writing.albums} zh={zh} />}
         {writing.id === 'reactor-bpm-system-2026' ? (
           <section className="section bpm-appendix-section">
             <div className="container"><ReactorBpmFigures section="appendix" /></div>

@@ -1,0 +1,64 @@
+{
+  "id": "moon-performance-review-2026",
+  "slug": "moon-performance-review-2026",
+  "title": "从预渲染影像到实时演出工具｜《月球无需真实存在》实践复盘",
+  "titleEn": "From Pre-rendered Images to Live Performance Tools — The Moon Need Not Be Real",
+  "type": "实践复盘 / Field notes",
+  "category": "essay",
+  "date": "2026-12",
+  "summary": "12 月 4 日，上海 The Point。钱誉文复盘与 Izel Yang 的演出，写到 6K 月壳、Ball Sequence、三个自动播放节点，以及尾声里停留得太短的几个月相。",
+  "summaryEn": "Ewan Qian revisits the 4 December performance with Izel Yang, from the 6K lunar shell and Ball Sequence to the three playback cues and the last few moons.",
+  "articlePath": "docs/journal/moon-performance-review-2026.md",
+  "githubUrl": "https://github.com/ewanqian/portfolio/blob/main/docs/journal/moon-performance-review-2026.md",
+  "status": "published",
+  "featured": true,
+  "order": -2,
+  "projects": [
+    "microwaves-shanghai-2026"
+  ],
+  "cover": "/assets/field-notes-2026/moon-01.jpg",
+  "albums": [
+    {
+      "title": "现场影像选帧",
+      "titleEn": "Performance sequences",
+      "items": [
+        {
+          "src": "/works/microwaves-shanghai-2026/media/01.webp",
+          "caption": "月面与测绘圆环"
+        },
+        {
+          "src": "/works/microwaves-shanghai-2026/media/02.webp",
+          "caption": "地形与球面"
+        },
+        {
+          "src": "/works/microwaves-shanghai-2026/media/03.webp",
+          "caption": "四轮月球"
+        },
+        {
+          "src": "/works/microwaves-shanghai-2026/media/04.webp",
+          "caption": "月壳展开"
+        },
+        {
+          "src": "/works/microwaves-shanghai-2026/media/05.webp",
+          "caption": "彩色扫描"
+        },
+        {
+          "src": "/works/microwaves-shanghai-2026/media/06.webp",
+          "caption": "表演者与地形"
+        },
+        {
+          "src": "/works/microwaves-shanghai-2026/media/07.webp",
+          "caption": "月缘与标记"
+        },
+        {
+          "src": "/works/microwaves-shanghai-2026/media/08.webp",
+          "caption": "月相阵列"
+        },
+        {
+          "src": "/works/microwaves-shanghai-2026/media/09.webp",
+          "caption": "暗场与连线"
+        }
+      ]
+    }
+  ]
+}

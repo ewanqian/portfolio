@@ -26,3 +26,5 @@
  .writing-editorial-index { flex-direction:row; flex-wrap:wrap; gap:6px 14px; }
  .writing-editorial-content h3 { font-size:var(--editorial-item-title); }
 }
+.writing-editorial-index img {width:100%;height:auto;display:block;margin-top:10px}
+@media(max-width:640px){.writing-editorial-index a {width:100%}.writing-editorial-index img {margin:6px 0}}

@@ -7,9 +7,11 @@
  * Generated files have the marker below and must never replace hand-authored pages.
  */
 import fs from 'node:fs';
+import {gallery} from './project-gallery.mjs';
 import path from 'node:path';
 const ROOT=process.cwd();
 const read=p=>JSON.parse(fs.readFileSync(path.join(ROOT,p),'utf8'));
+const edition=read('content/web-edition.json').projects;
 const registry=read('content/project-registry-2026-11.json').projects;
 const evidence=read('database/evidence-reconciliation-2026-11.json').projects;
 const records=read('content/cv-records-2026-11.json').records;
@@ -29,7 +31,8 @@ for(const p of registry){
  if(ids.has(p.id))throw Error('Duplicate project id '+p.id);
  ids.add(p.id);
  const ev=evidenceById.get(p.id);
- const summary=!isDraft(p.note)?p.note:'本档案保存项目的名称、关联呈现及公开出处。媒体与详细说明以对应作品资料为准。';
+ const card=edition[p.id]?.record ? edition[p.id] : null;
+ const summary=card?.summary || (!isDraft(p.note)?p.note:'本档案保存项目的名称、关联呈现及公开出处。媒体与详细说明以对应作品资料为准。');
  const authors=Array.isArray(p.authors)?p.authors.join(' / '):'';
  const mediaInfo=mediaById.get(p.id);
  const caption=mediaInfo?.caption_zh?'<figcaption>'+esc(mediaInfo.caption_zh)+'</figcaption>':'';
@@ -37,16 +40,24 @@ for(const p of registry){
  const workUrl=validUrl(p.url)&&!p.url.includes('/works/projects/'+p.id+'.html')?p.url:null;
  const direct=workUrl?'<a href="'+esc(workUrl)+'">完整作品或合作案例 / View work</a>':'';
  const sourceEntries=(ev?.sources||[]).filter(s=>validUrl(s.url)).slice(0,12);
- const cv=records.filter(r=>r.project_id===p.id||r.related_work_ids?.includes(p.id));
+ const cv=records.filter(r=>r.id===card?.record||r.project_id===p.id||r.related_work_ids?.includes(p.id));
  const variants=Array.isArray(p.variants)?p.variants:[];
  const urls=sourceEntries.length?'<ul class="entries">'+sourceEntries.map(s=>'<li><a href="'+esc(s.url)+'" target="_blank" rel="noopener">'+esc(new URL(s.url).hostname)+'</a><span class="rowmeta">公开来源 / '+esc(s.kind||'reference')+'</span></li>').join('')+'</ul>':'<p>本条目暂未附独立公开来源；公开署名以现有项目记录为准。</p>';
- const relatedCV=cv.length?'<ul class="entries">'+cv.map(r=>'<li><a href="../records/'+esc(r.id)+'.html">'+esc(r.zh)+'</a><span class="rowmeta">'+esc(r.year)+' · '+esc(r.section)+'</span></li>').join('')+'</ul>':'<p>没有单独绑定到此项目的履历事件；查看完整 CV 索引。</p>';
+ const relatedCV=cv.length?'<ul class="entries">'+cv.map(r=>'<li><a href="../records/'+esc(r.id)+'.html">'+esc(card?.record===r.id ? r.cv_zh||r.zh : r.zh)+'</a><span class="rowmeta">'+esc(r.year)+' · '+esc(r.section)+'</span></li>').join('')+'</ul>':'<p>没有单独绑定到此项目的履历事件；查看完整 CV 索引。</p>';
  const variantsHTML=variants.length?'<ul class="entries">'+variants.map(v=>{
   const title=esc(v.title||v.legacy_id);
   const url=validUrl(v.url)?v.url:null;
   return '<li>'+(url?'<a href="'+esc(url)+'">'+title+'</a>':title)+'<span class="rowmeta">'+esc(v.year||'')+(url?'':' · 历史关联版本，具体关系以原始资料为准')+'</span></li>';
  }).join('')+'</ul>':'<p>暂无另外登记的版本。</p>';
- const html='<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+esc(p.zh)+' / '+esc(p.en)+' — Ewan Qian Archive</title><meta name="description" content="'+esc(summary.slice(0,165))+'"><meta name="archive-project-id" content="'+esc(p.id)+'"><link rel="canonical" href="https://ewanqian.site/works/projects/'+esc(p.id)+'.html"><style>'+css+'</style></head><body>'+MARK+'<div class="wrap"><nav><a href="../../">EWAN QIAN / 钱誉文</a><span><a href="../cv.html">CV</a>　<a href="../archive-2026.html">PROJECT ARCHIVE</a></span></nav><header><div class="eyebrow">PERMANENT PROJECT RECORD · '+esc(p.id)+'</div><h1>'+esc(p.zh)+'<small>'+esc(p.en)+'</small></h1><p class="summary">'+esc(summary)+'</p><div class="meta"><span>'+esc(p.year)+'</span><span>'+esc(p.category||'Archive')+'</span>'+(authors?'<span>Authors / '+esc(authors)+'</span>':'')+'</div>'+cover+'<div class="links">'+direct+'<a href="../archive-2026.html#'+esc(p.id)+'">项目索引 / Archive index</a><a href="../cv-records.html">履历记录 / CV records</a></div></header><main><section class="section"><h2>Presentations / 关联呈现</h2><div>'+variantsHTML+'</div></section><section class="section"><h2>CV / 履历</h2><div>'+relatedCV+'</div></section><section class="section"><h2>Sources / 公开来源</h2><div><p class="eyebrow">来源网址仅支持其原文具体陈述，不自动证明每项个人职责或奖项等级。</p>'+urls+'</div></section></main><footer>Portfolio OS · 本项目身份固定，媒体与展示可持续更新。 <a href="../archive-2026.html">返回项目存档</a></footer></div></body></html>\n';
+ let html='<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+esc(p.zh)+' / '+esc(p.en)+' — Ewan Qian Archive</title><meta name="description" content="'+esc(summary.slice(0,165))+'"><meta name="archive-project-id" content="'+esc(p.id)+'"><link rel="canonical" href="https://ewanqian.site/works/projects/'+esc(p.id)+'.html"><style>'+css+'</style></head><body>'+MARK+'<div class="wrap"><nav><a href="../../">EWAN QIAN / 钱誉文</a><span><a href="../cv.html">CV</a>　<a href="../archive-2026.html">PROJECT ARCHIVE</a></span></nav><header><div class="eyebrow">PERMANENT PROJECT RECORD · '+esc(p.id)+'</div><h1>'+esc(p.zh)+'<small>'+esc(p.en)+'</small></h1><p class="summary">'+esc(summary)+'</p><div class="meta"><span>'+esc(p.year)+'</span><span>'+esc(p.category||'Archive')+'</span>'+(authors?'<span>Authors / '+esc(authors)+'</span>':'')+'</div>'+cover+'<div class="links">'+direct+'<a href="../archive-2026.html#'+esc(p.id)+'">项目索引 / Archive index</a><a href="../cv-records.html">履历记录 / CV records</a></div></header><main><section class="section"><h2>Presentations / 关联呈现</h2><div>'+variantsHTML+'</div></section><section class="section"><h2>CV / 履历</h2><div>'+relatedCV+'</div></section><section class="section"><h2>Sources / 公开来源</h2><div><p class="eyebrow">来源网址仅支持其原文具体陈述，不自动证明每项个人职责或奖项等级。</p>'+urls+'</div></section></main><footer>Portfolio OS · 本项目身份固定，媒体与展示可持续更新。 <a href="../archive-2026.html">返回项目存档</a></footer></div></body></html>\n';
+ if(card){
+  if(!cv.some(r=>r.id===card.record))throw Error('Missing edition record for '+p.id);
+  const publication=fs.readdirSync('content/writings').filter(n=>n.endsWith('.json')).map(n=>read('content/writings/'+n)).find(w=>w.status==='published'&&w.projects?.includes(p.id));
+  const link=publication?'<a href="../../#/writing/'+esc(publication.slug||publication.id)+'">'+esc(publication.title)+' ↗</a>':'';
+  const context='<div data-pages-edition><p>'+esc(card.role)+'</p><p lang="en">'+esc(card.summaryEn)+'</p>'+link+'</div>';
+  html=html.replace('</head>','<link data-pages-edition rel="stylesheet" href="../../assets/reader.css"></head>')
+           .replace('</header><main>',()=>context+'</header><div data-pages-edition>'+gallery(card)+'</div><main>');
+ }
  const file=path.join(outputDir,p.id+'.html');
  if(fs.existsSync(file)&&!fs.readFileSync(file,'utf8').includes(MARK))throw Error('Refusing to overwrite hand-authored file: '+file);
  const old=fs.existsSync(file)?fs.readFileSync(file,'utf8'):null;

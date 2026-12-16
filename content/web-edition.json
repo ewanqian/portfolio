@@ -7,13 +7,15 @@
       "role": "独立媒体艺术家 / 现场视觉创作者",
       "team": "VIRTURA 创作团队联合发起人",
       "short": "制作动态影像，进行现场视听与生成系统实验。",
-      "bio": "钱誉文（Ewan Qian），独立媒体艺术家、现场视觉创作者，VIRTURA 创作团队联合发起人。创作涉及动态影像、现场视听、空间影像与生成系统。近期尝试以声音信号、程序规则和空间数据组织影像，并开发用于个人创作与演出的工具。"
+      "bio": "钱誉文（Ewan Qian），独立媒体艺术家、现场视觉创作者，VIRTURA 创作团队联合发起人。创作涉及动态影像、现场视听、空间影像与生成系统。近期尝试以声音信号、程序规则和空间数据组织影像，并开发用于个人创作与演出的工具。",
+      "extended": "钱誉文，1998 年生，现居上海。2021 年毕业于河南工程学院数字媒体艺术专业，毕业论文研究扩展现实中的虚拟舞台设计。他与合作者一起制作视听作品，也在音乐现场操作影像。\n\n2023 年，他把粒子生成的花朵和线网投在绍兴安昌的石桥上。光落在台阶和桥栏上，走过桥的人也进入了画面。此后的合作作品《控时者》在 UFO Terminal 展出，《滴流》参加了中国（杭州）艺术与科技国际双年展。\n\n2025 年，在柏大辅和村田有希的深圳演出《TITAN》中，他把近处折角纱幕和远处冰屏当作两层画面来处理。到 2026 年，他一面在《无需进一步输入》中研究程序如何生成影像，一面为自己的演出开发实时工具。\n\n在上海 The Point，他与 Izel Yang 合作演出《月球无需真实存在》。同一段月面影像被拆成许多个时间切片，现场改变延迟，一整排月球便重新排列。演出后，他把制作、操作和回看录像时的判断写成复盘。这些笔记和他在 REACTOR 开幕现场看 DJ 波形的经验，一同收在「写作与研究」中。"
     },
     "en": {
       "role": "Independent media artist / live visual performer",
       "team": "Co-founder of VIRTURA",
       "short": "Moving images, live visuals and experiments with generative systems.",
-      "bio": "Ewan Qian is an independent media artist, live visual performer and co-founder of VIRTURA. His work spans moving images, live audiovisual performance, spatial imagery and generative systems. Recent experiments use sound signals, computational rules and spatial data to compose images and develop tools for his own creative and performance practice."
+      "bio": "Ewan Qian is an independent media artist, live visual performer and co-founder of VIRTURA. His work spans moving images, live audiovisual performance, spatial imagery and generative systems. Recent experiments use sound signals, computational rules and spatial data to compose images and develop tools for his own creative and performance practice.",
+      "extended": "Born in 1998 and based in Shanghai, Ewan Qian graduated in Digital Media Art from Henan University of Engineering in 2021. His graduation thesis examined virtual stage design in extended reality.\n\nIn 2023, Qian projected particle-generated flowers and lines onto a stone bridge in Anchang, Shaoxing. The steps, railings and passing pedestrians became part of the image. His collaborative works include TIMER at UFO Terminal and Drop Flow at the Hangzhou Art and Technology Biennale.\n\nFor KASHIWA Daisuke and Yuki Murata’s TITAN performance in Shenzhen in 2025, he worked across an angled scrim and a transparent LED screen. In 2026 he developed generative images for No Further Input Required and built tools for live performance.\n\nAt The Point Shanghai, Qian performed The Moon Need Not Be Real with Izel Yang. Changing a delay parameter rearranged a row of moons sampled from different moments in the same footage. His writing returns to decisions made during that performance and to his experience reading DJ waveforms at REACTOR."
     }
   },
   "home": [
@@ -98,6 +100,66 @@
       "role": "机器人影像与机械臂视觉",
       "roleEn": "Robotic imagery and mechanical-arm visuals",
       "cover": "/assets/projects/china-ai-gala-2026/mechanical-arm.jpg"
+    },
+    "reactor-2026": {
+      "zh": "REACTOR 开幕首日",
+      "en": "REACTOR Grand Opening Day 1",
+      "context": "2026 · 上海 C PARK",
+      "contextEn": "2026 · C PARK, Shanghai",
+      "role": "现场视觉演出 · 钱誉文",
+      "roleEn": "Live visuals · Ewan Qian",
+      "cover": "/assets/reactor-2026/reactor-2026-06.webp",
+      "summary": "上海 C PARK，REACTOR 开幕首日。在 DJ 台旁，钱誉文用 Beat Link Trigger 观察播放器的波形和播放位置。下一段声音即将变稀时，先收掉画面里最亮的元素。站到舞池里再看，同一个亮部还要和激光、屏幕以及人群的剪影一起判断。演出之后，他把这些操作写进了《BPM System 2026》。",
+      "summaryEn": "At the opening of REACTOR in Shanghai, Ewan Qian watched the DJ waveform and playhead in Beat Link Trigger to anticipate changes in density. He could pull back highlights before a quieter passage. Seen from the floor, the same image had to work with lasers, screens and silhouettes. The experience informed BPM System 2026.",
+      "gallery": [
+        {
+          "src": "/assets/reactor-2026/reactor-2026-01.webp",
+          "caption": "REACTOR　/　01　斜向光束"
+        },
+        {
+          "src": "/assets/reactor-2026/reactor-2026-02.webp",
+          "caption": "REACTOR　/　02　屏幕与光束"
+        },
+        {
+          "src": "/assets/reactor-2026/reactor-2026-03.webp",
+          "caption": "REACTOR　/　03　屏幕侧光"
+        },
+        {
+          "src": "/assets/reactor-2026/reactor-2026-04.webp",
+          "caption": "REACTOR　/　04　人群与舞台"
+        },
+        {
+          "src": "/assets/reactor-2026/reactor-2026-05.webp",
+          "caption": "REACTOR　/　05　交叉光束"
+        },
+        {
+          "src": "/assets/reactor-2026/reactor-2026-06.webp",
+          "caption": "REACTOR　/　06　舞池全景",
+          "credit": "Ewan Qian"
+        },
+        {
+          "src": "/assets/reactor-2026/reactor-2026-07.webp",
+          "caption": "REACTOR　/　07　侧面光场"
+        },
+        {
+          "src": "/assets/reactor-2026/reactor-2026-08.webp",
+          "caption": "REACTOR　/　08　舞台正面"
+        },
+        {
+          "src": "/assets/reactor-2026/reactor-2026-09.webp",
+          "caption": "REACTOR　/　09　水平光束"
+        },
+        {
+          "src": "/assets/reactor-2026/reactor-operator-view.jpg",
+          "caption": "控制台视角 / Operator view"
+        },
+        {
+          "src": "/assets/reactor-2026/reactor-beatlink-waveform-square.jpg",
+          "caption": "Beat Link Trigger · DJ 波形 / Player waveform",
+          "credit": "Ewan Qian"
+        }
+      ],
+      "record": "live-026-2026"
     }
   }
 }

@@ -30,7 +30,11 @@ function EditorialEntry({ item, language, featured = false, kind = '' }) {
   const titleLinkProps = item.publicationUrl ? { href: destination } : { to: destination }
   return (
     <article className={featured ? 'writing-editorial-entry featured' : 'writing-editorial-entry'} data-writing-id={item.id} data-writing-status={item.status}>
-      <div className="writing-editorial-index"><time dateTime={item.date}>{item.date}</time><span>{kind || item.type}</span></div>
+      <div className="writing-editorial-index"><time dateTime={item.date}>{item.date}</time><span>{item.cover ? item.type : kind || item.type}</span>
+        {item.cover && <TitleLink {...titleLinkProps} aria-label={titleFor(item, language)} tabIndex={-1}>
+          <img loading="lazy" src={item.cover} alt=""/>
+        </TitleLink>}
+      </div>
       <div className="writing-editorial-content">
         <h3><TitleLink {...titleLinkProps}>{titleFor(item, language)} <span aria-hidden="true" className="writing-entry-arrow">↗</span></TitleLink></h3>
         <p>{summaryFor(item, language)}</p>

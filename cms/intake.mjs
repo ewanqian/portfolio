@@ -9,6 +9,7 @@ import { parseArgs } from 'node:util'
 const repo = fileURLToPath(new URL('../', import.meta.url))
 const kinds = new Map()
 for (const [kind, extensions] of Object.entries({
+  writing: 'md markdown docx odt pdf',
   image: 'jpg jpeg png webp gif bmp tif tiff avif heic heif dng exr cr2 cr3 arw nef raf',
   video: 'mp4 mov mkv webm mxf avi m4v m2ts braw r3d',
   project: 'blend aep aepx prproj drp fcpxml toe tox avc avl avs wire als maxpat amxd psd psb ai indd c4d hip hipnc unity unitypackage uproject gltf glb fbx fig'
@@ -49,7 +50,19 @@ async function directory(input, output = false) {
   return dir
 }
 
+// Filename hints are review candidates only. Never publish or select frames here.
+function suggestedProject(name) {
+  const matches = [
+    [/reactor|反应堆/i, 'reactor-2026'],
+    [/microwaves|月球无需真实存在|moon[ _-]*need[ _-]*not/i, 'microwaves-shanghai-2026'],
+    [/titan|泰坦|全息声林/i, 'kashiwa-titan-2025'],
+    [/无需进一步输入|no[ _-]*further[ _-]*input/i, 'no-further-input-required'],
+  ].filter(([match]) => match.test(name))
+  return matches.length === 1 ? matches[0][1] : null
+}
+
 function role(name, kind) {
+  if (kind === 'writing') return 'writing'
   if (kind === 'project') return 'process'
   if (/artist[-_ ]?(?:photo|portrait)|headshot|肖像|写真|个人照/i.test(name)) return 'portrait'
   if (/process|work[-_ ]?in[-_ ]?progress|\bwip\b|sketch|prototype|capture|过程|草图|开发|工程截图/i.test(name)) return 'process'
@@ -99,7 +112,7 @@ async function run() {
         const { bytes, sha256 } = await digest(file, info)
         const duplicateOf = first.get(sha256) ?? null
         if (!duplicateOf) first.set(sha256, relative)
-        items.push({ name, path: relative, kind, bytes, sha256, projectId, duplicateOf, role: role(relative, kind) })
+        items.push({ name, path: relative, kind, bytes, sha256, projectId, suggestedProject: projectId ? null : suggestedProject(path.basename(source) + "/" + relative), duplicateOf, role: role(relative, kind) })
       } catch { unreadable++ }
     }
   }

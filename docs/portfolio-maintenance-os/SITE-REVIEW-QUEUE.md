@@ -1,4 +1,9 @@
 # Website review board / 网站专项维护
+
+## 2026-12-16 · PORT-01 · Reading and live documentation
+
+R08 links the Moon review, Works & Notes, BPM, REACTOR, the TITAN tests and the longer About text. Checked desktop, tablet and phone in both navigation languages against 9aecb6f. The two new article paths previously redirected to the index. The writing harness returned 102 samples with no failed samples. Reviewed the article layouts, album controls, full text and mobile credits. The local comparison includes 11 paths, both builds and three widths. Check the public site after deployment. External platform playback and the remaining historical graph warnings are independent follow-ups.
+
 Kickoff · 2026-12-06 · baseline source 9ee1c8c38477a904c4f560d563a8366b32c881ba
 Parent manager: [Issue #93](https://github.com/ewanqian/portfolio/issues/93). These are workflow responsibilities, not a claim that separate people/agents attended a real meeting.
 

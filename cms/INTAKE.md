@@ -11,3 +11,5 @@ node cms/intake.mjs --source "../Inclusion" --out "../Intake/Inclusion-01" --pro
 工具只读文件，按字节流计算 SHA-256，保留重复项并用 `duplicateOf` 指向第一份相对路径。不会联网、删除、转码或复制原件。输出文件为 `inventory.json`，已存在时拒绝覆盖。退出码 2 表示清单已生成但存在无法读取的文件，请排除权限问题或等渲染完成后重跑。
 
 清单中的 `portrait`、`exhibition`、`process`、`other` 仅供初筛。请核对项目、场次、作者、用途与发布许可，区分艺术家肖像和竖幅照片。保留原始画幅和水印。清单含相对文件名，留在本地，勿提交到公开仓库。
+
+本地盘点也识别 Markdown、DOCX、ODT 和 PDF 原稿，仅保存文件索引及摘要值。文件名或上级目录明确对应 REACTOR、月球、TITAN 或《无需进一步输入》时，单独列出 suggestedProject 供复核。手工指定项目优先，多义名称留空。盘点不会从文档提取私人内容、把截图标成现场摄影或自动发布。
