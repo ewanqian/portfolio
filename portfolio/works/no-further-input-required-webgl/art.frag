@@ -121,9 +121,9 @@ float signalLayer(vec2 uv,float t,float history,float recall){
     y0=floor(y0*18.0+.5)/18.0; y1=floor(y1*18.0+.5)/18.0;
     float d=seg(q,vec2(x0,y0),vec2(x1,y1));
     float persist=.022+history*(.025+.055*hash11(fe+4.0));
-    float active=1.0-step(.5,abs(mod(qt-fe,12.0)-.0));
+    float isActive=1.0-step(.5,abs(mod(qt-fe,12.0)-.0));
     float prev=1.0-step(.5,abs(mod(qt-fe-1.0,12.0)-.0));
-    float cue=active*(1.0-smoothstep(.60,1.0,routePhase))+prev*smoothstep(0.0,.32,routePhase)*(1.0-smoothstep(.55,.95,routePhase));
+    float cue=isActive*(1.0-smoothstep(.60,1.0,routePhase))+prev*smoothstep(0.0,.32,routePhase)*(1.0-smoothstep(.55,.95,routePhase));
     cue+=recall*.32*(1.0-step(.22,hash11(fe*2.3+floor(t/7.0))));
     ink+=lineInk(d,.55,persist+.34*cue);
   }
@@ -164,9 +164,9 @@ float indexLayer(vec2 uv,float t,float history,float recall){
   float access=hash21(cid+vec2(4.0,31.0));
   float group=mod(floor(t/2.1),9.0);
   float gid=mod(cid.x+cid.y*2.0,9.0);
-  float active=1.0-step(.5,abs(group-gid));
+  float isActive=1.0-step(.5,abs(group-gid));
   float pre=recall*step(.82,access);
-  float a=exists*(.045+history*.045+active*.22+pre*.13);
+  float a=exists*(.045+history*.045+isActive*.22+pre*.13);
   vec2 c=vec2(.5);
   float square=boxStroke(l,c,vec2(.14),.75/(.84/18.0))*typ;
   float dash=boxFill(l,c,vec2(.27,.035))*(1.0-typ);
