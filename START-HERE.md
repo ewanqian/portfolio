@@ -1,5 +1,20 @@
 # 从这里继续 / Portfolio Resume
 
+## 2026-12-16 · PORT-01 · R07, first release
+
+This release includes the full reader and gallery checkpoints (#170 and #171); do not replay those or #168/#169 on top. Use the root record IDs in content/web-edition.json for display data. Keep the existing registries authoritative and the PDF snapshot immutable. The three home layouts are reader (default), feature and index, selected via ?layout= before the hash. For intake see cms/INTAKE.md. No private intake output belongs here. See the review queue for coverage.
+
+## 2026-12-16 · PORT-01 · Reader checkpoint, pending review
+
+Based on a297ee8. This branch includes the #170 reader, the TITAN gallery and a build-time navigation pass. Use npm ci --prefix react and npm run build --prefix react. The static TITAN pages are generated from TitanReader, TitanTracks and assets/data/titan-tracks.json. Edit these sources, not generated HTML. See the review queue for coverage. The independent CV release remains untouched. CMS migration and publishing are pending review.
+
+## 2026-12-15 · PORT-01 · [PR #170](https://github.com/ewanqian/portfolio/pull/170)
+
+- Base `79558f3`. Reader `c5f9291`, anchor and interaction fix `2bad455`. PR #170 reconciles the reviewed portions of #168, #169 and the invalid data links from #164. Keep their branches as historical references. Release to the custom domain remains pending.
+- Desktop and phone checks covered 241 paths and 560 samples per revision. Tablet checks covered 46 paths and 85 samples. See the [review queue](docs/portfolio-maintenance-os/SITE-REVIEW-QUEUE.md) for CI runs, evidence and remaining limits.
+- Archive categories now include presentations and historical rows. Run `scripts/qa-portfolio-navigation.mjs` against the local build to check every filter, the six directory targets, focus, search and contact navigation. Keep registered IDs and the November CV release unchanged.
+- Next gate is to verify the release on the canonical domain once approved. Outstanding editorial work includes correct replacement media for Observation and Symbiosis, photo credits and usage review. No new project facts or CV edition are implied by this review.
+
 ## 2026-12-06 · R01 Writing 阅读样式
 
 - 实际查看 R00 Core 03 的 Writing / BPM / Performable Music / 八件乐器桌面和手机截图。确认标题过大、标题重复、无用侧栏问题。

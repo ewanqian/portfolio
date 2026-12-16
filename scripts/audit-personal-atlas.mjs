@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+import {primary,secondary} from '../react/src/data/siteMenu.js'
 // Public Atlas/Timeline/Cabinet regression gate. No network or private inbox access.
 import fs from 'node:fs';
 import path from 'node:path';
@@ -55,8 +56,12 @@ if(exists('works/timeline.html')){
  }
  if(page.includes('未来经审核的朋友圈'))fail('EDITORIAL_PLACEHOLDER','timeline');
 }
-for(const p of ['react/src/components/layout/Header.jsx','react/src/pages/Home.jsx','react/src/components/layout/Footer.jsx']){
- if(!html(p).includes('/works/atlas.html'))fail('SITE_NAV_MISSING_ATLAS',p);
+const atlas='works/atlas.html';
+if(!html('react/src/pages/Home.jsx').includes('/'+atlas))fail('SITE_NAV_MISSING_ATLAS','Home');
+for(const [component,key,menu] of [['Header','primary',primary],['Footer','secondary',secondary]]){
+ const file='react/src/components/layout/'+component+'.jsx';
+ const source=html(file);
+ if(!source.includes('data/siteMenu.js')||!source.includes(key+'.map(')||!menu.some(row=>row[0]==='atlas'&&row[3]===atlas))fail('SITE_NAV_MISSING_ATLAS',file);
 }
 if(html('react/src/pages/Archive.jsx').includes("'/portfolio/assets/raw-library/onefive-classy-crush-signed.webp'"))fail('MISATTRIBUTED_ARCHIVE_COVER','@onefive signed sleeve is a cabinet item, not an MV cover');
 console.log(JSON.stringify({atlas_nodes:ids.length,cv_records:records.length,collection_items:collection.length,errors:issues},null,2));

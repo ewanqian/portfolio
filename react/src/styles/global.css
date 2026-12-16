@@ -3622,6 +3622,11 @@ textarea {
   object-fit: cover;
 }
 
+.project-gallery-preserve-frame .project-gallery-image img {
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+}
+
 .project-gallery-copy {
   display: grid;
   gap: 8px;

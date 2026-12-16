@@ -57,12 +57,12 @@ function WorkshopSeries() {
   return (
     <>
       <Header />
-      <main>
+      <main className="page-workshop">
         <section className="section workshop-detail-hero">
           <div className="container workshop-detail-grid">
             <div>
               <Link className="eyebrow workshop-backlink" to="/workshops">
-                ← {isZh ? '工作坊计划' : 'Workshops'}
+                ← {isZh ? '工作坊' : 'Workshops'}
               </Link>
               {isCurrentEdition && (
                 <div className="workshop-current-badge">
@@ -86,7 +86,7 @@ function WorkshopSeries() {
               </div>
               {series.githubUrl && (
                 <a className="text-link" href={series.githubUrl} target="_blank" rel="noreferrer">
-                  {isZh ? '在 GitHub 阅读 / 查看原文 ↗' : 'Read canonical README on GitHub ↗'}
+                  {isZh ? 'GitHub 原文 ↗' : 'Read on GitHub ↗'}
                 </a>
               )}
             </div>
@@ -100,20 +100,11 @@ function WorkshopSeries() {
                 <MarkdownReader markdown={markdown} sourcePath={series.readmePath} />
               ) : (
                 <div className="markdown-reader">
-                  <h2>{isZh ? '完整文档正在从 GitHub 载入' : 'Loading the canonical README'}</h2>
-                  <p>{isZh ? '如果当前网络无法访问 GitHub Raw，请直接打开右侧 README 原文。' : 'If GitHub Raw is unavailable on the current network, open the canonical README directly.'}</p>
+                  <h2>{isZh ? '课程资料' : 'Course materials'}</h2>
+                  <p>{isZh ? '课程原文见上方 GitHub 链接。' : 'Read the workshop notes on GitHub using the link above.'}</p>
                 </div>
               )}
             </div>
-            <aside className="workshop-reader-meta">
-              <strong>Canonical document</strong>
-              <div>{isZh ? '本页正文优先在构建时直接读取仓库 README；运行时仅作为兼容方式再次读取。网站负责阅读排版，GitHub 负责版本、历史与长期维护。' : 'The page reads the repository README at build time, with a runtime fallback. The website handles presentation; GitHub keeps versions and history.'}</div>
-              {series.githubUrl && (
-                <a href={series.githubUrl} target="_blank" rel="noreferrer">
-                  GitHub README ↗
-                </a>
-              )}
-            </aside>
           </div>
         </section>
       </main>

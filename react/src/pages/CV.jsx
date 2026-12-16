@@ -1,5 +1,4 @@
-import { useEffect } from 'react'
-import { Link, useLocation } from 'react-router-dom'
+import { Link } from 'react-router-dom'
 import Header from '../components/layout/Header'
 import Footer from '../components/layout/Footer'
 import { useLanguage } from '../i18n/LanguageContext.jsx'
@@ -14,20 +13,13 @@ const labels = {
 }
 
 export default function CV() {
-  const { language, setLanguage } = useLanguage()
+  const { language } = useLanguage()
   const isZh = language === 'zh'
-  const location = useLocation()
   const title = id => labels[id]?.[isZh ? 0 : 1] || id
   const base = window.location.pathname.startsWith('/portfolio') ? '/portfolio' : ''
   const recordUrl = id => `${base}/works/records/${id}.html`
   const pdfUrl = lang => `/assets/cv/Ewan_Qian_CV_2026-11_R${cv.release}_${lang}.pdf`
   const byId = new Map(cv.records.map(record => [record.id, record]))
-  useEffect(() => {
-    const id = location.state?.scrollTo || decodeURIComponent(location.hash.slice(1))
-    if (!id) return
-    const frame = requestAnimationFrame(() => document.getElementById(id)?.scrollIntoView({block:'start'}))
-    return () => cancelAnimationFrame(frame)
-  }, [location.key, location.hash, location.state])
   return <>
     <Header />
     <main className="cv-screen">
@@ -35,10 +27,6 @@ export default function CV() {
         <div className="cv-screen-intro">
           <div className="cv-screen-topline">
             <p className="eyebrow">CURRICULUM VITAE</p>
-            <div className="cv-language" role="group" aria-label={isZh ? '履历语言' : 'CV language'}>
-              <button type="button" aria-pressed={isZh} onClick={() => setLanguage('zh')}>中文</button>
-              <button type="button" aria-pressed={!isZh} onClick={() => setLanguage('en')}>English</button>
-            </div>
           </div>
           <h1>{isZh ? '钱誉文' : 'Ewan Qian'}<span>{isZh ? 'Ewan Qian / 履历' : '钱誉文 / CV'}</span></h1>
           <p className="cv-screen-lead">{isZh ? '独立媒体艺术家、现场视觉创作者，VIRTURA 联合发起人。' : 'Independent media artist, live visual performer and co-founder of VIRTURA.'}</p>

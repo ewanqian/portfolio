@@ -1,5 +1,20 @@
 const workTranslations = {
   en: {
+    'china-ai-gala-2026': {
+      title: 'China AI Gala — AI Together',
+      subtitle: 'Robotic imagery and mechanical-arm visuals',
+      summary: 'Ewan Qian produced the robotic imagery and mechanical-arm visuals for the opening show with VIRTURA.'
+    },
+    'natgeo-crystal-2026': {
+      title: 'National Geographic — Crystal Landscape',
+      subtitle: 'Spatial imagery and 3D scanning',
+      summary: 'Multi-screen moving imagery inspired by minerals, with spatial capture of the hotel and experience centre.'
+    },
+    'system-ersha-2026': {
+      title: 'SYSTEM × ERSHA',
+      subtitle: 'Architectural point-cloud capture and visual effects',
+      summary: 'Ewan Qian scanned the factory in Zhengzhou and reconstructed its architecture for the SYSTEM documentary.'
+    },
     'derive-dual-city-2024': {
       title: 'Dérive: A Tale of Two Cities / Digital Dérive',
       subtitle: 'An award-backed practice in urban scanning and spatial narrative',
@@ -127,7 +142,7 @@ const workTranslations = {
     },
     'glance-thousand-install-2023': {
       title: 'One Glance, Ten Thousand',
-      subtitle: 'Generative visuals and projection installation · Anchang, 2023',
+      subtitle: 'Anchang Light Art Season 2023 — generative visuals and bridge projection',
       summary: 'Generative floral forms and flowing lines move across the stone bridge and steps in Anchang, connecting digital imagery with the lives, memories and movements that shape the site.'
     }
   }

@@ -2,10 +2,10 @@ export default [
   {
     "id": "ar-shenzhen-resort-2022",
     "title": "AR 深圳计划",
-    "subtitle": "深圳光影艺术季 AR 作品",
+    "subtitle": "2022 深圳光影艺术季 · 福田香蜜公园「AR 深圳计划」",
     "years": "2022",
     "type": "ar-exhibition",
-    "summary": "参与深圳光影艺术季的 AR 艺术作品，以数字网络度假村的方式把虚拟空间、城市光影和公共艺术入口连接起来。",
+    "summary": "2022 深圳光影艺术季福田展区「AR 深圳计划」特别策划，陈瑛楠与钱誉文联合署名。通过香蜜公园 AR 点位与手机小程序，呈现与深圳城市景观叠加的数字视觉内容。",
     "practiceLine": "perceptual-environments",
     "tags": [
       "ar",
@@ -30,15 +30,76 @@ export default [
     "repoLink": "https://glowshenzhen.com/index.php?c=show&id=52",
     "links": [
       {
-        "text": "公开活动信息",
-        "url": "https://glowshenzhen.com/index.php?c=show&id=52"
+        "text": "2022 福田展区艺术家名单与海报",
+        "url": "https://www.d-arts.cn/article/article_info/key/MTIwNDAxMTg2NzWD34WssIascw.html"
       },
       {
-        "text": "项目记录",
+        "text": "官网海报资料墙",
+        "url": "/poster-archive-2026.html"
+      },
+      {
+        "text": "项目档案",
         "url": "https://github.com/ewanqian/portfolio/blob/main/projects/ar-shenzhen-resort-2022.md"
       }
     ],
-    "priority": 19
+    "priority": 8,
+    "publicArtistCredits": [
+      "陈瑛楠",
+      "钱誉文"
+    ],
+    "publicPresentation": {
+      "year": 2022,
+      "program": "2022 深圳光影艺术季",
+      "section": "福田展区／香蜜公园 AR 深圳计划",
+      "venue": "香蜜公园",
+      "city": "深圳",
+      "country": "中国",
+      "role": "参展艺术家（联合署名）"
+    },
+    "posterSource": {
+      "kind": "public-event-poster",
+      "url": "https://p1.itc.cn/q_70/images03/20221213/57b4fba0eb024279a459055c27c13c2c.jpeg",
+      "hostedLocally": false,
+      "reference": "https://www.d-arts.cn/article/article_info/key/MTIwNDAxMTg2NzWD34WssIascw.html",
+      "notes": "福田展区传播海报右侧印有 CHEN YING NAN / QIAN YUWEN。链接为外部传播图源，原始图像尚未导入本仓库。"
+    }
+  },
+  {
+    "id": "china-ai-gala-2026",
+    "title": "中国·AI盛典「AI在一起」开场秀 / China AI Gala",
+    "subtitle": "VIRTURA 合作制作 / 机器人影像与机械臂视觉",
+    "years": "2026",
+    "type": "stage-visual-production",
+    "summary": "钱誉文与 VIRTURA 团队合作，为开场秀「AI 在一起」制作机器人影像与机械臂视觉。",
+    "practiceLine": "live-audiovisual",
+    "tags": [
+      "stage visual",
+      "robotics",
+      "3d",
+      "perspective mapping",
+      "collaboration"
+    ],
+    "image": "/assets/projects/china-ai-gala-2026/mechanical-arm.jpg",
+    "showOnHome": false,
+    "lifecycle": "completed",
+    "relatedNodes": [],
+    "relatedWritings": [],
+    "sourceDocs": [
+      "projects/china-ai-gala-2026.md",
+      "https://virtura.space/work/ai-gala.html"
+    ],
+    "repoLink": "/portfolio/#/projects/china-ai-gala",
+    "links": [
+      {
+        "text": "个人项目页",
+        "url": "/portfolio/#/projects/china-ai-gala"
+      },
+      {
+        "text": "VIRTURA 项目源",
+        "url": "https://virtura.space/work/ai-gala.html"
+      }
+    ],
+    "priority": 13
   },
   {
     "id": "derive-dual-city-2024",
@@ -167,11 +228,11 @@ export default [
   },
   {
     "id": "drop-flow-visual-2025",
-    "title": "Drop Flow / 杭州双年展开幕节点",
-    "subtitle": "沉浸式大屏、VR 与身体表演的公共呈现",
+    "title": "Drop Flow / 滴流 — 杭州双年展开幕式",
+    "subtitle": "中国（杭州）艺术与科技国际双年展 / 余杭美术馆",
     "years": "2025",
     "type": "public-presentation",
-    "summary": "杭州双年展开幕式版本，把沉浸式大屏、VR 头显与身体/空间关系整合为 Drop Flow 的公共展陈节点。",
+    "summary": "杭州双年展开幕式版本，把沉浸式大屏、VR 头显与身体/空间关系整合为 Drop Flow 的公共展陈呈现。",
     "practiceLine": "spatial-generation",
     "tags": [
       "drop-flow",
@@ -199,7 +260,8 @@ export default [
     "sourceDocs": [
       "projects/drop-flow-visual-2025.md",
       "visual-arts/drop-flow-series/README.md",
-      "content/nodes/drop-flow-hangzhou-biennale.json"
+      "content/nodes/drop-flow-hangzhou-biennale.json",
+      "docs/bio/canonical-project-names.md"
     ],
     "repoLink": "https://github.com/ewanqian/portfolio/blob/main/projects/drop-flow-visual-2025.md",
     "links": [
@@ -216,7 +278,7 @@ export default [
   },
   {
     "id": "drop-flow",
-    "title": "Drop Flow",
+    "title": "Drop Flow / 滴流",
     "subtitle": "一种持续性的结构涌现",
     "years": "2024–2025",
     "type": "series",
@@ -250,7 +312,8 @@ export default [
     "sourceDocs": [
       "visual-arts/drop-flow-series/README.md",
       "projects/drop-flow-visual-2025.md",
-      "projects/dropflow3-live-2025.md"
+      "projects/dropflow3-live-2025.md",
+      "docs/bio/canonical-project-names.md"
     ],
     "repoLink": "/works/drop-flow.html",
     "links": [
@@ -312,7 +375,7 @@ export default [
   {
     "id": "glance-thousand-install-2023",
     "title": "一眼万千",
-    "subtitle": "生成视觉 · 古桥投影装置",
+    "subtitle": "安昌光影艺术季 2023《焕然·安昌》 · 生成视觉与古桥投影",
     "years": "2023",
     "type": "light-art-exhibition",
     "summary": "生成的花朵、线状网络与光点被投射到绍兴安昌的古桥及石阶，让经过桥面的人、时间与地方记忆共同进入影像。",
@@ -482,6 +545,41 @@ export default [
     "priority": 0
   },
   {
+    "id": "microwaves-shanghai-2026",
+    "title": "月球无需真实存在",
+    "titleEn": "The Moon Need Not Be Real",
+    "subtitle": "现场视觉：钱誉文 / 音乐：Izel Yang",
+    "subtitleEn": "Visuals: Ewan Qian / Music: Izel Yang",
+    "years": "2026",
+    "type": "live audiovisual performance",
+    "summary": "2026 年 12 月 4 日，SiGNO MICROWAVES SERIES，The Point Shanghai。以月面、月壳断裂与月相组织现场影像，音乐为 Izel Yang 的《Towards Silence》。",
+    "summaryEn": "Presented at SiGNO MICROWAVES SERIES, The Point Shanghai, on 4 December 2026. Lunar terrain, a fractured shell and lunar phases form the live visuals, with music by Izel Yang (Towards Silence).",
+    "practiceLine": "collaborative-performance",
+    "tags": [
+      "live visuals",
+      "moving image"
+    ],
+    "image": "/works/microwaves-shanghai-2026/media/live-moons.webp",
+    "showOnHome": true,
+    "lifecycle": "public_ready",
+    "relatedNodes": [],
+    "relatedWritings": [],
+    "sourceDocs": [
+      "projects/microwaves-shanghai-2026.md"
+    ],
+    "links": [
+      {
+        "text": "作品 / Work",
+        "url": "https://ewanqian.site/works/microwaves-shanghai-2026/index.html"
+      },
+      {
+        "text": "现场精选 / Live excerpt",
+        "url": "https://youtu.be/8OweyseJulI"
+      }
+    ],
+    "priority": 0
+  },
+  {
     "id": "mke-terminal",
     "title": "Mikael Lind × KASHIWA Daisuke × Qian Yuwen",
     "subtitle": "未发布合作单曲到 Terminal 空间视觉研究",
@@ -535,6 +633,64 @@ export default [
     "priority": 11
   },
   {
+    "id": "natgeo-crystal-2026",
+    "title": "中国国家地理·矿晶空间影像 / National Geographic — Crystal Landscape",
+    "subtitle": "空间影像设计 / 酒店及体验中心三维扫描",
+    "years": "2026",
+    "type": "spatial-media-installation",
+    "summary": "为中国国家地理酒店制作矿晶主题多屏影像，依据主屏、立柱与侧屏的画幅分别编排内容；并对酒店及体验中心开展三维扫描与空间采集，建立可浏览的空间资料。",
+    "practiceLine": "spatial-generation",
+    "tags": [
+      "spatial media",
+      "hospitality",
+      "multi-screen",
+      "3d content",
+      "permanent installation",
+      "spatial scanning",
+      "experience centre",
+      "panorama"
+    ],
+    "image": "/assets/projects/natgeo-crystal-2026/space-lobby.jpg",
+    "showOnHome": false,
+    "lifecycle": "completed",
+    "relatedNodes": [],
+    "relatedWritings": [],
+    "displayModes": [
+      "horizontal main screen",
+      "vertical columns",
+      "side displays",
+      "long-duration loop"
+    ],
+    "analysisIds": [],
+    "sourceDocs": [
+      "projects/natgeo-crystal-2026.md",
+      "https://virtura.space/work/natgeo-crystal.html",
+      "https://github.com/ewanqian/cng-design-archive",
+      "https://github.com/ewanqian/cng-spatial-tour",
+      "https://ewanqian.github.io/cng-design-archive/"
+    ],
+    "repoLink": "/portfolio/#/projects/natgeo-crystal",
+    "links": [
+      {
+        "text": "个人项目页",
+        "url": "/portfolio/#/projects/natgeo-crystal"
+      },
+      {
+        "text": "VIRTURA 项目源",
+        "url": "https://virtura.space/work/natgeo-crystal.html"
+      },
+      {
+        "text": "CNG 空间漫游源码",
+        "url": "https://github.com/ewanqian/cng-spatial-tour"
+      },
+      {
+        "text": "公共空间漫游 / Public spatial archive",
+        "url": "https://ewanqian.github.io/cng-design-archive/"
+      }
+    ],
+    "priority": 11
+  },
+  {
     "id": "new-media-artist-simulator-2025",
     "title": "New Media Artist Simulator / 巴别瓶",
     "subtitle": "观念性超文本交互作品的展览节点",
@@ -578,12 +734,85 @@ export default [
     "priority": 16
   },
   {
+    "id": "no-further-input-required",
+    "title": "无需进一步输入",
+    "titleEn": "No Further Input Required",
+    "subtitle": "单通道生成影像",
+    "subtitleEn": "Single-channel generative moving image",
+    "years": "2026",
+    "type": "exhibition",
+    "summary": "外滩大会 AI 概念艺术展呈现的约 90 秒单通道循环影像。作品关注外部输入减少后，先前的选择如何继续影响系统。",
+    "summaryEn": "A single-channel loop of approximately 90 seconds presented at the Bund Summit AI Concept Art Exhibition. The work considers how earlier choices continue to affect a system after external input is reduced.",
+    "practiceLine": "temporal-structure",
+    "tags": [
+      "generative moving image",
+      "exhibition"
+    ],
+    "image": "/assets/projects/no-further-input-required/inclusion-landscape.webp",
+    "showOnHome": true,
+    "lifecycle": "public_ready",
+    "relatedNodes": [],
+    "relatedWritings": [],
+    "sourceDocs": [
+      "projects/no-further-input-required-2026.md",
+      "https://semicolonc.art/event/inclusion2026/no-further-input/"
+    ],
+    "links": [
+      {
+        "text": "作品 / Work",
+        "url": "/works/no-further-input-required.html"
+      },
+      {
+        "text": "策展资料 / Exhibition documentation",
+        "url": "https://semicolonc.art/event/inclusion2026/no-further-input/"
+      }
+    ],
+    "priority": 1
+  },
+  {
+    "id": "obs-symbiosis-2025",
+    "title": "观察与共生",
+    "titleEn": "Observation and Symbiosis",
+    "subtitle": "沈轩 × 钱誉文 · 合作作品",
+    "subtitleEn": "Shen Xuan × Ewan Qian · Collaborative work",
+    "years": "2025–2026",
+    "type": "exhibition",
+    "summary": "与沈轩共同创作，以地貌数据与生成影像展开。2025 年创作，2026 年继续在上海及郑州展出。",
+    "summaryEn": "Co-created with Shen Xuan using terrain data and generative imagery in 2025, with further presentations in Shanghai and Zhengzhou in 2026.",
+    "practiceLine": "perceptual-environments",
+    "tags": [
+      "terrain data",
+      "generative imagery"
+    ],
+    "image": null,
+    "showOnHome": true,
+    "lifecycle": "public_ready",
+    "relatedNodes": [
+      "observation-and-symbiosis",
+      "observe-symbiosis-pingshan"
+    ],
+    "relatedWritings": [],
+    "sourceDocs": [
+      "projects/observe-symbiosis-exhibit-2025.md",
+      "https://www.topys.cn/activity/728",
+      "https://www.sohu.com/a/1041385483_121106991"
+    ],
+    "links": [
+      {
+        "text": "作品 / Work",
+        "url": "https://ewanqian.site/works/observation-and-symbiosis.html"
+      }
+    ],
+    "priority": 2,
+    "imageStatus": "withheld_pending_correct_image"
+  },
+  {
     "id": "observe-symbiosis-exhibit-2025",
     "title": "Observation and Symbiosis / 深圳坪山",
-    "subtitle": "扫描环境、数字生态与数据可视化展览节点",
+    "subtitle": "《数字群岛计划：数字水族馆》· 深圳坪山展览馆",
     "years": "2025",
     "type": "exhibition",
-    "summary": "《观察与共生》坪山展把扫描、数字环境与数据可视化合并为一条持续研究线。",
+    "summary": "2025 年深圳坪山展览馆 3F · PSEG 数字场《数字群岛计划：数字水族馆》参展作品《观察与共生》，钱誉文与沈轩联合署名；涉及数据可视化、扫描环境与数字生态影像。",
     "practiceLine": "perceptual-environments",
     "tags": [
       "scan",
@@ -591,8 +820,7 @@ export default [
       "exhibition",
       "data visualization"
     ],
-    "coverImage": "featured-perceptual-environments.webp",
-    "image": "/assets/home/featured-perceptual-environments.webp",
+    "image": null,
     "showOnHome": false,
     "relatedNodes": [
       "observation-and-symbiosis",
@@ -618,9 +846,21 @@ export default [
       {
         "text": "项目文档",
         "url": "https://github.com/ewanqian/portfolio/blob/main/projects/observe-symbiosis-exhibit-2025.md"
+      },
+      {
+        "text": "坪山区政府：英文场馆与展览信息",
+        "url": "https://www.szpsq.gov.cn/english/News/WhatisOn/content/post_12276374.html"
       }
     ],
-    "priority": 13
+    "priority": 13,
+    "venue": {
+      "zh": "深圳坪山展览馆 3F · PSEG 数字场",
+      "en": "Pingshan Exhibition Gallery, PSEG Digital Hall",
+      "city": "深圳",
+      "country": "China"
+    },
+    "exhibitionDates": "2025-07-04/2025-11-03",
+    "imageStatus": "withheld_pending_correct_image"
   },
   {
     "id": "observe-symbiosis-workshop-2026",
@@ -636,8 +876,7 @@ export default [
       "method",
       "digital memory"
     ],
-    "coverImage": "featured-perceptual-environments.webp",
-    "image": "/assets/home/featured-perceptual-environments.webp",
+    "image": null,
     "showOnHome": false,
     "relatedNodes": [
       "observation-and-symbiosis",
@@ -665,7 +904,8 @@ export default [
         "url": "https://github.com/ewanqian/portfolio/blob/main/projects/observe-symbiosis-workshop-2026.md"
       }
     ],
-    "priority": 14
+    "priority": 14,
+    "imageStatus": "withheld_pending_correct_image"
   },
   {
     "id": "rain-singapore-visual-2026",
@@ -682,8 +922,8 @@ export default [
       "rain",
       "opening-animation"
     ],
-    "coverImage": "posterwall.webp",
-    "image": "/assets/home/posterwall.webp",
+    "coverImage": "its-raining-wide-05.webp",
+    "image": "/assets/rain-singapore/gallery/its-raining-wide-05.webp",
     "showOnHome": true,
     "relatedNodes": [],
     "relatedWritings": [],
@@ -711,6 +951,63 @@ export default [
     "priority": 3
   },
   {
+    "id": "reawakening-2026",
+    "title": "Reawakening / 复苏",
+    "titleEn": "Reawakening",
+    "subtitle": "电子音乐单曲",
+    "subtitleEn": "Electronic music single",
+    "years": "2026",
+    "type": "music-single",
+    "summary": "Ewan Qian 的电子音乐单曲，发布于 SoundCloud。",
+    "summaryEn": "An electronic music single by Ewan Qian, released on SoundCloud.",
+    "practiceLine": "temporal-structure",
+    "tags": [
+      "electronic",
+      "experimental",
+      "ambient",
+      "glitch"
+    ],
+    "image": "/assets/music/reawakening/cover-square.jpg",
+    "showOnHome": false,
+    "lifecycle": "public_ready",
+    "relatedNodes": [],
+    "relatedWritings": [],
+    "displayModes": [
+      "stereo audio",
+      "web audio player"
+    ],
+    "sourceDocs": [
+      "projects/reawakening-2026.md",
+      "https://soundcloud.com/ewan-qian/reawakening"
+    ],
+    "repoLink": "/music/reawakening/",
+    "links": [
+      {
+        "text": "试听 / Listen",
+        "url": "/music/reawakening/"
+      },
+      {
+        "text": "SoundCloud",
+        "url": "https://soundcloud.com/ewan-qian/reawakening"
+      }
+    ],
+    "priority": 20,
+    "release": {
+      "artist": "ewan qian",
+      "durationSeconds": 110,
+      "format": "Single",
+      "soundcloudUrl": "https://soundcloud.com/ewan-qian/reawakening",
+      "audioUrl": "/assets/music/reawakening/reawakening.mp3",
+      "embedUrl": "https://w.soundcloud.com/player/?url=https%3A%2F%2Fsoundcloud.com%2Fewan-qian%2Freawakening&auto_play=false&color=%23a8322d&hide_related=true&show_comments=false&show_user=true&show_reposts=false&visual=false",
+      "descriptionZh": "《Reawakening》捕捉休眠中的躯体开始恢复活动的时刻。低频脉冲、碎片化节奏与回响中的合成器纹理，在机械与有机之间，勾勒复苏最初的变化。",
+      "descriptionEn": "Reawakening explores the first movements of a dormant body. Low-frequency pulses, fragmented rhythms and reverberant synthesizer textures trace a gradual return to motion, between the mechanical and the organic.",
+      "creditZh": "编曲／Ewan Qian",
+      "creditEn": "Arranged by Ewan Qian",
+      "artworkUrl": "/assets/music/reawakening/cover-square.jpg",
+      "genre": "Electronic"
+    }
+  },
+  {
     "id": "shanhaifusheng2-visual-2025",
     "title": "爱丁堡《山海浮生II》",
     "subtitle": "Focus China 舞台视觉制作",
@@ -724,8 +1021,8 @@ export default [
       "stage-visual",
       "shanhaifusheng"
     ],
-    "coverImage": "posterwall.webp",
-    "image": "/assets/home/posterwall.webp",
+    "coverImage": "floating-life-ii-performance.webp",
+    "image": "/assets/raw-library/floating-life-ii-performance.webp",
     "showOnHome": false,
     "relatedNodes": [],
     "relatedWritings": [],
@@ -754,16 +1051,21 @@ export default [
   {
     "id": "sre-realtime-liveset-2026",
     "title": "SRE / UFO Terminal Realtime Liveset",
-    "subtitle": "Shukai / Mark、Georgy Robakidze (RÖ) 与 Ewan Qian 的 2026 UFO Terminal 创作营现场单元",
+    "subtitle": "Shukai / Mark、Georgy Robakidze (RÖ) 与 Ewan Qian 在 2026 UFO Terminal「加载…创作营」期间发展的实时合作",
     "years": "2026",
     "type": "live-experiment",
-    "summary": "SRE 是 Shukai / Mark、Georgy Robakidze (RÖ) 与 Ewan Qian 为 2026 UFO Terminal 创作营准备的实时现场演出单元。当前版本是一个长期实际演出系统的 demo：以较低实时分辨率维持高帧率运行，再通过像素化、非原生分辨率的投射或映射进入更高分辨率现场画布，并围绕 scar / glitch / pressure / blackout 状态与现场可控信号语法展开。",
+    "summary": "SRE 是 Shukai / Mark、Georgy Robakidze (RÖ) 与 Ewan Qian 在 2026 UFO Terminal「加载…创作营」期间发展的实时合作与视觉系统实验。项目并非 UFO Terminal 的“现场单元”或正式现场演出单元，不应如此表述。相关创作与影像素材由 UFO Terminal「加载…」计划支持创作；Ewan Qian 负责实时视觉与视觉系统部分。其个人技术实验 BPM Link Experiment 记录了使用 Codex、Processing MCP 与 Creative Coding 在一晚内建立约 10 套可运行实时视觉原型、每套配置多个可切换状态，并通过人工观看、比较和删除最终筛选约 4 组方向的过程。",
     "practiceLine": "collaborative-performance",
     "tags": [
       "ufo-terminal",
-      "live",
+      "creation-camp",
       "realtime-visual",
       "collaboration",
+      "processing",
+      "processing-mcp",
+      "codex",
+      "creative-coding",
+      "rapid-prototyping",
       "ongoing"
     ],
     "coverImage": "sre-benchmark-all-visible.webp",
@@ -775,36 +1077,129 @@ export default [
     ],
     "relatedWritings": [
       "rehearsal-to-public-node",
-      "viewer-specs-part-of-system"
+      "viewer-specs-part-of-system",
+      "projects/bpm-link-experiment-2026.md"
     ],
+    "relatedExperiments": [
+      {
+        "id": "bpm-link-experiment-2026",
+        "title": "BPM Link Experiment",
+        "path": "projects/bpm-link-experiment-2026.md",
+        "relation": "Ewan Qian realtime-visual method experiment developed in the SRE context"
+      }
+    ],
+    "methods": {
+      "bpmLinkExperiment": {
+        "tools": [
+          "Codex",
+          "Processing",
+          "Processing MCP",
+          "Creative Coding"
+        ],
+        "prototypeCountApprox": 10,
+        "selectedDirectionsApprox": 4,
+        "interaction": "multiple numbered realtime states per sketch, including keyboard-triggered state switching",
+        "workflow": [
+          "generate runnable realtime sketches",
+          "run and compare",
+          "delete weak directions",
+          "select a small number of stronger systems",
+          "continue live control and refinement"
+        ],
+        "note": "The experiment name is canonical, but the current archive does not claim that every sketch implemented automatic BPM analysis or strict beat-sync."
+      }
+    },
     "displayModes": [
       "pixelated realtime canvas",
-      "high-fps live visual",
-      "live audiovisual",
+      "high-fps realtime visual",
+      "Processing realtime sketch pack",
+      "keyboard state switching",
       "Arena / Blender workflow"
     ],
     "analysisIds": [
-      "sre-flat-liveset-framework"
+      "sre-flat-liveset-framework",
+      "bpm-link-experiment-2026"
     ],
     "sourceDocs": [
+      "projects/bpm-link-experiment-2026.md",
       "works/sre-realtime-liveset.html"
     ],
+    "mediaAssets": [
+      {
+        "name": "SRE_2026_UFO-Terminal_加载创作营_主机位_正式版_1080p",
+        "type": "video",
+        "status": "needs-ingest",
+        "note": "Local/master filename supplied by Ewan; repository does not yet contain the source video."
+      }
+    ],
+    "creditNote": "SRE｜Shukai / Mark × Georgy Robakidze (RÖ) × 钱誉文 Ewan Qian，UFO Terminal（未知终端）「加载…创作营」2026；视觉：钱誉文 Ewan Qian；由 UFO Terminal「加载…」计划支持创作。",
     "repoLink": "/works/sre-realtime-liveset.html",
     "links": [
       {
         "text": "详情页",
         "url": "./works/sre-realtime-liveset.html"
+      },
+      {
+        "text": "BPM Link Experiment",
+        "url": "./projects/bpm-link-experiment-2026.md"
       }
     ],
     "priority": 8
   },
   {
+    "id": "system-ersha-2026",
+    "title": "SYSTEM × ERSHA 建筑空间扫描 / SYSTEM × ERSHA — Spatial Capture",
+    "subtitle": "SYSTEM 纪录片 / 建筑点云扫描与特效影像",
+    "years": "2026",
+    "type": "spatial-capture",
+    "summary": "围绕郑州二砂建筑场地，为 SYSTEM 纪录片制作承担点云扫描与特效影像。现场采集数据经过清理、分层和三维重组，形成可用于镜头组织与空间影像的素材；独立重剪及原创配乐版本正在筹备。",
+    "practiceLine": "spatial-generation",
+    "tags": [
+      "spatial capture",
+      "point cloud",
+      "architecture",
+      "3d reconstruction",
+      "previsualisation",
+      "documentary",
+      "visual effects"
+    ],
+    "image": "/assets/home/system-ersha-structure.webp",
+    "showOnHome": false,
+    "lifecycle": "completed",
+    "relatedNodes": [],
+    "relatedWritings": [],
+    "displayModes": [
+      "point-cloud overview",
+      "section study",
+      "facade capture",
+      "moving-image output"
+    ],
+    "analysisIds": [],
+    "sourceDocs": [
+      "projects/system-ersha-2026.md",
+      "https://virtura.space/work/system-ersha.html",
+      "https://github.com/ewanqian/portfolio/issues/26"
+    ],
+    "repoLink": "/portfolio/#/projects/system-ersha",
+    "links": [
+      {
+        "text": "个人项目页",
+        "url": "/portfolio/#/projects/system-ersha"
+      },
+      {
+        "text": "VIRTURA 项目源",
+        "url": "https://virtura.space/work/system-ersha.html"
+      }
+    ],
+    "priority": 12
+  },
+  {
     "id": "timer-loading-access-2-2024",
-    "title": "TIMER 控时者 影像环形版",
-    "subtitle": "UFO Terminal「加载权限 2」展览单元",
+    "title": "TIMER / 控时者 —「加载…权限 2」",
+    "subtitle": "UFO Terminal 未知终端 / 环形屏幕音画作品",
     "years": "2024.11–12",
     "type": "public-presentation",
-    "summary": "UFO Terminal「加载权限 2」展览单元中的环形屏幕音画互动影像作品，是《TIMER 控时者》进入公开展览语境的代表性版本。",
+    "summary": "UFO Terminal「加载…权限 2」展览单元中的环形屏幕音画互动影像作品，是《TIMER / 控时者》进入公开展览语境的代表性版本。",
     "practiceLine": "temporal-structure",
     "tags": [
       "timer",
@@ -833,7 +1228,8 @@ export default [
     ],
     "sourceDocs": [
       "https://github.com/ewanqian/VIRTURA-SpacePort/blob/main/organization/works/README.md",
-      "works/timer.html"
+      "works/timer.html",
+      "docs/bio/canonical-project-names.md"
     ],
     "repoLink": "/works/timer.html",
     "links": [
@@ -850,11 +1246,11 @@ export default [
   },
   {
     "id": "timer",
-    "title": "TIMER 控时者",
+    "title": "TIMER / 控时者",
     "subtitle": "时间操纵者 / 控时者长期项目",
     "years": "2024–",
     "type": "ongoing-work",
-    "summary": "围绕时间、声音、影像结构和空间呈现展开的长期项目线；公开版本以「加载权限 2」展览单元中的影像环形版为当前代表节点。",
+    "summary": "围绕时间、声音、影像结构和空间呈现展开的长期项目线；公开版本以 UFO Terminal「加载…权限 2」中的环形屏幕版本为当前代表呈现。",
     "practiceLine": "temporal-structure",
     "tags": [
       "timer",
@@ -884,7 +1280,8 @@ export default [
     ],
     "sourceDocs": [
       "https://github.com/ewanqian/VIRTURA-SpacePort/blob/main/organization/works/README.md",
-      "works/timer.html"
+      "works/timer.html",
+      "docs/bio/canonical-project-names.md"
     ],
     "repoLink": "/works/timer.html",
     "links": [
@@ -902,17 +1299,17 @@ export default [
   {
     "id": "transit",
     "title": "箱中温室 / Greenhouse in Transit",
-    "subtitle": "便携温室与空间叙事入口",
+    "subtitle": "手提箱、网页与 Vision Pro 构成的空间叙事作品",
     "years": "2025–2026",
-    "type": "tooling-research",
-    "summary": "以手提箱作为现实入口，把便携温室、错投行李、空间档案和手机端浏览串联成一个可进入的叙事项目。",
-    "practiceLine": "content-infrastructure",
+    "type": "spatial-narrative-artwork",
+    "summary": "以一只被错投到现实的便携温室箱为入口，把实体物件、手机网页、档案线索与 Vision Pro 中展开的点云温室串联成一件跨现实与数字空间的叙事作品。",
+    "practiceLine": "spatial-generation",
     "tags": [
-      "external-repo",
-      "content-system",
-      "portable-greenhouse",
-      "spatial-narrative",
-      "spatial-experience"
+      "spatial narrative",
+      "Vision Pro",
+      "physical object",
+      "web archive",
+      "point cloud"
     ],
     "coverImage": "greenhouse-in-transit-mg17.webp",
     "image": "/assets/home/greenhouse-in-transit-mg17.webp",
@@ -923,14 +1320,15 @@ export default [
       "graph-native-structure"
     ],
     "displayModes": [
-      "portable greenhouse",
-      "spatial narrative",
-      "repository bridge",
-      "spatial experience design"
+      "physical suitcase",
+      "mobile web",
+      "archive viewer",
+      "Vision Pro spatial scene"
     ],
     "analysisIds": [],
     "sourceDocs": [
-      "projects/flatland-mr-content-2025.md"
+      "https://github.com/ewanqian/Greenhouse-in-Transit",
+      "https://ewanqian.github.io/Greenhouse-in-Transit/Archive/project-home-v2.html"
     ],
     "repoLink": "https://ewanqian.github.io/Greenhouse-in-Transit/Archive/project-home-v2.html",
     "externalRepo": {
@@ -938,10 +1336,10 @@ export default [
       "url": "https://github.com/ewanqian/Greenhouse-in-Transit",
       "status": "public"
     },
-    "portfolioTier": "external",
+    "portfolioTier": "personal",
+    "authorship": "personal-work",
     "lifecycle": "active",
-    "harborRole": "连接现实物件、空间叙事、网页入口与长期项目沉淀。",
-    "publicValue": "它把外部 GitHub 项目、网页入口、现场物件和前置空间体验研究接入同一个作品体系。",
+    "publicValue": "把实体物件、空间叙事、网页入口与 Vision Pro 空间内容连接为一个完整体验，而不是一个工具或内容基础设施项目。",
     "links": [
       {
         "label": "Project Page",
@@ -1191,197 +1589,5 @@ export default [
       }
     ],
     "priority": 23
-  },
-  {
-    "id": "microwaves-shanghai-2026",
-    "title": "月球无需真实存在",
-    "titleEn": "The Moon Need Not Be Real",
-    "subtitle": "现场视觉：钱誉文 / 音乐：Izel Yang",
-    "subtitleEn": "Visuals: Ewan Qian / Music: Izel Yang",
-    "years": "2026",
-    "type": "live audiovisual performance",
-    "summary": "2026 年 12 月 4 日，SiGNO MICROWAVES SERIES，The Point Shanghai。以月面、月壳断裂与月相组织现场影像，音乐为 Izel Yang 的《Towards Silence》。",
-    "summaryEn": "Presented at SiGNO MICROWAVES SERIES, The Point Shanghai, on 4 December 2026. Lunar terrain, a fractured shell and lunar phases form the live visuals, with music by Izel Yang (Towards Silence).",
-    "practiceLine": "collaborative-performance",
-    "tags": [
-      "live visuals",
-      "moving image"
-    ],
-    "image": "/works/microwaves-shanghai-2026/media/live-moons.webp",
-    "showOnHome": true,
-    "lifecycle": "public_ready",
-    "relatedNodes": [],
-    "relatedWritings": [],
-    "sourceDocs": [
-      "projects/microwaves-shanghai-2026.md"
-    ],
-    "links": [
-      {
-        "text": "作品 / Work",
-        "url": "https://ewanqian.site/works/microwaves-shanghai-2026/index.html"
-      },
-      {
-        "text": "现场精选 / Live excerpt",
-        "url": "https://youtu.be/8OweyseJulI"
-      }
-    ],
-    "priority": 0
-  },
-  {
-    "id": "no-further-input-required",
-    "title": "无需进一步输入",
-    "titleEn": "No Further Input Required",
-    "subtitle": "单通道生成影像",
-    "subtitleEn": "Single-channel generative moving image",
-    "years": "2026",
-    "type": "exhibition",
-    "summary": "外滩大会 AI 概念艺术展呈现的约 90 秒单通道循环影像。作品关注外部输入减少后，先前的选择如何继续影响系统。",
-    "summaryEn": "A single-channel loop of approximately 90 seconds presented at the Bund Summit AI Concept Art Exhibition. The work considers how earlier choices continue to affect a system after external input is reduced.",
-    "practiceLine": "temporal-structure",
-    "tags": [
-      "generative moving image",
-      "exhibition"
-    ],
-    "image": null,
-    "coverMode": "title",
-    "showOnHome": true,
-    "lifecycle": "public_ready",
-    "relatedNodes": [],
-    "relatedWritings": [],
-    "sourceDocs": [
-      "projects/no-further-input-required-2026.md",
-      "https://semicolonc.art/event/inclusion2026/no-further-input/"
-    ],
-    "links": [
-      {
-        "text": "作品 / Work",
-        "url": "/works/no-further-input-required.html"
-      },
-      {
-        "text": "策展资料 / Exhibition documentation",
-        "url": "https://semicolonc.art/event/inclusion2026/no-further-input/"
-      }
-    ],
-    "priority": 1
-  },
-  {
-    "id": "obs-symbiosis-2025",
-    "title": "观察与共生",
-    "titleEn": "Observation and Symbiosis",
-    "subtitle": "沈轩 × 钱誉文 · 合作作品",
-    "subtitleEn": "Shen Xuan × Ewan Qian · Collaborative work",
-    "years": "2025–2026",
-    "type": "exhibition",
-    "summary": "与沈轩共同创作，以地貌数据与生成影像展开。2025 年创作，2026 年继续在上海及郑州展出。",
-    "summaryEn": "Co-created with Shen Xuan using terrain data and generative imagery in 2025, with further presentations in Shanghai and Zhengzhou in 2026.",
-    "practiceLine": "perceptual-environments",
-    "tags": [
-      "terrain data",
-      "generative imagery"
-    ],
-    "image": "/assets/raw-library/observation-symbiosis-large.webp",
-    "showOnHome": true,
-    "lifecycle": "public_ready",
-    "relatedNodes": [
-      "observation-and-symbiosis",
-      "observe-symbiosis-pingshan"
-    ],
-    "relatedWritings": [],
-    "sourceDocs": [
-      "projects/observe-symbiosis-exhibit-2025.md",
-      "https://www.topys.cn/activity/728",
-      "https://www.sohu.com/a/1041385483_121106991"
-    ],
-    "links": [
-      {
-        "text": "作品 / Work",
-        "url": "https://ewanqian.site/works/observation-and-symbiosis.html"
-      }
-    ],
-    "priority": 2
-  },
-  {
-    "id": "system-ersha-2026",
-    "title": "SYSTEM × ERSHA 建筑空间扫描 / SYSTEM × ERSHA — Spatial Capture",
-    "subtitle": "SYSTEM 纪录片 / 建筑点云扫描与特效影像",
-    "years": "2026",
-    "type": "spatial-capture",
-    "summary": "围绕郑州二砂建筑场地，为 SYSTEM 纪录片制作承担点云扫描与特效影像。现场采集数据经过清理、分层和三维重组，形成可用于镜头组织与空间影像的素材；独立重剪及原创配乐版本正在筹备。",
-    "practiceLine": "spatial-generation",
-    "tags": [
-      "spatial capture",
-      "point cloud",
-      "architecture",
-      "3d reconstruction",
-      "previsualisation",
-      "documentary",
-      "visual effects"
-    ],
-    "image": "/assets/home/system-ersha-structure.webp",
-    "showOnHome": false,
-    "lifecycle": "completed",
-    "relatedNodes": [],
-    "relatedWritings": [],
-    "displayModes": [
-      "point-cloud overview",
-      "section study",
-      "facade capture",
-      "moving-image output"
-    ],
-    "analysisIds": [],
-    "sourceDocs": [
-      "projects/system-ersha-2026.md",
-      "https://virtura.space/work/system-ersha.html",
-      "https://github.com/ewanqian/portfolio/issues/26"
-    ],
-    "repoLink": "/portfolio/#/projects/system-ersha",
-    "links": [
-      {
-        "text": "个人项目页",
-        "url": "/portfolio/#/projects/system-ersha"
-      },
-      {
-        "text": "VIRTURA 项目源",
-        "url": "https://virtura.space/work/system-ersha.html"
-      }
-    ],
-    "priority": 12
-  },
-  {
-    "id": "china-ai-gala-2026",
-    "title": "中国·AI盛典「AI在一起」开场秀 / China AI Gala",
-    "subtitle": "盒体舞台影像 / 三维内容与机器人视觉",
-    "years": "2026",
-    "type": "stage-visual-production",
-    "summary": "为大型盒体舞台组织透视映射、三维空间和机器人影像的开场内容。视觉围绕主观看位建立，覆盖机械结构、角色画面与段落转场。",
-    "practiceLine": "live-audiovisual",
-    "tags": [
-      "stage visual",
-      "robotics",
-      "3d",
-      "perspective mapping",
-      "collaboration"
-    ],
-    "image": "/assets/home/china-ai-gala-final-stage.jpg",
-    "showOnHome": false,
-    "lifecycle": "completed",
-    "relatedNodes": [],
-    "relatedWritings": [],
-    "sourceDocs": [
-      "projects/china-ai-gala-2026.md",
-      "https://virtura.space/work/ai-gala.html"
-    ],
-    "repoLink": "/portfolio/#/projects/china-ai-gala",
-    "links": [
-      {
-        "text": "个人项目页",
-        "url": "/portfolio/#/projects/china-ai-gala"
-      },
-      {
-        "text": "VIRTURA 项目源",
-        "url": "https://virtura.space/work/ai-gala.html"
-      }
-    ],
-    "priority": 13
   }
 ]

@@ -45,17 +45,22 @@ function App() {
     window.location.replace(`${base}/works/${slug}.html`)
   }, [pathname])
   useEffect(() => {
-    const targetId = state?.scrollTo || (pathname === '/cv' ? decodeURIComponent(hash.slice(1)) : null)
+    const targetId = state?.scrollTo || (['/', '/cv', '/production'].includes(pathname) ? hash.slice(1) : null)
     const frame = window.requestAnimationFrame(() => {
       if (targetId) {
         const element = document.getElementById(targetId)
-        if (element) { element.scrollIntoView({ behavior: 'auto', block: 'start' }); return }
+        if (element) {
+          element.tabIndex = -1
+          element.focus({ preventScroll: true })
+          element.scrollIntoView({ behavior: 'instant', block: 'start' })
+          return
+        }
       }
       window.scrollTo({ top: 0, behavior: 'auto' })
     })
     return () => window.cancelAnimationFrame(frame)
   }, [key, pathname, state, hash])
-  return <MotionSystem routeKey={key}><Routes>
+  return <MotionSystem routeKey={pathname}><Routes>
     <Route path="/" element={<Home />} />
     <Route path="/works" element={<Works />} />
     <Route path="/profile" element={<Navigate to="/" replace state={{ scrollTo: 'about' }} />} />

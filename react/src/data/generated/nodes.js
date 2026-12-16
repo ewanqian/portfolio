@@ -44,11 +44,11 @@ export default [
   },
   {
     "id": "drop-flow-hangzhou-biennale",
-    "title": "Drop Flow / 杭州双年展开幕节点",
+    "title": "Drop Flow / 滴流 — 杭州双年展开幕式",
     "year": "2025",
     "type": "public-node",
     "category": "Public Presentation / Immersive",
-    "summary": "Drop Flow 系列在杭州双年展与公共展陈语境中的重要呈现节点。",
+    "summary": "《滴流》在中国（杭州）艺术与科技国际双年展开幕式与余杭美术馆公共展陈语境中的呈现。",
     "image": "/assets/public-nodes/dropflow-hangzhou.webp",
     "relatedWork": "drop-flow",
     "timelineStage": "spatial-generation",
@@ -60,7 +60,8 @@ export default [
     "tags": [
       "public",
       "immersive",
-      "dropflow"
+      "dropflow",
+      "hangzhou-biennale"
     ]
   },
   {
@@ -92,19 +93,18 @@ export default [
     "type": "public-node",
     "category": "Digital Environment / Exhibition",
     "summary": "扫描、数字环境、观察系统与共生关系的持续实践。",
-    "image": "/assets/public-nodes/observation-symbiosis.webp",
+    "image": null,
     "relatedWork": null,
     "timelineStage": "environment-exploration",
-    "images": [
-      "observation-symbiosis.webp"
-    ],
+    "images": [],
     "externalLink": "",
     "showOnHome": true,
     "tags": [
       "scan",
       "environment",
       "exhibition"
-    ]
+    ],
+    "imageStatus": "withheld_pending_correct_image"
   },
   {
     "id": "observe-symbiosis-pingshan",
@@ -113,12 +113,10 @@ export default [
     "type": "public-node",
     "category": "Exhibition / Digital Environment",
     "summary": "《观察与共生》进入公共展览语境的重要节点，把扫描环境、生态逻辑与数据可视化合并为可展出的环境结构。",
-    "image": "/assets/home/featured-perceptual-environments.webp",
+    "image": null,
     "relatedWork": "observe-symbiosis-exhibit-2025",
     "timelineStage": "environment-exploration",
-    "images": [
-      "featured-perceptual-environments.webp"
-    ],
+    "images": [],
     "externalLink": "",
     "showOnHome": false,
     "tags": [
@@ -126,7 +124,8 @@ export default [
       "environment",
       "exhibition",
       "pingshan"
-    ]
+    ],
+    "imageStatus": "withheld_pending_correct_image"
   },
   {
     "id": "ufo-terminal",

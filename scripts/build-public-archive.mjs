@@ -3,6 +3,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { sourceMonths, compareArchive } from '../react/src/data/archiveChronology.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const read = p => JSON.parse(fs.readFileSync(path.join(root, p), 'utf8'));
@@ -16,10 +17,11 @@ const sourcesByProject = new Map(ledger.projects.map(p => [p.project_id,p.source
 const mediaByProject = new Map(mediaRegister.assets.map(a => [a.project_id,a]));
 const fullById = new Map(cv.records.map(r => [r.id, r]));
 const records = cv.records.map(r => ({...pick(r, ['id','section','year','project_id','project_url','related_work_ids']),zh:r.cv_zh||r.zh,en:r.cv_en||r.en}));
+const dates = sourceMonths(read('database/works.json'));
 const projects = registry.projects.map(p => ({
   ...pick(p, ['id', 'zh', 'en', 'year', 'category', 'url', 'image']),
   variants: (p.variants || []).map(v => pick(v, ['year', 'title', 'url']))
-}));
+})).sort((a,b)=>compareArchive(a,b,dates));
 const out = path.join(root, 'assets/data');
 fs.mkdirSync(out, { recursive: true });
 for (const [name, value] of Object.entries({
@@ -46,6 +48,9 @@ for (const r of records) {
   const projectLinks=parent.map(p=>'<a href="../projects/'+escape(p.id)+'.html">'+escape(p.zh)+'</a>').join(' ');
   const coverProject=parent.find(p=>p.image && mediaByProject.has(p.id));
   const cover=coverProject?'<figure><img loading="lazy" src="'+escape(coverProject.image)+'" alt="'+escape(coverProject.zh)+'" style="display:block;max-width:100%;max-height:440px;object-fit:contain"><figcaption class="sources">关联母项目影像；不一定是此条活动的现场照片。</figcaption></figure>':'';
+  // Old records embedded a separate cover outside the generated block.
+  // Keep the registered figure, including its caption, as the single image.
+  if (cover) html = html.replace(/<section class="section"><h2>Project image \/ 项目影像<\/h2><img class="cover" [^>]*><\/section>/g, '')
   const enrichment='<!-- PORTFOLIO_OS_ENRICHMENT_START --><section class="section record-extras" aria-label="Archive connections"><h2>Connections / 资料与关联</h2><div class="linkline">'+(projectLinks||'<span class="sources">当前记录无已核实的母项目关联</span>')+'</div>'+cover+(sourceLinks?'<h3 style="font-size:12px;margin:22px 0 7px">External references / 公开出处线索</h3><div class="linkline">'+sourceLinks+'</div><p class="sources">来源只证明其记载范围，个人职责仍以相应署名资料为准。</p>':'')+'</section><!-- PORTFOLIO_OS_ENRICHMENT_END -->';
   const a=html.indexOf('<!-- PORTFOLIO_OS_ENRICHMENT_START -->'),b=html.indexOf('<!-- PORTFOLIO_OS_ENRICHMENT_END -->');
   if(a>=0&&b>a)html=html.slice(0,a)+html.slice(b+'<!-- PORTFOLIO_OS_ENRICHMENT_END -->'.length);

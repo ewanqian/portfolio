@@ -3,12 +3,8 @@ import Footer from '../components/layout/Footer'
 import { useLanguage } from '../i18n/LanguageContext.jsx'
 
 const media = [
-  ['https://virtura.space/VIRTURA_WEBSITE_ASSETS/02_NATGEO_CRYSTAL/space-preview.gif', '现场动态', 'Motion study'],
-  ['https://virtura.space/VIRTURA_WEBSITE_ASSETS/02_NATGEO_CRYSTAL/crystal-landscape-pink.webp', '三维矿晶景观', '3D crystal landscape'],
-  ['https://virtura.space/VIRTURA_WEBSITE_ASSETS/02_NATGEO_CRYSTAL/hero-crystal.jpg', '晶簇主视觉', 'Key crystal visual'],
-  ['https://virtura.space/VIRTURA_WEBSITE_ASSETS/02_NATGEO_CRYSTAL/mineral-scan-color.webp', '材质研究', 'Material study'],
-  ['https://virtura.space/VIRTURA_WEBSITE_ASSETS/02_NATGEO_CRYSTAL/crystal-flow-pink.webp', '动态形态', 'Motion state'],
-  ['https://virtura.space/VIRTURA_WEBSITE_ASSETS/02_NATGEO_CRYSTAL/crystal-data-glitch.webp', '多画幅适配测试', 'Multi-format study']
+  ['/assets/projects/natgeo-crystal-2026/crystal-landscape.webp', '三维矿晶景观', '3D crystal landscape'],
+  ['/assets/projects/natgeo-crystal-2026/crystal-cluster.jpg', '晶簇主视觉', 'Key crystal visual']
 ]
 
 const facts = {
@@ -52,7 +48,7 @@ function NatGeoCrystal() {
                 : 'A permanent mineral-and-crystal moving-image system for hospitality and commercial interiors. Horizontal, vertical, and side displays are recomposed from one shared 3D material and motion system for long-duration playback and future updates.'}</p>
             </div>
             <div className="project-hero-media">
-              <img src="https://virtura.space/VIRTURA_WEBSITE_ASSETS/02_NATGEO_CRYSTAL/space-lobby.jpg" alt={isZh ? '酒店大堂矿晶空间影像现场' : 'Crystal Landscape installed in a hospitality lobby'} />
+              <img src="/assets/projects/natgeo-crystal-2026/space-lobby.jpg" alt={isZh ? '酒店大堂矿晶空间影像现场' : 'Crystal Landscape installed in a hospitality lobby'} />
             </div>
           </div>
         </section>
@@ -74,8 +70,8 @@ function NatGeoCrystal() {
 
         <section className="section">
           <div className="container">
-            <div className="editorial-work-heading"><span>{isZh ? '空间与内容' : 'Space and content'}</span><span>06</span></div>
-            <div className="project-gallery-grid">
+            <div className="editorial-work-heading"><span>{isZh ? '空间与内容' : 'Space and content'}</span><span>{String(media.length).padStart(2, '0')}</span></div>
+            <div className="project-gallery-grid project-gallery-preserve-frame">
               {media.map(([src, zh, en]) => (
                 <article className="project-gallery-card" key={src}>
                   <div className="project-gallery-image"><img src={src} alt={isZh ? zh : en} loading="lazy" /></div>

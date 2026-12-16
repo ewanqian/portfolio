@@ -55,9 +55,7 @@ function Writing() {
         <header className="section writing-edition-intro">
           <div className="container">
             <h1>{language === 'en' ? 'Writing & Research' : '写作与研究'}</h1>
-            <p>{language === 'en'
-              ? 'Selected accounts of performance systems, spatial practice and teaching methods. Each published text is a complete, readable document.'
-              : '这里收录能够独立阅读的现场研究、创作方法与工作坊教材。以具体问题和实践经验为起点，保留作品形成的过程、可验证的资料与能够重复使用的方法。'}</p>
+
           </div>
         </header>
 
