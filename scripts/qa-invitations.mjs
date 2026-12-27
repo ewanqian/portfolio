@@ -33,6 +33,23 @@ async function checkImages(page, selector, count) {
   assert.equal(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth), 0)
 }
 try {
+  const fallback = await pageFor(390, 'en-US', false)
+  const getText = async path => {
+    const response = await fallback.request.get(site + path)
+    assert.equal(response.status(), 200, path)
+    return response.text()
+  }
+  const sitemap = await getText('/sitemap.xml')
+  assert.match(sitemap, /<urlset\b/)
+  for (const slug of Object.keys(copy)) assert.ok(sitemap.includes('/works/invite/' + slug + '.html'))
+  assert.ok(sitemap.includes('/works/field-studies-tokyo/'))
+  const robots = await getText('/robots.txt')
+  assert.ok(robots.includes('Sitemap: https://ewanqian.site/sitemap.xml'))
+  assert.doesNotMatch(robots, /<html/i)
+  await fallback.goto(site + '/')
+  assert.equal(await fallback.locator('a[href="mailto:qianewan@gmail.com"]').count(), 1)
+  await fallback.close()
+  console.log('Discovery files and script-free homepage passed')
   for (const [slug, {lang}] of Object.entries(copy)) {
     const page = await pageFor(390, lang, false)
     const path = '/works/invite/' + slug + '.html'

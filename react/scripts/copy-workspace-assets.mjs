@@ -7,6 +7,10 @@ const reactRoot = path.resolve(dirname, '..')
 const repoRoot = path.resolve(reactRoot, '..')
 const distRoot = path.join(reactRoot, 'dist')
 const portfolioDistRoot = path.join(distRoot, 'portfolio')
+// Keep discovery endpoints in the Pages output. Missing paths fall back to the app shell with HTTP 200.
+for (const file of ['robots.txt', 'sitemap.xml']) {
+  fs.copyFileSync(path.join(repoRoot, file), path.join(distRoot, file))
+}
 const musicDir = path.join(repoRoot, 'music')
 if (fs.existsSync(musicDir)) fs.cpSync(musicDir, path.join(distRoot, 'music'), { recursive: true })
 

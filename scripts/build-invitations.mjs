@@ -20,8 +20,9 @@ const entries = Object.entries(copy)
 const arrow = '<span class="arrow" aria-hidden="true">↗</span>'
 const alternates = entries.map(([id, item]) =>
   `<link rel="alternate" hreflang="${item.lang}" href="${page(id)}">`).join('\n')
+// The public booking address and its two subjects must work with scripts disabled.
 function email(label, subject) {
-  return `<a class="mail" href="mailto:${address}?subject=${encodeURIComponent(subject)}">${esc(label)} ${arrow}</a>`
+  return `<!--email_off--><a class="mail" href="mailto:${address}?subject=${encodeURIComponent(subject)}">${esc(label)} ${arrow}</a><!--/email_off-->`
 }
 function project([src, width, height, year], index, data) {
   const [name,role,alt] = data
@@ -88,7 +89,7 @@ ${nav}
   </ul>
 </section>
 </main>
-<footer><a class="home" href="../../">← ${esc(t.home)}</a><a href="mailto:${address}">${address}</a></footer>
+<footer><a class="home" href="../../">← ${esc(t.home)}</a><!--email_off--><a href="mailto:${address}">${address}</a><!--/email_off--></footer>
 </body>
 </html>
 `
