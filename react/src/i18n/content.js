@@ -42,8 +42,8 @@ const workTranslations = {
     },
     'ether-fragment-exhibit-2023': {
       title: 'Ether Fragment / West Bund Art & Design',
-      subtitle: 'A public exhibition node within the digital-emotional-container line',
-      summary: 'Ether Fragment brought scanned environments, point-cloud sampling, and unresolved structural feeling into West Bund Art & Design, preserving a key public trace of that line.'
+      subtitle: 'Single-channel video · DREAM·video, Shanghai',
+      summary: 'Ether Fragment, a single-channel video by Ewan Qian, screened in the DREAM·video programme at the 2023 West Bund Art & Design Fair in Shanghai.'
     },
     'xtep-xdna22aw-visual-2022': {
       title: 'XTEP XDNA / Shanghai Fashion Week',
@@ -108,7 +108,7 @@ const workTranslations = {
     'yujiayun-45ping-visual-2025': {
       title: 'Yu Jiayun 45㎡ Concert',
       subtitle: 'Opening and stage visual production',
-      summary: 'Opening and stage visual production for Yu Jiayun 45㎡ Ningbo concert, including LED mapping and multi-surface PGM delivery.'
+      summary: 'Ewan Qian created the opening film for Yu Jiayun’s 45 m² concert in Ningbo, including the amber MRI sequence. He also contributed song visuals, LED floor content and multi-screen PGM delivery.'
     },
     'rain-singapore-visual-2026': {
       title: 'Rain Singapore New Year Show',

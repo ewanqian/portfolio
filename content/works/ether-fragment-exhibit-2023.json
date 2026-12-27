@@ -1,14 +1,14 @@
 {
   "id": "ether-fragment-exhibit-2023",
   "title": "Ether Fragment / 西岸艺博会",
-  "subtitle": "数字情感容器线的公开展映节点",
+  "subtitle": "单通道影像 · 西岸艺博会 DREAM·video",
   "years": "2023",
   "type": "exhibition",
-  "summary": "《以太碎片》把扫描环境、点云采样与开放结构感带入西岸艺博会，成为数字情感容器线的重要公开呈现。",
+  "summary": "单通道影像《以太碎片》以扫描环境与点云采样描绘信息在传递中的变化。作品属于「数字情感容器」系列，于 2023 年在上海西岸艺术与设计博览会展映。",
   "practiceLine": "perceptual-environments",
   "tags": ["point cloud", "digital memory", "art fair", "emotional container"],
-  "coverImage": "ether-fragment-westbund-2023.webp",
-  "image": "/portfolio/assets/ether-fragment/ether-fragment-westbund-2023.webp",
+  "coverImage": "ether-fragment-1280.webp",
+  "image": "/portfolio/works/ether-fragments/images/ether-fragment-1280.webp",
   "showOnHome": false,
   "relatedNodes": [],
   "relatedWritings": [],
@@ -26,6 +26,7 @@
   ],
   "repoLink": "https://github.com/ewanqian/portfolio/blob/main/projects/ether-fragment-exhibit-2023.md",
   "links": [
+    { "text": "作品与展映 / Ether Fragment", "url": "/works/ether-fragments/" },
     {
       "text": "项目文档",
       "url": "https://github.com/ewanqian/portfolio/blob/main/projects/ether-fragment-exhibit-2023.md"

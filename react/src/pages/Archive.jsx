@@ -207,6 +207,7 @@ function projectRow(item, language) {
       work?.titleEn,
       work?.subtitle,
       work?.summary,
+      item.id === 'yujiayun-45ping-visual-2025' ? '余佳运 Yu Jiayun 45m2 45 m² MRI 开场影片 Concert Opening' : '',
     ],
     url: direct?.replace(/^https:\/\/ewanqian\.site\//, '/') || permalink,
     permalink,

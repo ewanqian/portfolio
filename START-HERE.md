@@ -1,4 +1,7 @@
 # 从这里继续 / Portfolio Resume
+## 2026-12-28 · PORT-01 · Personal Atlas and invitations V2
+
+[Visual review and measurements](docs/portfolio-maintenance-os/releases/evidence/atlas-v2/). Five zoomable tracks, 171 entries, three booking paths, two new artist features, linked film and exhibition records. Home keeps the eight covers ahead of writing. See scripts/qa-practice.mjs and scripts/qa-portfolio-navigation.mjs. Follow the PR for CI and live checks. Next review covers the remaining 28 unlinked project entries, 23 missing covers and outstanding media permissions. Keep the issued CV intact.
 
 ## 2026-12-28 · PORT-01 · International enquiries V1
 

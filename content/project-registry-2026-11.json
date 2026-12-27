@@ -259,9 +259,9 @@
       "en": "Ether Fragment",
       "year": "2023",
       "category": "Exhibition",
-      "url": null,
-      "image": "/assets/ether-fragment/ether-fragment-westbund-2023.webp",
-      "note": "待核对正式网页",
+      "url": "https://ewanqian.site/works/ether-fragments/",
+      "image": "/works/ether-fragments/images/ether-fragment-1280.webp",
+      "note": "作品专题与西岸艺博会展映记录",
       "variants": [
         {
           "legacy_id": "ether-fragment-exhibit-2023",
@@ -635,7 +635,7 @@
       "en": "Digital Garden / 西安万象城「数字游园」",
       "year": "2025",
       "category": "Production",
-      "url": null,
+      "url": "https://ewanqian.site/#/projects/digital-garden",
       "image": "/assets/digital-garden/digital-garden-xian-mixc-01.webp",
       "note": "由现有网站生成数据合并；详细来源待清理",
       "variants": []
@@ -682,7 +682,7 @@
       "en": "Rain 新加坡跨年专场",
       "year": "2026",
       "category": "Production",
-      "url": null,
+      "url": "https://ewanqian.site/#/projects/rain-singapore",
       "image": "/assets/rain-singapore/gallery/its-raining-wide-05.webp",
       "note": "由现有网站生成数据合并；详细来源待清理",
       "variants": []
@@ -715,7 +715,7 @@
       "en": "XTEP XDNA / Shanghai Fashion Week",
       "year": "2022",
       "category": "Production",
-      "url": null,
+      "url": "https://ewanqian.site/#/projects/xtep-xdna",
       "image": "/assets/xtep-xdna/xtep-selected-01.webp",
       "note": "由现有网站生成数据合并；详细来源待清理",
       "variants": []
@@ -723,11 +723,11 @@
     {
       "id": "yujiayun-45ping-visual-2025",
       "zh": "余佳运「45㎡」演唱会 宁波站",
-      "en": "余佳运「45㎡」演唱会 宁波站",
+      "en": "Yu Jiayun · 45 m² Concert, Ningbo",
       "year": "2025",
       "category": "Production",
-      "url": null,
-      "image": "/assets/yujiayun-45ping/final-intro-wide/intro-46s-orange-arc.webp",
+      "url": "https://ewanqian.site/#/projects/yujiayun-45m2",
+      "image": "/assets/yujiayun-45ping/final-intro-wide/intro-40s-orange-organic.webp",
       "note": "由现有网站生成数据合并；详细来源待清理",
       "variants": []
     },
@@ -737,7 +737,7 @@
       "en": "ZCOOL CUBE 2021 / HP G8 Workstation Launch",
       "year": "2021",
       "category": "Live",
-      "url": null,
+      "url": "https://ewanqian.site/#/projects/zcool-hp-g8",
       "image": "/assets/zcool-hp-g8/zcool-hp-g8-live-collage.webp",
       "note": "由现有网站生成数据合并；详细来源待清理",
       "variants": []

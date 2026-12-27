@@ -55,3 +55,16 @@
  .page-production .index-heading nav { gap:0 18px; }
  .page-production .index-heading { margin-bottom:16px; }
 }
+.commission-highlights article { display:flex; flex-direction:column; border-top:1px solid var(--line); }
+.commission-highlights .is-current { border-top-color:currentColor; outline-offset:5px; }
+.commission-highlights .practice-title { padding:13px 0 17px; }
+.commission-highlights .is-current .practice-title a { text-decoration:underline; text-underline-offset:5px; }
+.commission-highlights h4 { margin:0; font:500 17px/1.45 var(--font-body); }
+.commission-highlights article > p { margin-bottom:18px; }
+.practice-examples { display:grid; margin-top:auto; }
+.practice-examples a {
+  display:flex; justify-content:space-between; gap:8px; border-top:1px solid var(--line);
+  padding:11px 0; font:400 14px/1.6 var(--font-body); color:#ddd; text-wrap:pretty;
+}
+.practice-examples span { color:#aaa; }
+.practice-examples a:last-child { color:#bdbdbd; }

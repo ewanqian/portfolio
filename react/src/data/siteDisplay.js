@@ -30,7 +30,7 @@ const imageIdOverrides = {
   'lonely-av-live-2023': '/portfolio/assets/raw-library/event-2023-10-lonely-audiovisual-shanghai-broadcast-02.webp',
   'mke-terminal': '/portfolio/assets/mke-terminal/pdf-p02-01.webp',
   'new-media-artist-simulator-2025': '/portfolio/assets/raw-library/project-new-media-artist-simulator-main.webp',
-  'ether-fragment-exhibit-2023': '/portfolio/assets/ether-fragment/ether-fragment-westbund-2023.webp',
+  'ether-fragment-exhibit-2023': '/portfolio/works/ether-fragments/images/ether-fragment-1280.webp',
   'rain-singapore-visual-2026': '/portfolio/assets/rain-singapore/gallery/its-raining-wide-05.webp',
   'sre-realtime-liveset-2026': '/portfolio/assets/sre-realtime-liveset/sre-benchmark-all-visible.webp',
   'shanhaifusheng2-visual-2025': '/portfolio/assets/raw-library/floating-life-ii-performance.webp',
@@ -40,7 +40,7 @@ const imageIdOverrides = {
   'xtep-xdna22aw-visual-2022': '/portfolio/assets/xtep-xdna/xtep-selected-01.webp',
   'zcool-hp-live-2021': '/portfolio/assets/zcool-hp-g8/zcool-hp-g8-live-collage.webp',
   'vrplay-hackathon-visual-2025': '/portfolio/assets/raw-picks/vrplay-keynote-16x9.webp',
-  'yujiayun-45ping-visual-2025': '/portfolio/assets/yujiayun-45ping/final-intro-wide/intro-46s-orange-arc.webp',
+  'yujiayun-45ping-visual-2025': '/portfolio/assets/yujiayun-45ping/final-intro-wide/intro-40s-orange-organic.webp',
   'ufo-terminal': '/portfolio/assets/raw-library/ufo-terminal-drop-flow-creation-camp.webp'
 }
 

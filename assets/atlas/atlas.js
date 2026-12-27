@@ -41,13 +41,13 @@ window.AtlasView = function AtlasView(root, data, options = {}) {
     return Number(b.type==='project'&&y.kind==='project')-Number(a.type==='project'&&x.kind==='project')||y.level-x.level||chronological(x,y)
   })
   const HOME = 'p-microwaves-shanghai-2026'
-  const modes = [['map','星图','Atlas'],['routes','研究线','Research'],['time','时间线','Timeline'],['list','词条索引','Index']]
+  const modes = [['map','轨道','Atlas'],['routes','研究线','Research'],['time','时间线','Timeline'],['list','词条索引','Index']]
   const defaults={id:HOME,mode:'map',line:'',year:'',kind:'',grade:'',q:'',page:0}
   const state={...defaults}
   const param={id:'node',mode:'view'}
   const keys=Object.keys(defaults)
   const pageSize=10
-  let result=[], skyZoom=1, offset={x:0,y:0}, panelOpen=false
+  let result=[], skyZoom=1, maxZoom=4, offset={x:0,y:0}, panelOpen=false
   const href = path => options.offline&&path?.startsWith('/')?'https://ewanqian.site'+path:path
   const image = n => options.image?options.image(n.image):n.image
   const button = (key,value,txt,active=false,more='') => `<button type="button" data-${key}="${esc(value)}" aria-pressed="${active}" ${more}>${txt}</button>`
@@ -152,30 +152,27 @@ window.AtlasView = function AtlasView(root, data, options = {}) {
     </div>`
     options.bind?.(n,container)
   }
-// The seven occupied years have separate columns. Within a year, lateral spacing
-  // separates coincident marks and does not imply a month or a day.
   const anchors={
-    'c-education-hen-an-university-2017-2021':[.57,'数字媒体艺术',.14],
-    'p-zcool-hp-live-2021':[.31,'ZCOOL',.46],
-    'p-matrix-navi-2022':[.77,'矩阵导航',.39],
-    'p-watermusic-multi-visual-2022':[.17,'Water Music',.65],
-    'p-xtep-xdna22aw-visual-2022':[.46,'XTEP',.3],
-    'p-glance-thousand-install-2023':[.64,'一眼万千',.45],
-    'p-ether-fragment-2023':[.25,'以太碎片',.54],
-    'p-vaoe-2023':[.86,'虚拟航线',.76],
-    'p-timer':[.38,'TIMER',.25],
-    'p-drop-flow':[.14,'Drop Flow',.64],
-    'p-derive-2024':[.74,'双城记',.64],
-    'p-kashiwa-titan-2025':[.50,'TITAN',.44],
-    'p-dialogue-of-forms-2025':[.29,'形态的对话',.19],
-    'a-scene-gaussian-scene-shinjuku-greenhouse':[.82,'新宿御苑',.37],
-    'p-microwaves-shanghai-2026':[.23,'月球无需真实存在',.64],
-    'p-no-further-input-required':[.42,'无需进一步输入',.76],
-    'p-reactor-2026':[.64,'REACTOR',.36],
-    'w-restage-re-executable-performance-space':[.87,'ReStage',.79]
+    'c-education-hen-an-university-2017-2021':'数字媒体艺术',
+    'p-zcool-hp-live-2021':'ZCOOL',
+    'p-matrix-navi-2022':'矩阵导航',
+    'p-watermusic-multi-visual-2022':'Water Music',
+    'p-xtep-xdna22aw-visual-2022':'XTEP',
+    'p-glance-thousand-install-2023':'一眼万千',
+    'p-ether-fragment-2023':'以太碎片',
+    'p-vaoe-2023':'虚拟航线',
+    'p-timer':'TIMER',
+    'p-drop-flow':'Drop Flow',
+    'p-derive-2024':'双城记',
+    'p-kashiwa-titan-2025':'TITAN',
+    'p-dialogue-of-forms-2025':'形态的对话',
+    'a-scene-gaussian-scene-shinjuku-greenhouse':'新宿御苑',
+    'p-microwaves-shanghai-2026':'月球无需真实存在',
+    'p-no-further-input-required':'无需进一步输入',
+    'p-reactor-2026':'REACTOR',
+    'w-restage-re-executable-performance-space':'ReStage'
   }
-  const labels=['p-microwaves-shanghai-2026','c-education-hen-an-university-2017-2021','p-timer','p-kashiwa-titan-2025','p-drop-flow','p-glance-thousand-install-2023','w-restage-re-executable-performance-space','p-reactor-2026','p-derive-2024','p-no-further-input-required','p-matrix-navi-2022','p-ether-fragment-2023','p-watermusic-multi-visual-2022','a-scene-gaussian-scene-shinjuku-greenhouse','p-zcool-hp-live-2021','p-dialogue-of-forms-2025','p-vaoe-2023']
-  const shortLabel=n=>en?({'p-microwaves-shanghai-2026':'The Moon','p-kashiwa-titan-2025':'TITAN','w-restage-re-executable-performance-space':'ReStage'}[n.id]||n.en?.split(/[:—/]/)[0].trim()||n.short):anchors[n.id]?.[1]||n.short
+  const shortLabel=n=>en?({'p-microwaves-shanghai-2026':'The Moon','p-kashiwa-titan-2025':'TITAN','w-restage-re-executable-performance-space':'ReStage'}[n.id]||n.en?.split(/[:—/]/)[0].trim()||n.short):anchors[n.id]||n.short
   const random=(key,seed=13)=>{
     for(let i=0;i<key.length;i++)seed=Math.imul(seed^key.charCodeAt(i),16777619)
     seed=Math.imul(seed^(seed>>>16),0x7feb352d)
@@ -197,43 +194,100 @@ window.AtlasView = function AtlasView(root, data, options = {}) {
   function axis(cols,w){
     return `<div class="ax-years">${cols.map(c=>button('year',c.year,c.year,state.year===c.year,`style="left:${100*c.x/w}%;width:${100*c.w/w}%"`)).join('')}</div>`
   }
-  function layout(w,h,cols,route){
-    const pts=new Map(), rail=route?data.lines.filter(l=>!state.line||l.id===state.line):data.lines
+  function layout(w,h,cols){
+    const pts=new Map(), rail=data.lines.filter(l=>!state.line||l.id===state.line)
     const trailIds=new Set(rail.flatMap(l=>l.path))
-    const dated=data.items.filter(n=>n.year&&(!route||trailIds.has(n.id)))
+    const dated=data.items.filter(n=>n.year&&trailIds.has(n.id))
     const delta=16
-    for(const [i,col] of cols.entries()){
+    for(const col of cols){
       const group=dated.filter(o=>o.year===col.year).sort((a,b)=>Number(!!anchors[b.id])-Number(!!anchors[a.id])||b.level-a.level||a.id.localeCompare(b.id))
       const groupPos=[]
       const lane=key=>rail.findIndex(l=>l.id===key)
       for(const n of group){
-        const key=n.id, anchor=anchors[key]
+        const key=n.id
         const j=lane(n.line)===-1?0:lane(n.line)
         const base=(j+.5)/rail.length
-        const bias=route?(rail.length===1?.32+.15*(group.indexOf(n)%3):base):.1+base*.8+.075*Math.sin(j*7+i*1.9)
+        const bias=rail.length===1?.32+.15*(group.indexOf(n)%3):base
         let best,distance=-1
         for(let attempt=0;attempt<52;attempt++){
-          const v=!route&&anchor&&attempt===0
-          const x=col.x+4+(col.w-8)*(v?anchor[2]:random(key,581*attempt+821))
-          const aim=v?anchor[0]:route ? bias+(random(key,attempt*617+9)-.5)*(rail.length===1?.7:.16) : bias+(random(key,attempt*193+333)-.5)*.48
+          const x=col.x+4+(col.w-8)*random(key,581*attempt+821)
+          const aim=bias+(random(key,attempt*617+9)-.5)*(rail.length===1?.7:.16)
           const y=delta+(h-2*delta)*Math.min(.994,Math.max(.006,aim))
           const clearance=Math.min(...groupPos.map(p=>Math.hypot(p.x-x,p.y-y)),Math.min(col.w/2,40))
-          const score=clearance-(route?1.2:.17)*Math.abs(aim-bias)*h
+          const score=clearance-1.2*Math.abs(aim-bias)*h
           if(!best||score>distance){best={n,x,y};distance=score}
-          if(v||clearance>=(w<500?10:21)&&Math.abs(aim-bias)<.12)break
+          if(clearance>=(w<500?10:21)&&Math.abs(aim-bias)<.12)break
         }
         pts.set(key,best);groupPos.push(best)
       }
     }
     return pts
   }
-  function constellation(route=false){
+  // Each item has one primary line. Secondary lines remain searchable and
+  // available in the reader. Positions within a year do not encode a date.
+  function tracks(){
+    const stage=el('#ax-sky')
+    stage.innerHTML=`<div class="ax-lanes">${data.lines.map(l=>button('line',l.id,esc(lineTitle(l)),state.line===l.id,`style="--route:${l.color}"`)).join('')}</div>
+      <div class="ax-plot" role="group" aria-label="${t('按研究线和年份浏览','Browse by research line and year')}"></div>
+      <div id="ax-tip" hidden></div>`
+    const plot=el('.ax-plot')
+    const width=plot.clientWidth
+    if(!width)return
+    const narrow=width<420
+    const pitch=small()?34:26
+    const cells=years.map(year=>data.lines.map(line=>result.filter(n=>n.year===year&&n.line===line.id)))
+    const weight=cells.map(col=>Math.max(1,...col.map(g=>g.length)))
+    const total=weight.reduce((a,b)=>a+b,0)
+    const min=Math.min(width/years.length,narrow?35:56)
+    const widths=weight.map(n=>min+(width-min*years.length)*n/total)
+    const expand=(size,w)=>2**Math.ceil(Math.log2(Math.max(1,size*pitch/w)))
+    maxZoom=Math.max(2,...widths.map((w,i)=>expand(weight[i],w)))
+    skyZoom=Math.min(skyZoom,maxZoom)
+    const linked=new Set((adjacent.get(state.id)||[]).map(a=>a.id))
+    function cell(group,w,line){
+      const needed=expand(group.length,w)
+      const folded=group.length>1&&(skyZoom===1||needed>skyZoom)
+      const selected=group.find(n=>n.id===state.id)
+      const lead=selected||group.find(n=>anchors[n.id])||group[0]
+      const marks=folded?[lead]:group
+      const notes=marks.map((n,index)=>{
+        const active=n.id===state.id
+        const count=folded?group.length:''
+        const label=folded?t(`${n.year} · ${line.title} · 展开 ${count} 条`,`${n.year} · ${line.en} · Expand ${count} entries`):name(n)+' · '+n.year
+        const caption=n===lead&&(active||anchors[n.id])&&w*skyZoom>=76
+        const x=100*(index+.5)/marks.length
+        const cls=linked.has(n.id)?' ax-related':''
+        return `<button class="ax-star${cls}" data-star="${n.id}" aria-label="${esc(label)}" aria-pressed="${active}" tabindex="${active?0:-1}"
+          ${folded?`data-expand="${Math.max(2,needed)}"`:''}><i>${count}</i>${caption?`<span style="--x:${x}%">${esc(shortLabel(n))}</span>`:''}</button>`
+      }).join('')
+      return `<div class="ax-beats" style="--route:${line.color}">${notes}</div>`
+    }
+    plot.innerHTML=years.map((year,i)=>`<div class="ax-measure" style="width:${widths[i]*skyZoom}px">
+      ${button('year',year,year,state.year===year)}
+      ${cells[i].map((group,j)=>cell(group,widths[i],data.lines[j])).join('')}</div>`).join('')
+    el('.ax-hint').textContent=skyZoom===1
+      ?t('点数字展开词条，点轨道名称筛选。','Select a count to expand entries or a line name to filter.')
+      :t('左右拖动浏览，点缩放倍数复位。','Drag sideways to browse. Select the zoom level to reset.')
+    const current=el('.ax-star[aria-pressed="true"]')||el('.ax-star')
+    if(current)current.tabIndex=0
+    plot.scrollLeft=skyZoom===1?0:offset.x
+    plot.onscroll=()=>{if(plot.isConnected){offset.x=plot.scrollLeft;el('#ax-tip').hidden=true}}
+  }
+  function revealTrack(){
+    const current=el('.ax-star[aria-pressed="true"]')
+    if(!current||state.mode!=='map')return
+    const plot=el('.ax-plot')
+    const bounds=plot.getBoundingClientRect(),rect=current.getBoundingClientRect()
+    if(rect.left<bounds.left||rect.right>bounds.right)plot.scrollLeft+=rect.left+rect.width/2-bounds.left-bounds.width/2
+    offset.x=plot.scrollLeft
+  }
+  function researchGraph(){
     const stage=el('#ax-sky')
     if(!stage)return
     const w=Math.max(270,Math.floor(stage.clientWidth)),mobile=w<550
-    const h=route?(mobile?223:263):Math.round(Math.max(mobile?251:337,Math.min(w*.5,465)))
+    const h=mobile?223:263
     const cols=columns(w)
-    const pts=layout(w,h,cols,route)
+    const pts=layout(w,h,cols)
     const eligible=new Set(result.map(n=>n.id))
     const n=byId(state.id)
     const shown=state.line?lines.get(state.line).path:[]
@@ -245,7 +299,7 @@ window.AtlasView = function AtlasView(root, data, options = {}) {
     offset.y=clamp(offset.y,0,h*(scale-1))
     for(const pt of pts.values()){pt.x=Math.round(pt.x*scale-offset.x);pt.y=Math.round(pt.y*scale-offset.y)}
     const axisCols=cols.map(c=>({...c,x:c.x*scale-offset.x,c:c.c*scale-offset.x,w:c.w*scale})).filter(c=>c.c>=0&&c.c<=w)
-    const fence=[],web=[],front=[],stars=[],titles=[]
+    const fence=[],web=[],stars=[],titles=[]
     for(const c of axisCols){
       const x=c.c.toFixed(1)
       fence.push(`<path d="M${x},0v${h}" stroke="#85868b" stroke-width=".6" opacity=".35" stroke-dasharray="1 6"/>`)
@@ -254,31 +308,14 @@ window.AtlasView = function AtlasView(root, data, options = {}) {
         fence.push(`<path d="M${tick},0v${j===5?9:3}" stroke="#83858a" opacity="${j===5?.8:.4}"/>`)
       }
     }
-    // Every segment is either an archive edge or an adjacent pair on an editorial trail.
-    function segment(a,b,color,width,opacity){
-      return `<path d="M${a.x} ${a.y}L${b.x} ${b.y}" stroke="${color}" stroke-width="${width}" opacity="${opacity}"/>`
-    }
-    if(!route){
-      for(const [a,b,type] of data.edges){
-        const left=pts.get(a),right=pts.get(b)
-        if(!left||!right)continue
-        const active=a===selected||b===selected
-        const both=eligible.has(a)&&eligible.has(b)
-        if(active)front.push(segment(left,right,'#f1d9b1',.95,both?.78:.23))
-        else if(both&&type!=='route')web.push(segment(left,right,'#acaeb6',.7,type==='compare'?.13:.23))
-      }
-    }
+    // Connect consecutive stops only, preserving gaps for undated entries.
     for(const l of data.lines){
-      if(route&&state.line&&l.id!==state.line)continue
-      const bright=state.line===l.id
+      if(state.line&&l.id!==state.line)continue
       const points=l.path.map(id=>pts.get(id))
       for(let j=1;j<points.length;j++){
         const a=points[j-1],b=points[j]
         if(!a||!b)continue
-        if(route||bright||eligible.has(a.n.id)&&eligible.has(b.n.id)){
-          const color=route?l.color:bright?'#edc99b':'#bdc3c7'
-          web.push(segment(a,b,color,route||bright?1.3:.88,route?.86:bright?.95:.50))
-        }
+        web.push(`<path d="M${a.x} ${a.y}L${b.x} ${b.y}" stroke="${l.color}" stroke-width="1.3" opacity=".86"/>`)
       }
     }
     for(const {n:o,x,y} of pts.values()){
@@ -286,20 +323,17 @@ window.AtlasView = function AtlasView(root, data, options = {}) {
       if(x<0||y<0||x>w||y>h)continue
       const main=eligible.has(id),linked=focus.has(id)
       const intensity=main?1:linked?.40:.12
-      const bright=active||linked||!!anchors[id]||route
-      const radius=active?4.1:route?3.7:anchors[id]?2.75:linked?2.5:1+o.level*.42
-      const color=active?'#ffd4a2':route?lines.get(state.line||o.line).color:bright?'#fffdf6':'#c3c6ca'
+      const radius=active?4.1:3.7
+      const color=active?'#ffd4a2':lines.get(state.line||o.line).color
       const dot=`<circle r="${radius}" fill="${color}"/>`
-      const rays=(!route&&(active||anchors[id]))?`<path d="M-${radius*3.2} 0H${radius*3.2}M0 -${radius*3.2}V${radius*3.2}" stroke="${color}" stroke-width=".7" opacity=".7"/>`:''
-      const halo=bright&&(!route||active)?`<circle r="${active?29:radius*5}" fill="url(#ax-glow)" opacity="${active?.65:.3}"/>`:''
+      const halo=active?'<circle r="29" fill="url(#ax-glow)" opacity=".65"/>':''
       const target=active?`<circle r="9" stroke="#edc99b" fill="none"/><circle r="16" stroke="#edc99b" fill="none" opacity=".35" stroke-width=".8"/>`:''
-      stars.push(`<g class="ax-star" transform="translate(${x},${y})" data-star="${id}" role="button" tabindex="${active?0:-1}" aria-pressed="${active}" aria-label="${esc(o.title+' · '+o.year)}" opacity="${intensity}">${halo}${rays}${target}${dot}<circle class="ax-hit" r="${mobile?7:9}" fill="transparent"/></g>`)
+      stars.push(`<g class="ax-star" transform="translate(${x},${y})" data-star="${id}" role="button" tabindex="${active?0:-1}" aria-pressed="${active}" aria-label="${esc(name(o)+' · '+o.year)}" opacity="${intensity}">${halo}${target}${dot}<circle class="ax-hit" r="${mobile?7:9}" fill="transparent"/></g>`)
     }
-    const compact=['p-ether-fragment-2023','p-timer','p-kashiwa-titan-2025','p-zcool-hp-live-2021','p-derive-2024','w-restage-re-executable-performance-space','p-glance-thousand-install-2023']
-    const baseLabels=route?(state.line?shown:data.lines.flatMap(l=>l.path.filter(id=>anchors[id]))):mobile?[...compact,...labels]:labels
-    const order=unique([selected,...(state.line?shown:[]),...baseLabels,...result.filter(x=>x.level===3).map(x=>x.id),...result.map(x=>x.id)])
+    const baseLabels=state.line?shown:data.lines.flatMap(l=>l.path.filter(id=>anchors[id]))
+    const order=unique([selected,...baseLabels,...result.filter(x=>x.level===3).map(x=>x.id),...result.map(x=>x.id)])
     const boxes=[]
-    const maxLabels=(route?(mobile?5:11):mobile?7:Math.round(w/59))+(scale>1?3:0)
+    const maxLabels=(mobile?5:11)+(scale>1?3:0)
     for(const id of order){
       const pt=pts.get(id)
       if(!pt||!eligible.has(id)||titles.length>=maxLabels)continue
@@ -326,7 +360,7 @@ window.AtlasView = function AtlasView(root, data, options = {}) {
     }
     stage.innerHTML=axis(axisCols,w)+`<svg class="ax-plot" role="group" aria-label="${t('按年份排列的图谱','Atlas by year')}" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}">
        <defs><radialGradient id="ax-glow"><stop offset="0" stop-color="#fff5d9"/><stop offset=".38" stop-color="#e7e4dc" stop-opacity=".24"/><stop offset="1" stop-color="#989fa4" stop-opacity="0"/></radialGradient></defs>
-       <g aria-hidden="true">${fence.join('')}${web.join('')}${front.join('')}</g>
+       <g aria-hidden="true">${fence.join('')}${web.join('')}</g>
        ${stars.join('')}${titles.join('')}</svg><div id="ax-tip" hidden></div>`
     const top=el('.ax-star[aria-pressed="true"]')
     if(top)top.parentElement.append(top)
@@ -404,9 +438,9 @@ const magnify='<svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true
       <div class="ax-zoom">
         <button data-zoom="-1" aria-label="${t('缩小','Zoom out')}">−</button>
         <button data-zoom="0" aria-label="${t('复位','Reset zoom')}">1×</button>
-        <button data-zoom="1" aria-label="${t('放大星图','Zoom in')}">＋</button>
+        <button data-zoom="1" aria-label="${t('放大','Zoom in')}">＋</button>
       </div></div>
-      <div id="ax-sky"></div>${selectors()}
+      <div id="ax-sky"></div>${route?selectors():'<p class="ax-hint"></p>'}
       ${explanation?`<p class="ax-question">${explanation}</p>`:''}`
   }
   function collect(){
@@ -432,11 +466,14 @@ const magnify='<svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true
   }
   function plot(){
     if(!el('#ax-sky'))return
-    constellation(state.mode==='routes')
+    if(state.mode==='map')tracks()
+    else {maxZoom=4;researchGraph()}
     const labels=root.querySelectorAll('[data-zoom]')
     labels[0].disabled=skyZoom<=1
     labels[1].textContent=skyZoom+'×'
-    labels[2].disabled=skyZoom>=4
+    labels[1].title=t('复位','Reset zoom')
+    labels[1].setAttribute('aria-label',skyZoom+'× · '+labels[1].title)
+    labels[2].disabled=skyZoom>=maxZoom
     el('#ax-sky').classList.toggle('can-pan',skyZoom>1)
   }
   function place(selector,force=false){
@@ -465,6 +502,7 @@ const magnify='<svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true
     collect()
     state.page=Math.max(0,Math.floor(result.findIndex(n=>n.id===id)/pageSize))
     draw(true)
+    revealTrack()
     if(open){
       if(small())place('#ax-detail',true)
       else if(options.offline)place('.ax-file',true)
@@ -488,9 +526,21 @@ const magnify='<svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true
     }
     draw(true)
   }
-function zoom(delta,pivot){
+  function zoom(delta,pivot){
     const svg=el('.ax-plot')
     if(!svg)return
+    if(state.mode==='map'){
+      const next=delta?Math.max(1,Math.min(maxZoom,skyZoom*(delta>0?2:.5))):1
+      const current=el('.ax-star[aria-pressed="true"]')?.getBoundingClientRect()
+      const x=current&&current.left+current.width/2-svg.getBoundingClientRect().left
+      const visible=x>=0&&x<=svg.clientWidth
+      const anchor=pivot?.x??(visible?x:svg.clientWidth/2)
+      offset.x=next===1?0:(svg.scrollLeft+anchor)*next/skyZoom-anchor
+      skyZoom=next
+      plot()
+      if(!pivot&&visible)revealTrack()
+      return
+    }
     const factor=delta?Math.min(4,Math.max(1,skyZoom+delta)):1
     for(const key of ['x','y']){
       const v=pivot?.[key]??(key==='x'?svg.clientWidth:svg.clientHeight)/2
@@ -523,14 +573,16 @@ function zoom(delta,pivot){
   }
   let previous='',pan=null,ignoreClick=0
   root.addEventListener('click',e=>{
-    if(performance.now()<ignoreClick)return
+    if(performance.now()<ignoreClick&&e.target.closest('.ax-plot'))return
     const control=e.target.closest('[data-star],button')
     if(!control||control.closest('.ax-edit'))return
     const d=control.dataset,action=d.action
     if(d.star||d.node){
       if(control.classList.contains('ax-row'))previous=d.node
+      if(d.expand)skyZoom=Number(d.expand)
       if(d.star&&!result.some(n=>n.id===d.star))skyZoom=1
       select(d.star||d.node,!!d.node||state.mode==="routes")
+      if(d.star&&e.detail===0)el('.ax-star[aria-pressed="true"]')?.focus({preventScroll:true})
     }else if(d.step){
       const stops=lines.get(state.line).path
       const next=stops[stops.indexOf(state.id)+Number(d.step)]
@@ -585,6 +637,7 @@ function zoom(delta,pivot){
     if(!e.target.matches('.ax-input input')||e.isComposing)return
     const start=e.target.selectionStart
     state.q=e.target.value
+    skyZoom=1
     panelOpen=false;state.page=0
     collect()
     // Retain the active field and its selection while replacing the list.
@@ -605,9 +658,15 @@ function zoom(delta,pivot){
     remember(true);options.onChange?.(state.id)
   })
   root.addEventListener('keydown',e=>{
+    if(e.target.closest('#ax-sky,.ax-zoom')&&['+','=','-','0'].includes(e.key)){
+      e.preventDefault()
+      zoom(e.key==='0'?0:e.key==='-'?-1:1)
+      if(!e.target.isConnected)el('.ax-star[tabindex="0"]')?.focus({preventScroll:true})
+      return
+    }
     const star=e.target.closest('.ax-star')
     if(!star)return
-    if(e.key==='Enter'||e.key===' '){e.preventDefault();select(star.dataset.star);return}
+    if(star.tagName!=='BUTTON'&&(e.key==='Enter'||e.key===' ')){e.preventDefault();select(star.dataset.star);return}
     const vector={ArrowRight:[1,0],ArrowLeft:[-1,0],ArrowUp:[0,-1],ArrowDown:[0,1]}[e.key]
     if(!vector)return
     e.preventDefault()
@@ -626,7 +685,7 @@ function zoom(delta,pivot){
     }
   })
   root.addEventListener('wheel',e=>{
-    if(!e.ctrlKey||!e.target.closest('.ax-plot'))return
+    if(!(e.ctrlKey||e.metaKey)||!e.target.closest('.ax-plot'))return
     const bounds=el('.ax-plot').getBoundingClientRect()
     e.preventDefault()
     zoom(-Math.sign(e.deltaY),{x:e.clientX-bounds.left,y:e.clientY-bounds.top})
@@ -652,7 +711,7 @@ function zoom(delta,pivot){
   root.addEventListener('touchend',finish)
   root.addEventListener('touchcancel',finish)
   root.addEventListener('pointerdown',e=>{
-    if(skyZoom===1||!e.target.closest('.ax-plot')||e.button!==0)return
+    if(skyZoom===1||!e.target.closest('.ax-plot')||e.button!==0||state.mode==='map'&&e.pointerType==='touch')return
     pan={x:e.clientX,y:e.clientY,offset:{...offset},id:e.pointerId,drag:false}
   })
   root.addEventListener('pointermove',e=>{
@@ -660,7 +719,9 @@ function zoom(delta,pivot){
       const x=pan.x-e.clientX,y=pan.y-e.clientY
       if(!pan.drag&&Math.hypot(x,y)<4)return
       if(!pan.drag)root.setPointerCapture(e.pointerId)
-      pan.drag=true;offset={x:pan.offset.x+x,y:pan.offset.y+y}
+      pan.drag=true
+      if(state.mode==='map'){el('.ax-plot').scrollLeft=pan.offset.x+x;return}
+      offset={x:pan.offset.x+x,y:pan.offset.y+y}
       plot();return
     }
     const tip=el('#ax-tip')
@@ -668,7 +729,8 @@ function zoom(delta,pivot){
     const key=e.target.closest('[data-star]')?.dataset.star
     if(!key||e.pointerType==='touch'){tip.hidden=true;return}
     const n=byId(key),rect=el('#ax-sky').getBoundingClientRect()
-    tip.textContent=`${name(n)}　${date(n)} / ${type(n)}`
+    const group=e.target.closest('[data-expand]')
+    tip.textContent=group?group.getAttribute('aria-label'):`${name(n)}　${date(n)} / ${type(n)}`
     tip.hidden=false;tip.style.left=Math.max(0,Math.min(rect.width-tip.offsetWidth,e.clientX-rect.left+10))+'px'
     tip.style.top=Math.max(5,e.clientY-rect.top-tip.offsetHeight-15)+'px'
   })
@@ -679,7 +741,7 @@ function zoom(delta,pivot){
   if(!options.offline)window.addEventListener('popstate',()=>{panelOpen=false;skyZoom=1;restore();draw()})
   let lastWidth
   new ResizeObserver(()=>{
-    if(lastWidth!==root.clientWidth){lastWidth=root.clientWidth;plot()}
+    if(lastWidth!==root.clientWidth){lastWidth=root.clientWidth;plot();revealTrack()}
   }).observe(root)
   restore()
   if(!options.offline&&state.mode==='list'&&!new URLSearchParams(location.search).has('node'))state.id=''

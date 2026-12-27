@@ -231,3 +231,49 @@
  .ax .ax-cap small{font-size:12px}
  .ax .ax-rows .ax-row{column-gap:6px}
 }
+
+/* Atlas overview: fixed line names, a shared horizontally zoomable year axis. */
+.ax .ax-zoom{border:1px solid var(--rule);border-radius:5px;gap:0}
+.ax .ax-zoom button{min-width:42px;line-height:40px}
+.ax .ax-zoom [data-zoom="0"]{font-size:13px;border-inline:1px solid var(--rule)}
+.ax .ax-zoom button:hover:not(:disabled){background:#222426}
+.ax-map #ax-sky{--row:76px;display:grid;grid-template-columns:124px minmax(0,1fr)}
+.ax-lanes,.ax-measure{display:grid;grid-auto-rows:var(--row)}
+.ax-lanes{padding-top:36px}
+.ax .ax-lanes button{font-size:14px;color:var(--hint);line-height:1.4;padding-right:12px;display:flex;align-items:center;gap:10px;text-wrap:balance}
+.ax .ax-lanes button::before{content:"";width:3px;height:20px;flex:none;background:var(--route)}
+.ax .ax-lanes button[aria-pressed=true]{color:var(--route)}
+.ax-map .ax-plot{display:flex;overflow-x:auto;touch-action:pan-x pan-y;overscroll-behavior-x:contain;scrollbar-width:thin;scrollbar-color:#585a5d transparent}
+.ax-measure{flex:none;grid-template-rows:36px}
+.ax .ax-measure [data-year]{position:sticky;left:0;right:0;justify-self:center;font-size:14px;color:#c5c6c6;line-height:36px}
+.ax .ax-measure [data-year][aria-pressed=true]{color:var(--light);text-decoration:underline;text-underline-offset:6px}
+.ax-beats{display:flex;position:relative;align-items:center;background:linear-gradient(var(--rule),var(--rule)) center/100% 1px no-repeat}
+.ax-beats::before{content:"";position:absolute;left:50%;height:100%;border-left:1px dashed #282a2c}
+.ax .ax-beats button{flex:1;display:grid;place-items:center;height:44px;color:var(--route)}
+.ax .ax-beats .ax-star i{display:grid;place-items:center;font:12px/1 var(--num);width:8px;height:8px;background:var(--route);opacity:.75;border-radius:50%;z-index:1}
+.ax .ax-beats [data-expand] i{width:25px;height:25px;background:var(--paper);border:1px solid color-mix(in srgb,var(--route) 60%,var(--paper));opacity:1}
+.ax .ax-beats .ax-star span{position:absolute;top:calc(50% + 18px);width:min(130px,100% - 8px);left:clamp(4px,var(--x) - 65px,100% - 134px);font-size:13px;color:var(--hint);text-align:center;white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
+.ax .ax-beats button:hover i{opacity:1;outline:1px solid var(--route);outline-offset:1px}
+.ax .ax-beats button:is(:focus-visible,[aria-pressed=true]) i{background:var(--route);color:var(--paper);opacity:1;outline:1px solid var(--route);outline-offset:3px}
+.ax .ax-beats button.ax-related:not([data-expand]) i{width:11px;height:11px;opacity:1}
+.ax .ax-beats button[aria-pressed=true] span{color:var(--route)}
+.ax .ax-beats button:focus-visible{outline-offset:-2px}
+.ax .ax-hint{font-size:13px;color:var(--hint);margin-top:14px;padding:12px 0;border-block:1px solid var(--rule)}
+@media(max-width:1100px){
+ .ax-map #ax-sky{--row:68px;grid-template-columns:100px minmax(0,1fr)}
+ .ax .ax-lanes button{font-size:13px;gap:7px}
+}
+@media(max-width:570px){
+ .ax-map #ax-sky{--row:54px;grid-template-columns:86px minmax(0,1fr)}
+ .ax .ax-measure [data-year],.ax .ax-lanes button,.ax .ax-hint{font-size:12px}
+ .ax .ax-lanes button{gap:5px;padding-right:5px;text-wrap:pretty}
+ .ax .ax-beats .ax-star span{font-size:12px;top:calc(50% + 12px)}
+ .ax .ax-beats [data-expand] span{display:none}
+ .ax .ax-hint{margin-top:6px;padding:9px 0}
+ .ax .ax-zoom button{min-width:40px}
+}
+@media(max-width:355px){
+ .ax-map #ax-sky{grid-template-columns:76px minmax(0,1fr)}
+ .ax .ax-zoom button{min-width:36px}
+ .ax .ax-cap>span{display:none}
+}

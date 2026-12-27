@@ -8,7 +8,7 @@ const { chromium } = await import(
 )
 const origin = (process.env.QA_ORIGIN || 'http://127.0.0.1:4173').replace(/\/$/, '')
 const browser = await chromium.launch({ executablePath: process.env.CHROME_BIN || undefined, headless: true })
-const ids = ['works', 'reading', 'previous-works', 'production', 'about', 'artist-links']
+const ids = ['works', 'previous-works', 'production', 'reading', 'about', 'artist-links']
 try {
   for (const [width, height] of [
     [390, 844],
@@ -59,6 +59,18 @@ try {
         assert.ok(rect.y >= 54 && rect.y < height, id + ' at ' + rect.y)
         assert.equal(await nav.isVisible(), !mobile)
       }
+      assert.deepEqual(await page.locator('.r05-content > section[id]').evaluateAll(els => els.map(e => e.id)), ids)
+      for (const id of ['live', 'studio', 'space']) {
+        await page.locator('.practice-index a[href$="#' + id + '"]').click()
+        const column = page.locator('.commission-highlights article.is-current')
+        await column.waitFor()
+        assert.equal(await column.getAttribute('id'), id)
+        await page.waitForFunction(id => document.activeElement.id === id, id)
+        const pos = await column.boundingBox()
+        assert.ok(pos.y >= 54 && pos.y < height)
+        assert.equal(await column.locator('nav a').count(), 4)
+        await page.goBack()
+      }
       await page.goto(origin + '/#/archive')
       const search = page.locator('input[type="search"]')
       await search.waitFor()
@@ -84,6 +96,10 @@ try {
       for (const term of ['外滩', 'Izel Yang', 'TIMER']) {
         await search.fill(term)
         assert.ok((await rows.count()) > 0, term)
+      }
+      for (const alias of ['余佳运', 'Yu Jiayun', '45m2', '45 m²', 'MRI']) {
+        await search.fill(alias)
+        assert.ok(await page.locator('[data-record-id="yujiayun-45ping-visual-2025"]').isVisible(), alias)
       }
       await search.fill('zzzzzzzzzz')
       await page.locator('.archive-empty button').click()

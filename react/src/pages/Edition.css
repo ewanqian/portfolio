@@ -23,3 +23,20 @@
 .artist-extended {margin:18px 0 25px}
 .artist-extended summary {width:fit-content;cursor:pointer;font-size:16px;line-height:2;text-decoration:underline;text-underline-offset:5px}
 #about .artist-extended p {margin:18px 0;font-size:clamp(16px,1.22vw,19px);line-height:1.95;max-width:44em}
+
+.practice-index {
+  display:flex; flex-wrap:wrap; gap:0 clamp(16px,3vw,46px);
+  border-block:1px solid var(--line); margin-top:30px;
+}
+.r05-content .practice-index a, .research-more summary {
+  color:#d9d9d6; font:400 15px/1.5 var(--font-body); padding:14px 0; cursor:pointer;
+}
+.practice-index span { color:#aaa; }
+.research-more { border-top:1px solid var(--line); }
+.research-more summary { width:fit-content; }
+@media(max-width:560px) {
+  .practice-index { margin-top:22px; }
+  .r05-content .practice-index a { font-size:14px; }
+  :lang(en) .practice-index { display:grid; gap:0; }
+  :lang(en) .practice-index a { display:flex; justify-content:space-between; padding:11px 0; }
+}

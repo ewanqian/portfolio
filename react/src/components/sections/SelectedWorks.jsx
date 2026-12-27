@@ -1,3 +1,5 @@
+import { Link } from 'react-router-dom'
+import { practice } from '../../data/practice'
 import { display } from '../../data/edition.js'
 import works from '../../data/generated/works'
 import { getWorkTargetUrl } from '../../data/siteDisplay'
@@ -24,7 +26,7 @@ function ProjectGrid({ items, language, featured = false }) {
         return (
           <article key={work.id} data-work-id={work.id} className="selected-project-card editorial-work-card">
             <a href={url} className="selected-project-thumb editorial-work-image" aria-label={title} tabIndex={-1}>
-              <WorkCover editorial work={work} title={title} lazy={!featured} />
+              <WorkCover editorial work={work} title={title} lazy={!featured} preview />
             </a>
             <div className="selected-project-content editorial-work-copy">
               <h3>
@@ -60,6 +62,13 @@ export default function SelectedWorks({ part = 'all' }) {
           <a href="#/works">{zh ? '全部作品' : 'All works'} ↗</a>
         </div>
         <ProjectGrid items={selected.slice(0, 2)} featured language={language} />
+        <nav className="practice-index" aria-label={zh ? '按合作方向查看案例' : 'Commissions by format'}>
+          {practice.map(item => (
+            <Link to={'/production#' + item.id} key={item.id}>
+              {item[language]} <span aria-hidden="true">↗</span>
+            </Link>
+          ))}
+        </nav>
       </div>
     </section>
   )
@@ -67,7 +76,7 @@ export default function SelectedWorks({ part = 'all' }) {
     <section id="previous-works" className="selected-projects-section editorial-work-section r05-section">
       <div className="container">
         <div className="editorial-work-heading">
-          <h2>{zh ? '作品与现场' : 'Works & live sets'}</h2>
+          <h2>{zh ? '现场与系列作品' : 'Live sets & series'}</h2>
           <a href="#/archive">{zh ? '查看档案' : 'Archive'} ↗</a>
         </div>
         <ProjectGrid items={older.filter((w) => !production.has(w.id))} language={language} />
@@ -78,7 +87,7 @@ export default function SelectedWorks({ part = 'all' }) {
     <section id="production" className="selected-projects-section editorial-work-section r05-section">
       <div className="container">
         <div className="editorial-work-heading">
-          <h2>{zh ? '合作制作' : 'Collaborative production'}</h2>
+          <h2>{zh ? '空间与舞台影像' : 'Space & stage'}</h2>
           <a href="#/production">{zh ? '项目与邀约' : 'Projects & enquiries'} ↗</a>
         </div>
         <ProjectGrid items={older.filter((w) => production.has(w.id))} language={language} />
