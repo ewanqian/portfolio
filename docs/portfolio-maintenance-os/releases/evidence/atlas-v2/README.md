@@ -17,7 +17,7 @@ Each row shows desktop before / after followed by mobile before / after. Tablet 
 ## Review decisions
 
 - Atlas uses five lines and 22 year clusters. The densest cell becomes individual entries with zoom. At full expansion 163 dated entries are selectable. The index keeps eight undated entries, with 171 items and 276 connections overall. Drag, pinch, keyboard, filter, reset and history were exercised from 320 to 1440 pixels.
-- The first two works retain their original order. Live series and spatial commissions now precede the writing. Three essays open the list. Five remain expandable. Visitors can jump directly to performance, studio or exhibition examples. In the 1440 px Chinese sample the initial local transfer fell from 3.51 to 2.01 MB with responsive image delivery. The original image links remain unchanged.
+- The first two works retain their original order. Live series and spatial commissions now precede the writing. Three essays open the list. Five remain expandable. Visitors can jump directly to performance, studio or exhibition examples. In the 1440 px Chinese sample the initial local transfer fell from 3.51 to 2.32 MB with optimised home images. The original image links remain unchanged.
 - The Ningbo opening uses the 00:40 MRI still. The Shanghai audience recording stays separate. The exhibition record uses the artist’s image and the West Bund mark. HERO DOME shows four original scene frames. Venue production and live VJ credits are distinct. The performance documentation and third-party test photos are excluded.
 - The editions of Drop Flow carry separate personnel and video links. Five existing React features and one exhibition feature now have explicit registry routes. The 52 project IDs, 61 CV entries and issued PDFs remain intact.
 
@@ -26,3 +26,5 @@ Each row shows desktop before / after followed by mobile before / after. Tablet 
 Local production build, site evidence home shard, navigation (ten locale and width combinations), invitations, practice smoke, portfolio OS, graph, preservation, media, Atlas, PDF, release consistency and 213 local responses passed. The public wording scan still flags 43 source matches. The memory scan still flags 148 legacy compiled files. Both sets match the base after line numbers are removed. The media review still has 56 attribution and permission items. No rights grant is inferred from the automated checks.
 
 Re-run scripts/qa-practice.mjs with QA_ORIGIN set to the preview, then to the custom domain. Verify the three anchors, two feature pages, per-frame proportions and Atlas zoom after propagation. Attach CI and post-deploy results to the release review. Safari, video service availability and rights review are separate checks.
+
+The first CI run correctly rejected the small homepage renditions. Five covers now use 1280 px sources at the same aspect ratios. The unmodified homepage quality check passed on both screen sizes after the change.

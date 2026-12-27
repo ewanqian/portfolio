@@ -26,9 +26,7 @@ function ProjectGrid({ items, language, featured = false }) {
         return (
           <article key={work.id} data-work-id={work.id} className="selected-project-card editorial-work-card">
             <a href={url} className="selected-project-thumb editorial-work-image" aria-label={title} tabIndex={-1}>
-              <WorkCover editorial work={work} title={title} lazy={!featured}
-                sizes={featured ? '(max-width:760px) 100vw, (max-width:1050px) 50vw, 38vw'
-                  : '(max-width:760px) 100vw, (max-width:1050px) 33vw, 25vw'} />
+              <WorkCover editorial work={work} title={title} lazy={!featured} preview />
             </a>
             <div className="selected-project-content editorial-work-copy">
               <h3>

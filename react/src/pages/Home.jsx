@@ -37,7 +37,7 @@ function HomeInfo() {
           {zh ? '关于' : 'About'}
         </h2>
           <a href={edition.portrait} aria-label={zh?'打开艺术家肖像原图':'View original artist portrait'}>
-            <img src={edition.portrait} srcSet={homeImages[edition.portrait]} sizes="260px" alt="钱誉文 / Ewan Qian" width="1290" height="1290" loading="lazy" />
+            <img src={homeImages[edition.portrait] || edition.portrait} alt="钱誉文 / Ewan Qian" width="1290" height="1290" loading="lazy" />
           </a>
         </div>
         <div className="home-info-copy">
