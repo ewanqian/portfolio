@@ -79,7 +79,7 @@ export default function SelectedWorks({ part = 'all' }) {
       <div className="container">
         <div className="editorial-work-heading">
           <h2>{zh ? '合作制作' : 'Collaborative production'}</h2>
-          <a href="#/production">{zh ? '制作档案' : 'Production records'} ↗</a>
+          <a href="#/production">{zh ? '项目与邀约' : 'Projects & enquiries'} ↗</a>
         </div>
         <ProjectGrid items={older.filter((w) => production.has(w.id))} language={language} />
       </div>

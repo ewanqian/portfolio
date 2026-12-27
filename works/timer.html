@@ -157,14 +157,37 @@
       color: var(--text);
     }
 
-    .project-hero {
-      margin-bottom: 24px;
+    main > .section:first-child { padding-top: 24px; }
+    .timer-lead {
+      display: grid;
+      grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+      align-items: center;
+      gap: clamp(24px, 4vw, 64px);
+      margin: 0 0 36px;
     }
 
-    .project-hero img {
-      width: 100%;
-      border-radius: 0;
-      border: 1px solid var(--line);
+    .timer-lead .project-title { margin-top: 0; }
+    .timer-lead .project-intro { margin-bottom: 0; }
+    .project-hero img { width: 100%; height: auto; object-fit: contain; }
+    .project-hero [hidden] { display: none; }
+    .timer-actions { display: flex; align-items: center; gap: 6px 22px; flex-wrap: wrap; margin-top: 10px; }
+    .timer-actions button, .timer-direct {
+      font: inherit;
+      font-size: 14px;
+      color: var(--text);
+      border: none;
+      background: none;
+      padding: 10px 0;
+      cursor: pointer;
+    }
+    .timer-direct { color: var(--muted); }
+    .timer-actions button::before { content: '▶' / ''; font-size: 11px; margin-right: 8px; }
+    .timer-actions button[aria-expanded="true"]::before { content: '×' / ''; }
+    .timer-actions button[aria-expanded="true"] .play,
+    .timer-actions button[aria-expanded="false"] .close { display: none; }
+    .timer-actions button:hover, .timer-direct:hover { text-decoration: underline; text-underline-offset: 3px; }
+    @media (max-width: 880px) {
+      .timer-lead { grid-template-columns: minmax(0, 1fr); }
     }
 
     .project-title {
@@ -320,18 +343,13 @@
     }
 
     .video-embed {
-      margin: 32px 0;
-      border-radius: 0;
-      overflow: hidden;
-      border: 1px solid var(--line);
-    }
-
-    .video-embed .iframe-container {
-      aspect-ratio: 16/9;
+      /* Keep the controls in place when switching between the still and the video. */
+      aspect-ratio: 1412 / 1155;
       background: #000;
     }
 
     .video-embed iframe {
+      display: block;
       width: 100%;
       height: 100%;
       border: 0;
@@ -461,22 +479,27 @@
     <section class="section">
       <a href="../index.html#works" class="back-link" id="back-link">← 返回首页 / 代表作品</a>
 
-      <div class="project-hero">
-        <img src="../assets/home/archive-timer-clean.webp" alt="TIMER 控时者" />
-      </div>
+      <div class="timer-lead">
+        <div class="project-hero">
+          <img id="timer-still" src="../assets/home/timer-loading-access-2-poster.webp" alt="TIMER · 加载…权限 2 · 2024" width="1412" height="1155" fetchpriority="high" />
+          <div class="video-embed" id="timer-player" hidden></div>
+          <div class="timer-actions">
+            <button type="button" id="timer-toggle" aria-expanded="false" aria-controls="timer-player" hidden>
+              <span class="play" data-lang-zh="加载演出录像" data-lang-en="Load performance video">加载演出录像</span>
+              <span class="close" data-lang-zh="关闭播放器" data-lang-en="Close player">关闭播放器</span>
+            </button>
+            <a class="timer-direct" href="https://www.bilibili.com/video/BV1sWNWeVEVB/" target="_blank" rel="noreferrer" data-lang-zh="在哔哩哔哩观看 ↗" data-lang-en="Watch on Bilibili ↗">在哔哩哔哩观看 ↗</a>
+          </div>
+        </div>
+        <div>
+          <h1 class="project-title" id="project-title">TIMER | 控时者</h1>
+          <p class="project-subtitle" id="project-subtitle">时间结构 / 音画关系 / 感知节奏 / 现场状态切换</p>
 
-      <div class="video-embed">
-        <div class="iframe-container">
-          <iframe src="//player.bilibili.com/player.html?isOutside=true&aid=113957796909268&bvid=BV1sWNWeVEVB&cid=28249359622&p=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
+          <p class="project-intro" id="project-intro">
+              <strong>控时者 TIMER</strong> 系列围绕时间结构、音画关系与感知节奏展开，持续处理声音如何进入图像之中，并成为组织空间、切换状态与重新分配注意力的材料。它更关心声音如何在图像之中建立一种结构性的时间感。
+          </p>
         </div>
       </div>
-
-      <h1 class="project-title" id="project-title">TIMER | 控时者</h1>
-      <p class="project-subtitle" id="project-subtitle">时间结构 / 音画关系 / 感知节奏 / 现场状态切换</p>
-
-      <p class="project-intro" id="project-intro">
-          <strong>控时者 TIMER</strong> 系列围绕时间结构、音画关系与感知节奏展开，持续处理声音如何进入图像之中，并成为组织空间、切换状态与重新分配注意力的材料。它更关心声音如何在图像之中建立一种结构性的时间感。
-      </p>
 
       <div class="project-info">
         <div class="info-item">
@@ -536,7 +559,7 @@
         <h2 id="spatial-archive-heading" style="font-size: 26px; margin: 0 0 16px; letter-spacing: -0.03em;">高斯空间归档 / Spatial Archive</h2>
         <div class="spatial-archive-grid">
           <div class="iframe-container">
-            <iframe id="viewer" allow="fullscreen; xr-spatial-tracking" src="https://superspl.at/s?id=b9ec0173" title="Timer Gaussian 0531"></iframe>
+            <iframe id="viewer" loading="lazy" allow="fullscreen; xr-spatial-tracking" src="https://superspl.at/s?id=b9ec0173" title="Timer Gaussian 0531"></iframe>
           </div>
           <div class="spatial-archive-copy">
             <p id="spatial-archive-paragraph-1">
@@ -664,6 +687,29 @@
     };
   </script>
   <script src="../assets/scripts/legacy-language.js"></script>
+  <script>
+    (() => {
+      const toggle = document.getElementById('timer-toggle');
+      const player = document.getElementById('timer-player');
+      const still = document.getElementById('timer-still');
+      toggle.hidden = false;
+      toggle.addEventListener('click', () => {
+        const opening = player.hidden;
+        player.hidden = !opening;
+        still.hidden = opening;
+        toggle.setAttribute('aria-expanded', String(opening));
+        if (opening) {
+          const frame = document.createElement('iframe');
+          frame.src = 'https://player.bilibili.com/player.html?isOutside=true&aid=113957796909268&bvid=BV1sWNWeVEVB&cid=28249359622&p=1';
+          frame.title = 'TIMER · Bilibili';
+          frame.allowFullscreen = true;
+          player.appendChild(frame);
+        } else {
+          player.replaceChildren();
+        }
+      });
+    })();
+  </script>
 
 </body>
 </html>

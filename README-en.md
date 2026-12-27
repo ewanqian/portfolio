@@ -6,6 +6,16 @@ Ewan Qian is an independent media artist, live visual performer and co-founder o
 
 [Portfolio](https://ewanqian.site/) · [VIRTURA](https://virtura.space/) · [Biography](./about/public-positioning.md)
 
+## Bookings and commissions
+
+[Invite Ewan Qian](mailto:qianewan@gmail.com?subject=Ewan%20Qian%20-%20Project) for live visuals, concert opening films, architectural scans, moving image commissions and workshops.
+
+[Contact VIRTURA through Ewan](mailto:qianewan@gmail.com?subject=VIRTURA%20-%20Project) for audiovisual performances, immersive installations and co-productions. A short description, dates and location are enough to start.
+
+[Selected projects](https://ewanqian.site/#/production) · [Tokyo field scans](https://ewanqian.site/#/production#field) · [@onefive concert visuals and lyric video](https://ewanqian.site/works/onefive-semicolonc.html)
+
+[简体中文](https://ewanqian.site/works/invite/zh.html) · [English](https://ewanqian.site/works/invite/en.html) · [日本語](https://ewanqian.site/works/invite/ja.html) · [한국어](https://ewanqian.site/works/invite/ko.html) · [香港繁中](https://ewanqian.site/works/invite/hk.html) · [台灣繁中](https://ewanqian.site/works/invite/tw.html)
+
 ## Recent works (2026)
 
 - [The Moon Need Not Be Real](https://ewanqian.site/works/microwaves-shanghai-2026/index.html) — live visuals; music by Izel Yang.

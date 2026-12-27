@@ -1,5 +1,9 @@
 # 从这里继续 / Portfolio Resume
 
+## 2026-12-28 · PORT-01 · International enquiries V1
+
+[Review, paired screens and measurements](docs/portfolio-maintenance-os/releases/evidence/invitations-v1/). INT-01 through INT-05 cover bookings, multilingual invitations, individual project credits, performance layouts, VAOE and Tokyo field scans. Build and scoped visual review completed locally. Track hosted checks and production verification on the release pull request. Retain the prior CV publication and outstanding media attribution review.
+
 ## 2026-12-27 · PORT-01 · Artist profile and image credits
 
 [Music collaboration profile handoff](docs/portfolio-maintenance-os/handoffs/2026-12-27-artist-profile.md) · [Bilingual artist introduction](about/media-profile-2026.md). Read before selecting personal press images or reusing UFO Terminal captions. The 719 performance and the 2025 Loading Project trio are distinct. MEDIA-03 now separates personal crystal renders from team case images. The issued CV, web build, Atlas and routes have not been replaced. Continue the existing R10 review and MEDIA-03 checks. Use [local intake](cms/INTAKE.md) for source folders.

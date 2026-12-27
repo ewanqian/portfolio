@@ -1,20 +1,9 @@
-# @onefive「Underground」演出 2023
+# @onefive LIVE 2023 — NO15E MAKER · Underground
 
-> 演艺舞台视觉项目
+| 日期 | 城市 | 场地 |
+| --- | --- | --- |
+| 2023/11/25 | 日本大阪 | Yogibo META VALLEY |
 
----
+分号 C（Semicolon C）· 钱誉文参与舞台视觉制作与工程交付。
 
-## 项目信息
-
-| 项目 | 内容 |
-|------|------|
-| **时间** | 2023/12/21 |
-| **地点** | 日本东京 |
-| **项目** | @onefive「Underground」演出 |
-| **角色** | 视觉制作与工程交付 |
-
----
-
-## 我做了什么
-
-- 视觉制作与工程交付
+[@onefive 官方日程](https://onefive-web.jp/schedule/detail.php?id=1102588) · [系列项目](../works/onefive-semicolonc.html)
