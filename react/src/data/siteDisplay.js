@@ -73,7 +73,18 @@ export function getWorkTargetUrl(work) {
   return originalWorkTarget(work).replace(/^\/portfolio\/(works\/|#\/)/, '/$1')
 }
 
+// Use the archive's permanent project records for projects whose source
+// only supplied a repository file, a press release or an event rules page.
+const productionRecords = {
+  'kashiwa-band-visual-2025': 'kashiwa-band-visual-2025',
+  'shanhaifusheng2-visual-2025': 'shanhaifusheng2-visual-2025',
+  'vrplay-hackathon-visual-2025': 'vrplay-2025',
+  'hallu-resonance-live-2024': 'illusion-resonance-2024',
+}
+
 function originalWorkTarget(work) {
+  if (work?.id === 'ar-shenzhen-resort-2022') return '/works/ar-shenzhen-2022.html'
+  if (productionRecords[work?.id]) return '/works/projects/' + productionRecords[work.id] + '.html'
   if (work?.id === 'obs-symbiosis-2025') return '/works/observation-and-symbiosis.html'
   if (work?.id === 'xtep-xdna22aw-visual-2022') {
     return '/portfolio/#/projects/xtep-xdna'

@@ -1,5 +1,9 @@
 # Website review board / 网站专项维护
 
+## 2026-12-28 · PORT-01 · International enquiries V1
+
+[Review, paired screens and measurements](releases/evidence/invitations-v1/). INT-01 through INT-05 cover bookings, multilingual invitations, individual project credits, performance layouts, VAOE and Tokyo field scans. Build and scoped visual review completed locally. Track hosted checks and production verification on the release pull request. Retain the prior CV publication and outstanding media attribution review.
+
 ## PORT-01 · R10 · Atlas chronology and entry hierarchy
 
 Scope is the Atlas reader and its compatibility path. The earlier circular image layout obscured labels and hid chronology. Replaced it with a year axis, linked marks and a typeset entry. The three alternate views share the same IDs and filters. Editorial paths may cross and continue through undated entries. The graphic leaves those entries off the axis. Dates within a column are not encoded as positions.

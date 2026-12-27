@@ -50,10 +50,10 @@
     "drop-flow": {
       "zh": "Drop Flow / 滴流",
       "en": "Drop Flow",
-      "context": "2024–2025 · 杭州双年展",
-      "contextEn": "2024–2025 · Hangzhou Biennale",
-      "role": "团队合作",
-      "roleEn": "Collective work",
+      "context": "2025 · 上海 UFO Terminal",
+      "contextEn": "2025 · UFO Terminal, Shanghai",
+      "role": "VIRTURA · 环幕视听现场",
+      "roleEn": "VIRTURA · Panoramic live performance",
       "cover": "/assets/home/hero-dropflow-ufo-2025.webp"
     },
     "timer": {
@@ -61,8 +61,8 @@
       "en": "TIMER",
       "context": "2024 · UFO Terminal",
       "contextEn": "2024 · UFO Terminal",
-      "role": "团队合作",
-      "roleEn": "Collective work",
+      "role": "VIRTURA · 视听作品",
+      "roleEn": "VIRTURA · Audiovisual work",
       "cover": "/assets/home/timer-loading-access-2-poster.webp"
     },
     "kashiwa-titan-2025": {
@@ -160,6 +160,61 @@
         }
       ],
       "record": "live-026-2026"
+    }
+  },
+  "archiveNotes": {
+    "kashiwa-band-visual-2025": {
+      "zh": "CAN Festival · 舟山",
+      "en": "KASHIWA Daisuke · CAN Festival, Zhoushan",
+      "summary": "2025 年 10 月，钱誉文为柏大辅乐队在舟山 CAN Festival 的演出制作影像，担任现场 VJ。",
+      "summaryEn": "Ewan Qian created and performed live visuals for KASHIWA Daisuke and his band at CAN Festival in Zhoushan in October 2025."
+    },
+    "shanhaifusheng2-visual-2025": {
+      "zh": "山海浮生 II · 爱丁堡",
+      "en": "Shanhai Fusheng II · Edinburgh",
+      "summary": "钱誉文参与旁观剧场《山海浮生 II》爱丁堡演出的部分舞台影像制作与工程交付。",
+      "summaryEn": "For the Edinburgh production of Shanhai Fusheng II, Ewan Qian created selected stage visuals and prepared files for playback."
+    },
+    "westbund-ambient-visual-2025": {
+      "zh": "西岸漩心 · 上海",
+      "en": "Round a Clock · Shanghai",
+      "summary": "2025 年 8 月，钱誉文为上海西岸漩心的 Round a Clock 活动制作了大屏待机画面与环境影像。",
+      "summaryEn": "For Round a Clock on Shanghai’s West Bund in August 2025, Ewan Qian created ambient visuals and a holding image for the main screen."
+    },
+    "illusion-resonance-2024": {
+      "zh": "幻觉共振",
+      "en": "Illusion Resonance · THE BOXX",
+      "summary": "2024 年 6 月，钱誉文与水门汀合作，在上海 THE BOXX 的沉浸式投影空间演出，负责现场视觉。",
+      "summaryEn": "Ewan Qian performed live visuals with the ambient music group 水门汀 in the immersive projection space at THE BOXX, Shanghai, in June 2024."
+    },
+    "vrplay-2025": {
+      "zh": "WORLD REMIX XR 黑客松",
+      "en": "WORLD REMIX XR Hackathon",
+      "summary": "钱誉文为 2025 年 VR Play 黑客松设计主视觉。光盘与磁带的图形贯穿动态影像、印刷品与活动现场。",
+      "summaryEn": "Ewan Qian designed the visual identity for the 2025 VR Play hackathon, carrying motifs from CDs and cassettes across motion graphics, print and event graphics."
+    },
+    "semicolon-c-onefive": {
+      "zh": "@onefive · 分号 C",
+      "en": "Concert visuals and lyric video · Semicolon C",
+      "summary": "钱誉文参与分号 C 的舞台视觉及歌词视频制作。2023 年为大阪 Underground 与东京 Overground 两场演出制作视觉，2024 年参与《ショコラブ / ChocoLove》官方歌词视频制作。",
+      "summaryEn": "With Semicolon C, Ewan Qian worked on visuals for Underground in Osaka and Overground in Tokyo in 2023, followed by the official ChocoLove lyric video in 2024.",
+      "presentations": {
+        "onefive-chocolove-video-2024": [
+          "ショコラブ / ChocoLove · 歌词视频 / Lyric video",
+          "chocolove",
+          "2024.01"
+        ],
+        "onefive-overground-visual-2023": [
+          "Overground · 东京 / Tokyo · EX THEATER ROPPONGI",
+          "overground",
+          "2023.12.21"
+        ],
+        "onefive-underground-visual-2023": [
+          "Underground · 大阪 / Osaka · Yogibo META VALLEY",
+          "underground",
+          "2023.11.25"
+        ]
+      }
     }
   }
 }

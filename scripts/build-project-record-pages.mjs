@@ -11,7 +11,7 @@ import {gallery} from './project-gallery.mjs';
 import path from 'node:path';
 const ROOT=process.cwd();
 const read=p=>JSON.parse(fs.readFileSync(path.join(ROOT,p),'utf8'));
-const edition=read('content/web-edition.json').projects;
+const {projects: edition, archiveNotes}=read('content/web-edition.json');
 const registry=read('content/project-registry-2026-11.json').projects;
 const evidence=read('database/evidence-reconciliation-2026-11.json').projects;
 const records=read('content/cv-records-2026-11.json').records;
@@ -32,7 +32,8 @@ for(const p of registry){
  ids.add(p.id);
  const ev=evidenceById.get(p.id);
  const card=edition[p.id]?.record ? edition[p.id] : null;
- const summary=card?.summary || (!isDraft(p.note)?p.note:'本档案保存项目的名称、关联呈现及公开出处。媒体与详细说明以对应作品资料为准。');
+ const note=archiveNotes?.[p.id];
+ const summary=note?.summary || card?.summary || (!isDraft(p.note)?p.note:'本档案保存项目的名称、关联呈现及公开出处。媒体与详细说明以对应作品资料为准。');
  const authors=Array.isArray(p.authors)?p.authors.join(' / '):'';
  const mediaInfo=mediaById.get(p.id);
  const caption=mediaInfo?.caption_zh?'<figcaption>'+esc(mediaInfo.caption_zh)+'</figcaption>':'';
@@ -45,11 +46,30 @@ for(const p of registry){
  const urls=sourceEntries.length?'<ul class="entries">'+sourceEntries.map(s=>'<li><a href="'+esc(s.url)+'" target="_blank" rel="noopener">'+esc(new URL(s.url).hostname)+'</a><span class="rowmeta">公开来源 / '+esc(s.kind||'reference')+'</span></li>').join('')+'</ul>':'<p>本条目暂未附独立公开来源；公开署名以现有项目记录为准。</p>';
  const relatedCV=cv.length?'<ul class="entries">'+cv.map(r=>'<li><a href="../records/'+esc(r.id)+'.html">'+esc(card?.record===r.id ? r.cv_zh||r.zh : r.zh)+'</a><span class="rowmeta">'+esc(r.year)+' · '+esc(r.section)+'</span></li>').join('')+'</ul>':'<p>没有单独绑定到此项目的履历事件；查看完整 CV 索引。</p>';
  const variantsHTML=variants.length?'<ul class="entries">'+variants.map(v=>{
+  const presentation=note?.presentations?.[v.legacy_id];
+  if(presentation){
+   const [name,anchor,date]=presentation;
+   return '<li><a href="'+esc(p.url+'#'+anchor)+'">'+esc(name)+'</a><span class="rowmeta">'+esc(date)+'</span></li>';
+  }
   const title=esc(v.title||v.legacy_id);
   const url=validUrl(v.url)?v.url:null;
   return '<li>'+(url?'<a href="'+esc(url)+'">'+title+'</a>':title)+'<span class="rowmeta">'+esc(v.year||'')+(url?'':' · 历史关联版本，具体关系以原始资料为准')+'</span></li>';
  }).join('')+'</ul>':'<p>暂无另外登记的版本。</p>';
  let html='<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+esc(p.zh)+' / '+esc(p.en)+' — Ewan Qian Archive</title><meta name="description" content="'+esc(summary.slice(0,165))+'"><meta name="archive-project-id" content="'+esc(p.id)+'"><link rel="canonical" href="https://ewanqian.site/works/projects/'+esc(p.id)+'.html"><style>'+css+'</style></head><body>'+MARK+'<div class="wrap"><nav><a href="../../">EWAN QIAN / 钱誉文</a><span><a href="../cv.html">CV</a>　<a href="../archive-2026.html">PROJECT ARCHIVE</a></span></nav><header><div class="eyebrow">PERMANENT PROJECT RECORD · '+esc(p.id)+'</div><h1>'+esc(p.zh)+'<small>'+esc(p.en)+'</small></h1><p class="summary">'+esc(summary)+'</p><div class="meta"><span>'+esc(p.year)+'</span><span>'+esc(p.category||'Archive')+'</span>'+(authors?'<span>Authors / '+esc(authors)+'</span>':'')+'</div>'+cover+'<div class="links">'+direct+'<a href="../archive-2026.html#'+esc(p.id)+'">项目索引 / Archive index</a><a href="../cv-records.html">履历记录 / CV records</a></div></header><main><section class="section"><h2>Presentations / 关联呈现</h2><div>'+variantsHTML+'</div></section><section class="section"><h2>CV / 履历</h2><div>'+relatedCV+'</div></section><section class="section"><h2>Sources / 公开来源</h2><div><p class="eyebrow">来源网址仅支持其原文具体陈述，不自动证明每项个人职责或奖项等级。</p>'+urls+'</div></section></main><footer>Portfolio OS · 本项目身份固定，媒体与展示可持续更新。 <a href="../archive-2026.html">返回项目存档</a></footer></div></body></html>\n';
+ if(note){
+  const section=(name,content)=>'<section class="section"><h2>'+name+'</h2><div>'+content+'</div></section>';
+  const title=esc(note.zh)+'<small lang="en">'+esc(note.en)+'</small>';
+  const resources=[
+   variants.length ? section('关联呈现 / Presentations',variantsHTML.replaceAll(' · 历史关联版本，具体关系以原始资料为准','')) : '',
+   cv.length ? section('履历 / CV',relatedCV) : '',
+   sourceEntries.length ? section('项目资料 / Resources',urls) : ''
+  ].join('');
+  html=html.replace(/<title>.*?<\/title>/,'<title>'+esc(note.zh)+' / '+esc(note.en)+' — Ewan Qian</title>')
+           .replace(/<div class="eyebrow">PERMANENT PROJECT RECORD .*?<\/h1>/,
+                    '<div class="eyebrow">EWAN QIAN　/　钱誉文</div><h1>'+title+'</h1>')
+           .replace('<div class="meta">','<p class="summary" lang="en">'+esc(note.summaryEn)+'</p><div class="meta">')
+           .replace(/<main>.*?<\/footer>/,'<main>'+resources+'</main><footer><a href="../../#/production">合作项目 / Commissions</a>　<a href="../../#/production#contact">联系 / Contact</a></footer>');
+ }
  if(card){
   if(!cv.some(r=>r.id===card.record))throw Error('Missing edition record for '+p.id);
   const publication=fs.readdirSync('content/writings').filter(n=>n.endsWith('.json')).map(n=>read('content/writings/'+n)).find(w=>w.status==='published'&&w.projects?.includes(p.id));

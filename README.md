@@ -6,6 +6,16 @@
 
 [个人官网](https://ewanqian.site/) · [VIRTURA](https://virtura.space/) · [个人简介](./about/public-positioning.md)
 
+## 演出邀约与项目委托
+
+[邀请钱誉文](mailto:qianewan@gmail.com?subject=Ewan%20Qian%20-%20Project)　现场视觉、演唱会开场影片、建筑扫描与空间影像、工作坊。
+
+[与 VIRTURA 合作](mailto:qianewan@gmail.com?subject=VIRTURA%20-%20Project)　视听演出、沉浸装置与联合创作，由钱誉文接洽。
+
+[项目与署名](./projects/projects-credits-full.md) · [东京实地扫描](https://ewanqian.site/#/production#field) · [@onefive 演出及歌词影像](https://ewanqian.site/works/onefive-semicolonc.html)
+
+[简体中文](https://ewanqian.site/works/invite/zh.html) · [English](https://ewanqian.site/works/invite/en.html) · [日本語](https://ewanqian.site/works/invite/ja.html) · [한국어](https://ewanqian.site/works/invite/ko.html) · [香港繁中](https://ewanqian.site/works/invite/hk.html) · [台灣繁中](https://ewanqian.site/works/invite/tw.html)
+
 ## 2026 近期作品
 
 - [月球无需真实存在](https://ewanqian.site/works/microwaves-shanghai-2026/index.html) — 现场视觉，音乐：Izel Yang。

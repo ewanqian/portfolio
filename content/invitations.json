@@ -1,0 +1,212 @@
+{
+  "en": {
+    "lang": "en",
+    "locale": "en_US",
+    "language": "English",
+    "home": "Home",
+    "languages": "Language",
+    "name": "Ewan Qian",
+    "title": "Bookings & commissions",
+    "personal": "Invite Ewan Qian",
+    "scope": "Live visuals, concert opening films, architectural capture, spatial video and workshops",
+    "brief": "Tell me about the project, dates and location. If available, include a floor plan, screen specifications or a budget range.",
+    "team": "Work with VIRTURA",
+    "group": "Audiovisual performances, immersive installations and co-productions",
+    "via": "Email Ewan about VIRTURA",
+    "selection": "Selected work",
+    "subject": "Ewan Qian · Project inquiry",
+    "teamSubject": "VIRTURA · Collaboration inquiry",
+    "projects": [
+      [
+        "The Moon Need Not Be Real",
+        "The Point Shanghai. Live visuals and real-time control by Ewan Qian. Music by Izel Yang.",
+        "Four projected moons behind the performer at The Point Shanghai"
+      ],
+      [
+        "SYSTEM × Ersha Bauhaus",
+        "3D visuals, architectural capture and reconstruction by Ewan Qian.",
+        "A 3D reconstruction of the former factory at Ersha Bauhaus"
+      ],
+      [
+        "Drop Flow",
+        "VIRTURA at UFO Terminal, Shanghai. Visuals and scene design by Ewan Qian.",
+        "Live visuals on the circular screen at UFO Terminal"
+      ]
+    ]
+  },
+  "zh": {
+    "lang": "zh-CN",
+    "locale": "zh_CN",
+    "language": "简体中文",
+    "home": "首页",
+    "languages": "语言",
+    "name": "钱誉文 Ewan Qian",
+    "title": "演出与合作邀约",
+    "personal": "邀请钱誉文",
+    "scope": "现场视觉、演唱会开场影片、建筑扫描与空间影像、工作坊",
+    "brief": "来信请简述项目、时间和地点。如有场地图、屏幕规格或预算范围，也欢迎一并附上。",
+    "team": "与 VIRTURA 合作",
+    "group": "视听演出、沉浸式装置与联合创作",
+    "via": "通过钱誉文联系团队",
+    "selection": "作品选辑",
+    "subject": "钱誉文 · 个人项目邀约",
+    "teamSubject": "VIRTURA · 团队合作邀约",
+    "projects": [
+      [
+        "《月球无需真实存在》",
+        "现场视觉与实时控制。音乐由 Izel Yang 创作。",
+        "上海 The Point 演出者身后的四个月亮"
+      ],
+      [
+        "SYSTEM × 二砂包豪斯",
+        "三维视觉、空间采集与重建。",
+        "二砂包豪斯厂房的三维重建影像"
+      ],
+      [
+        "滴流",
+        "VIRTURA 在上海 UFO Terminal 的演出。钱誉文负责视觉与场景设计。",
+        "上海 UFO Terminal 环幕演出现场"
+      ]
+    ]
+  },
+  "ja": {
+    "lang": "ja",
+    "locale": "ja_JP",
+    "language": "日本語",
+    "home": "ホーム",
+    "languages": "言語",
+    "name": "銭誉文 Ewan Qian",
+    "title": "出演・制作のご依頼",
+    "personal": "銭誉文へのご依頼",
+    "scope": "ライブ映像、コンサートのオープニング映像、建築の3Dスキャン、空間映像、ワークショップ",
+    "brief": "企画の概要、日程、開催地をお知らせください。会場図やスクリーンの仕様、ご予算の目安があれば、併せてお送りください。",
+    "team": "VIRTURAへのご相談",
+    "group": "オーディオビジュアル・パフォーマンス、没入型インスタレーション、共同制作",
+    "via": "窓口の銭誉文にメールを送る",
+    "selection": "主な作品",
+    "subject": "銭誉文への出演・制作のご依頼",
+    "teamSubject": "VIRTURAとの共同制作・出演のご相談",
+    "projects": [
+      [
+        "月は実在しなくてもいい",
+        "ライブ映像とリアルタイム制御を銭誉文が担当。音楽はIzel Yang。",
+        "上海のThe Pointで演者の背後に並ぶ四つの月"
+      ],
+      [
+        "SYSTEM × 二砂バウハウス",
+        "3DCG、空間計測、3D再構成。",
+        "かつての工場内部を3Dで再構成した映像"
+      ],
+      [
+        "Drop Flow",
+        "上海のUFO TerminalでのVIRTURAの公演。銭誉文が映像と空間演出を担当。",
+        "上海のUFO Terminalの円形スクリーンに映し出された映像"
+      ]
+    ]
+  },
+  "ko": {
+    "lang": "ko",
+    "locale": "ko_KR",
+    "language": "한국어",
+    "home": "홈",
+    "languages": "언어",
+    "name": "Ewan Qian",
+    "title": "공연 및 제작 문의",
+    "personal": "Ewan Qian에게 작업 의뢰",
+    "scope": "라이브 비주얼, 콘서트 오프닝 영상, 건축물 3D 스캔, 공간 영상, 워크숍",
+    "brief": "프로젝트 개요와 일정, 장소를 알려 주세요. 공간 도면이나 스크린 사양, 예상 예산이 있다면 함께 보내 주세요.",
+    "team": "VIRTURA와 협업하기",
+    "group": "오디오비주얼 공연, 몰입형 설치 작업, 공동 제작",
+    "via": "Ewan Qian에게 팀 협업 문의",
+    "selection": "주요 작품",
+    "subject": "Ewan Qian 개인 작업 의뢰",
+    "teamSubject": "VIRTURA 협업 제안",
+    "projects": [
+      [
+        "달은 실재할 필요가 없다",
+        "Ewan Qian이 라이브 비주얼과 실시간 제어를 맡고 Izel Yang이 음악을 맡았다.",
+        "상하이 The Point 공연장 무대 뒤에 나란히 뜬 네 개의 달"
+      ],
+      [
+        "SYSTEM × 얼사 바우하우스",
+        "3D 비주얼, 공간 스캔 및 3D 재구성.",
+        "얼사 바우하우스의 옛 공장을 3D로 재구성한 영상"
+      ],
+      [
+        "Drop Flow",
+        "상하이 UFO Terminal에서 열린 VIRTURA의 공연. Ewan Qian이 비주얼과 공간 연출을 맡았다.",
+        "상하이 UFO Terminal의 원형 스크린에 펼쳐지는 공연 영상"
+      ]
+    ]
+  },
+  "hk": {
+    "lang": "zh-HK",
+    "locale": "zh_HK",
+    "language": "繁中（香港）",
+    "home": "主頁",
+    "languages": "語言",
+    "name": "錢譽文 Ewan Qian",
+    "title": "演出及合作邀請",
+    "personal": "邀請錢譽文",
+    "scope": "現場視覺設計、演唱會開場短片、建築掃描、空間影像及工作坊",
+    "brief": "歡迎來函簡介計劃、日期及地點。如有場地平面圖、屏幕規格或預算範圍，可一併附上。",
+    "team": "與 VIRTURA 合作",
+    "group": "視聽演出、沉浸式裝置及聯合製作",
+    "via": "經錢譽文聯絡團隊",
+    "selection": "作品選輯",
+    "subject": "錢譽文 · 個人項目邀請",
+    "teamSubject": "VIRTURA · 團隊合作邀請",
+    "projects": [
+      [
+        "《月球無需真實存在》",
+        "錢譽文負責現場視覺及實時操控，音樂由 Izel Yang 創作。",
+        "上海 The Point 表演者身後的四個月亮"
+      ],
+      [
+        "SYSTEM × 二砂包豪斯",
+        "三維視覺、空間掃描及重建。",
+        "二砂包豪斯廠房的三維重建影像"
+      ],
+      [
+        "滴流",
+        "VIRTURA 於上海 UFO Terminal 演出。錢譽文負責視覺及場景設計。",
+        "上海 UFO Terminal 環幕演出現場"
+      ]
+    ]
+  },
+  "tw": {
+    "lang": "zh-TW",
+    "locale": "zh_TW",
+    "language": "繁中（台灣）",
+    "home": "首頁",
+    "languages": "語言",
+    "name": "錢譽文 Ewan Qian",
+    "title": "演出與合作邀約",
+    "personal": "邀請錢譽文",
+    "scope": "現場視覺設計、演唱會開場影片、建築掃描、空間影像與工作坊",
+    "brief": "來信請簡述計畫內容、日期與地點。若已有場地平面圖、螢幕規格或預算範圍，也歡迎一併提供。",
+    "team": "與 VIRTURA 合作",
+    "group": "聲像演出、沉浸式裝置與共同創作",
+    "via": "透過錢譽文聯繫團隊",
+    "selection": "作品選輯",
+    "subject": "錢譽文 · 個人專案邀約",
+    "teamSubject": "VIRTURA · 團隊合作邀約",
+    "projects": [
+      [
+        "《月球無需真實存在》",
+        "錢譽文負責現場視覺與即時控制，音樂由 Izel Yang 創作。",
+        "上海 The Point 表演者身後的四個月亮"
+      ],
+      [
+        "SYSTEM × 二砂包豪斯",
+        "3D 視覺、空間掃描與重建。",
+        "二砂包豪斯廠房的 3D 重建影像"
+      ],
+      [
+        "滴流",
+        "VIRTURA 在上海 UFO Terminal 的演出，錢譽文負責視覺與場景設計。",
+        "上海 UFO Terminal 環形螢幕演出現場"
+      ]
+    ]
+  }
+}

@@ -47,8 +47,8 @@
 | 25/05 | `future-string-tianhua-2025` | 中央音乐学院王楚婷博士毕业音乐会 | Audiovisual 新媒体视觉制作 | Beijing | Stage | done | - | - | [doc](./future-string-tianhua-2025.md) | doc / standard / db-only |
 | 24/06 | `hallu-resonance-live-2024` | THE BOXX「幻觉共振」沉浸式视听演出 | 视觉演出执行 | Shanghai THE BOXX | Live | done | - | - | [doc](./hallu-resonance-live-2024.md) | doc / standard / db-only |
 | 24/01 | `onefive-chocolove-video-2024` | @onefive「ChocoLove」Official Lyric Video | 视频制作 | Official Release | Video | done | - | - | [doc](./onefive-chocolove-video-2024.md) | doc / standard / db-only |
-| 23/12 | `onefive-underground-visual-2023` | @onefive Underground | 视觉制作 | Japan | Stage | done | - | - | [doc](./onefive-underground-visual-2023.md) | doc / standard / db-only |
-| 23/11 | `onefive-overground-visual-2023` | @onefive Overground | 视觉制作 | Japan | Stage | done | - | - | [doc](./onefive-overground-visual-2023.md) | doc / standard / db-only |
+| 23/12 | `onefive-overground-visual-2023` | @onefive Overground | 视觉制作 | Tokyo, Japan | Stage | done | - | - | [doc](./onefive-overground-visual-2023.md) | doc / standard / db-only |
+| 23/11 | `onefive-underground-visual-2023` | @onefive Underground | 视觉制作 | Osaka, Japan | Stage | done | - | - | [doc](./onefive-underground-visual-2023.md) | doc / standard / db-only |
 | 23/10 | `lonely-av-live-2023` | 上海广播艺术中心「孤独？」 | 舞台视觉 | Shanghai | Stage | done | - | - | [doc](./lonely-av-live-2023.md) | doc / standard / db-only |
 | 22/11 | `watermusic-multi-visual-2022` | CHINATIME Hamburg《Water Music》 | 多媒体视觉 | Hamburg, Germany | Stage | done | - | - | [doc](./watermusic-multi-visual-2022.md) | doc / standard / db-only |
 | 22/10 | `xiexindance-sixiang-gong-visual-2022` | 谢欣舞蹈剧场《四相》《汞》 | 影像视觉制作 | 上海国际舞蹈中心 | Stage | done | - | - | [doc](./xiexindance-sixiang-gong-visual-2022.md) | doc / standard / db-only |

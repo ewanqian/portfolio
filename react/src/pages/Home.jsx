@@ -15,6 +15,17 @@ import { artistProfile } from '../data/artistProfile'
 const layout = new URLSearchParams(window.location.search).get('layout')
 const mode = ['feature','index','reader'].includes(layout) ? layout : edition.layout
 
+function invitationLocale(lang) {
+  const locale = navigator.language.toLowerCase()
+  if (lang === 'zh') {
+    if (/^zh-(?:hant-)?(?:hk|mo)/.test(locale)) return 'hk'
+    if (locale.startsWith('zh-tw') || locale.startsWith('zh-hant')) return 'tw'
+    return 'zh'
+  }
+  if (/^(ja|ko)(-|$)/.test(locale)) return locale.slice(0,2)
+  return 'en'
+}
+
 function HomeInfo() {
   const { language } = useLanguage()
   const zh = language === 'zh'
@@ -136,6 +147,10 @@ function HomeDirectory() {
   return (
     <aside className={'r05-directory' + (expanded ? ' is-expanded' : '')} onKeyDown={dismiss}>
       <Hero />
+      <nav className="invitation-links" aria-label={zh ? '项目邀约' : 'Enquiries'}>
+        <Link to="/production#contact">{zh ? '演出与委托' : 'Bookings & commissions'} ↗</Link>
+        <a href={'/works/invite/' + invitationLocale(language) + '.html'} lang="en">Languages ↗</a>
+      </nav>
       <button
         type="button"
         ref={trigger}
@@ -165,7 +180,7 @@ function HomeDirectory() {
           <Link to="/cv">{zh ? '履历' : 'CV'} / PDF</Link>
           <Link to="/archive">{zh ? '完整档案' : 'Archive'}</Link>
           <a href="/works/atlas.html">{zh ? '个人图谱' : 'Atlas'}</a>
-          <Link to="/gaussian-scenes">{zh ? '空间样本' : 'Spatial studies'}</Link>
+          <Link to="/production#field">{zh ? '实地扫描' : 'Field scans'}</Link>
         </div>
       </div>
     </aside>

@@ -213,6 +213,18 @@ function projectRow(item, language) {
   }
 }
 function extraRow(item, language) {
+  const onefive = {
+    'onefive-chocolove-video-2024': ['ChocoLove / ショコラブ', 'chocolove', '官方歌词视频', 'Official lyric video'],
+    'onefive-overground-visual-2023': ['Overground', 'overground', '东京 · EX THEATER ROPPONGI', 'Tokyo · EX THEATER ROPPONGI'],
+    'onefive-underground-visual-2023': ['Underground', 'underground', '大阪 · Yogibo META VALLEY', 'Osaka · Yogibo META VALLEY'],
+  }[item.id]
+  if (onefive) return {
+    title: '@onefive · ' + onefive[0],
+    label: language === 'zh' ? '分号 C' : 'Semicolon C',
+    description: onefive[language === 'zh' ? 2 : 3],
+    url: '/works/onefive-semicolonc.html#' + onefive[1],
+    search: [item.title, item.role, onefive[2], onefive[3], '分号 C', 'Semicolon C'],
+  }
   if (item.source === 'history') return { title: item.title, label: item.role, description: item.context }
   const event = linkedPresentations.get(item.id)
   const context = event && localizeNode(event, language)
