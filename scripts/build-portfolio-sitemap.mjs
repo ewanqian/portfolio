@@ -7,7 +7,10 @@ const read=p=>JSON.parse(fs.readFileSync(path.join(ROOT,p),'utf8'));
 const projects=read('content/project-registry-2026-11.json').projects;
 const records=read('content/cv-records-2026-11.json').records;
 const paths=new Set(['/','/works/cv.html','/works/archive-2026.html','/works/cv-records.html']);
-for(const id of Object.keys(read('content/invitations.json'))) paths.add('/works/invite/'+id+'.html');
+for(const id of Object.keys(read('content/invitations.json'))) {
+ paths.add('/works/invite/'+id+'.html');
+ paths.add('/works/selection/'+id+'.html');
+}
 for(const p of projects){
  paths.add('/works/projects/'+p.id+'.html');
  if(p.url?.startsWith(site+'/')){

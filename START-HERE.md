@@ -1,4 +1,8 @@
 # 从这里继续 / Portfolio Resume
+## 2026-12-28 · PORT-01 · Regional artist selection V3
+
+[Reader and screen comparison](docs/portfolio-maintenance-os/releases/evidence/cv-selection-v3/). Six regional editions share a keyed selection with 44 entries, 36 credits and five digital works. See content/artist-selection.json, scripts/build-artist-selection.mjs and scripts/qa-artist-selection.mjs. Keep the November release separate. Reconcile the Hamburg and Migu source wording before adding those two case links. Existing media review and full-site localisation remain open. Check the PR for CI and live status.
+
 ## 2026-12-28 · PORT-01 · Personal Atlas and invitations V2
 
 [Visual review and measurements](docs/portfolio-maintenance-os/releases/evidence/atlas-v2/). Five zoomable tracks, 171 entries, three booking paths, two new artist features, linked film and exhibition records. Home keeps the eight covers ahead of writing. See scripts/qa-practice.mjs and scripts/qa-portfolio-navigation.mjs. Follow the PR for CI and live checks. Next review covers the remaining 28 unlinked project entries, 23 missing covers and outstanding media permissions. Keep the issued CV intact.
