@@ -29,10 +29,14 @@
 
 《滴流 Drop Flow》是我近年来围绕空间生成、沉浸式图像、身体表演与感知迁移展开的重要系列节点之一。该项目不只是单一屏幕影像，而是将大屏、身体、空间关系与观看状态一起组织起来，让图像从"被看见"转向"被进入"。
 
-## 外部观看入口
+## 杭州双年展开幕演出
 
-- [Bilibili｜滴流 Drop Flow | 上海 UFO Terminal 未知终端](https://www.bilibili.com/video/BV1PREczgEzC/?spm_id_from=333.1387.upload.video_card.click&vd_source=cb242067ab3ab2bc069ca22e37a86032)
-- [Bilibili｜DROPFLOW 2 AUDIOVISUAL in Rooooooom719 排练现场](https://www.bilibili.com/video/BV1HZgBzWEre/?spm_id_from=333.1387.homepage.video_card.click&vd_source=cb242067ab3ab2bc069ca22e37a86032)
+- [Bilibili｜杭州双年展开幕演出《滴流》](https://www.bilibili.com/video/BV1rsoWBkEMv/)
+
+## 上海 UFO Terminal 的两个版本
+
+- 《滴流》2.0 创作营实录　[Bilibili｜滴流 Drop Flow | 上海 UFO Terminal 未知终端](https://www.bilibili.com/video/BV1PREczgEzC/?spm_id_from=333.1387.upload.video_card.click&vd_source=cb242067ab3ab2bc069ca22e37a86032)
+- 《滴流》3.0 现场排练　[Bilibili｜DROPFLOW 2 AUDIOVISUAL in Rooooooom719 排练现场](https://www.bilibili.com/video/BV1HZgBzWEre/?spm_id_from=333.1387.homepage.video_card.click&vd_source=cb242067ab3ab2bc069ca22e37a86032)
 
 ## 系列入口
 

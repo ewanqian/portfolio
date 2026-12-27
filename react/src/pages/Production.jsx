@@ -1,5 +1,6 @@
 import { useState } from 'react'
-import { Link } from 'react-router-dom'
+import { practice } from '../data/practice'
+import { Link, useLocation } from 'react-router-dom'
 import Header from '../components/layout/Header'
 import Footer from '../components/layout/Footer'
 import works from '../data/generated/works'
@@ -10,7 +11,7 @@ import { localizeWork } from '../i18n/content.js'
 import { display } from '../data/edition.js'
 import './Production.css'
 
-const featured = ['titan', 'system-ersha-2026', 'china-ai-gala-2026']
+const featured = practice.map(item => item.work)
 const catalogue = sortWorksForArchive(pickWorksByIds(works, productionWorkIds))
 const address = 'qianewan@gmail.com'
 
@@ -62,26 +63,36 @@ function Contact({ zh }) {
 
 function ProjectExamples({ language }) {
   const zh = language === 'zh'
-  const captions = zh ? [
-    '与柏大辅、村田有希合作。线条从钢琴前的折角纱幕延伸至乐手身后的透明屏。',
-    '为《时间是空间恒久的观察者》采集郑州二砂包豪斯厂房的空间数据，完成三维重建及部分视觉制作。',
-    '与 VIRTURA 合作，为开场秀制作机器人影像与机械臂视觉。'
-  ] : [
-    'For KASHIWA Daisuke and Yuki Murata’s performance, projected lines extended from angled scrims in front of the piano to a transparent screen behind the musicians.',
-    'Ewan scanned the Ersha Bauhaus factory in Zhengzhou, reconstructed the building and produced part of the 3D imagery for SYSTEM’s film.',
-    'Working with VIRTURA, Ewan created robot imagery and mechanical arm visuals for the opening show.'
-  ]
+  const { hash } = useLocation()
+  const captions = {
+    titan: zh
+      ? '与柏大辅、村田有希合作。线条从钢琴前的折角纱幕延伸至乐手身后的透明屏。'
+      : 'For KASHIWA Daisuke and Yuki Murata’s performance, projected lines extended from angled scrims in front of the piano to a transparent screen behind the musicians.',
+    'china-ai-gala-2026': zh
+      ? '与 VIRTURA 合作，为开场秀制作机器人影像与机械臂视觉。'
+      : 'Working with VIRTURA, Ewan created robot imagery and mechanical arm visuals for the opening show.',
+    'system-ersha-2026': zh
+      ? '为《时间是空间恒久的观察者》采集郑州二砂包豪斯厂房的空间数据，完成三维重建及部分视觉制作。'
+      : 'Ewan scanned the Ersha Bauhaus factory in Zhengzhou, reconstructed the building and produced part of the 3D imagery for SYSTEM’s film.',
+  }
   return <section id="projects" className="commission-section">
     <h2>{zh ? '合作选录' : 'Selected commissions'}</h2>
     <div className="commission-highlights">
-      {pickWorksByIds(works, featured).map((work, i) => {
+      {practice.map(item => {
+        const work = works.find(w => w.id === item.work)
         const row = display(work.id)
-        return <article key={work.id}>
+        return <article key={item.id} id={item.id} className={hash === '#' + item.id ? 'is-current' : ''}>
+          <h3 className="practice-title"><Link to={'/production#' + item.id}>{item[language]}</Link></h3>
           <a href={getWorkTargetUrl(work)}>
             <div className="commission-frame"><img src={row.cover || getDisplayImage(work)} alt="" loading="lazy" /></div>
-            <h3>{row[language]} ↗</h3>
+            <h4>{row[language]} ↗</h4>
           </a>
-          <p>{captions[i]}</p>
+          <p>{captions[work.id]}</p>
+          <nav className="practice-examples" aria-label={item[language]}>
+            {item.examples.map(([url, cn, en]) =>
+              <a key={url} href={url}>{zh ? cn : en} <span aria-hidden="true">↗</span></a>)}
+            <Link to="/production#contact">{item.action[zh ? 0 : 1]} ↑</Link>
+          </nav>
         </article>
       })}
     </div>

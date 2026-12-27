@@ -49,7 +49,11 @@ for (const r of records) {
   const sourceLinks=sourceUrls.map(u=>'<a href="'+escape(u)+'" rel="noopener" target="_blank">'+escape(new URL(u).hostname)+'</a>').join(' ');
   const projectLinks=parent.map(p=>'<a href="../projects/'+escape(p.id)+'.html">'+escape(p.zh)+'</a>').join(' ');
   const coverProject=parent.find(p=>p.image && mediaByProject.has(p.id));
-  const cover=coverProject?'<figure><img loading="lazy" src="'+escape(coverProject.image)+'" alt="'+escape(coverProject.zh)+'" style="display:block;max-width:100%;max-height:440px;object-fit:contain"><figcaption class="sources">关联母项目影像；不一定是此条活动的现场照片。</figcaption></figure>':'';
+  const media=mediaByProject.get(coverProject?.id);
+  const caption=media?.media_role==='artwork_still' && media.caption_zh && media.caption_en
+    ? escape(media.caption_zh)+' / <span lang="en">'+escape(media.caption_en)+'</span>'
+    : '关联母项目影像；不一定是此条活动的现场照片。';
+  const cover=coverProject?'<figure><img loading="lazy" src="'+escape(coverProject.image)+'" alt="'+escape(coverProject.zh)+'" style="display:block;max-width:100%;max-height:440px;object-fit:contain"><figcaption class="sources">'+caption+'</figcaption></figure>':'';
   // Old records embedded a separate cover outside the generated block.
   // Keep the registered figure, including its caption, as the single image.
   if (cover) html = html.replace(/<section class="section"><h2>Project image \/ 项目影像<\/h2><img class="cover" [^>]*><\/section>/g, '')

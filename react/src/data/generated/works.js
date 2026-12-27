@@ -270,7 +270,11 @@ export default [
         "url": "https://github.com/ewanqian/portfolio/blob/main/projects/drop-flow-visual-2025.md"
       },
       {
-        "text": "看录像",
+        "text": "杭州双年展开幕演出",
+        "url": "https://www.bilibili.com/video/BV1rsoWBkEMv/"
+      },
+      {
+        "text": "上海 UFO Terminal · 滴流 2.0 创作营实录",
         "url": "https://www.bilibili.com/video/BV1PREczgEzC/"
       }
     ],
@@ -331,10 +335,10 @@ export default [
   {
     "id": "ether-fragment-exhibit-2023",
     "title": "Ether Fragment / 西岸艺博会",
-    "subtitle": "数字情感容器线的公开展映节点",
+    "subtitle": "单通道影像 · 西岸艺博会 DREAM·video",
     "years": "2023",
     "type": "exhibition",
-    "summary": "《以太碎片》把扫描环境、点云采样与开放结构感带入西岸艺博会，成为数字情感容器线的重要公开呈现。",
+    "summary": "单通道影像《以太碎片》以扫描环境与点云采样描绘信息在传递中的变化。作品属于「数字情感容器」系列，于 2023 年在上海西岸艺术与设计博览会展映。",
     "practiceLine": "perceptual-environments",
     "tags": [
       "point cloud",
@@ -342,8 +346,8 @@ export default [
       "art fair",
       "emotional container"
     ],
-    "coverImage": "ether-fragment-westbund-2023.webp",
-    "image": "/portfolio/assets/ether-fragment/ether-fragment-westbund-2023.webp",
+    "coverImage": "ether-fragment-1280.webp",
+    "image": "/portfolio/works/ether-fragments/images/ether-fragment-1280.webp",
     "showOnHome": false,
     "relatedNodes": [],
     "relatedWritings": [],
@@ -365,6 +369,10 @@ export default [
     ],
     "repoLink": "https://github.com/ewanqian/portfolio/blob/main/projects/ether-fragment-exhibit-2023.md",
     "links": [
+      {
+        "text": "作品与展映 / Ether Fragment",
+        "url": "/works/ether-fragments/"
+      },
       {
         "text": "项目文档",
         "url": "https://github.com/ewanqian/portfolio/blob/main/projects/ether-fragment-exhibit-2023.md"
@@ -1500,7 +1508,7 @@ export default [
     "subtitle": "舞台视觉与工程交付",
     "years": "2025",
     "type": "concert-performance",
-    "summary": "宁波奥体中心余佳运「45㎡」个人演唱会的舞台视觉制作。完成 Opening 与部分舞台视觉内容，包含《尘埃》开场、《防沉迷系统》、《千禧》、《夏夜入梦前》等歌曲，以及地坪 LED 与多面 PGM 联动的视觉工程交付。",
+    "summary": "宁波奥体中心余佳运「45㎡」个人演唱会的舞台视觉制作。完成开场影片及其中的 MRI 扫描段落，另参与部分舞台视觉制作，包含《尘埃》开场、《防沉迷系统》、《千禧》、《夏夜入梦前》等歌曲，以及地屏 LED 与多面 PGM 联动的视觉工程交付。",
     "practiceLine": "collaborative-performance",
     "tags": [
       "yujiayun",
@@ -1510,8 +1518,8 @@ export default [
       "opening",
       "floor-led"
     ],
-    "coverImage": "intro-46s-orange-arc.webp",
-    "image": "/portfolio/assets/yujiayun-45ping/final-intro-wide/intro-46s-orange-arc.webp",
+    "coverImage": "intro-40s-orange-organic.webp",
+    "image": "/portfolio/assets/yujiayun-45ping/final-intro-wide/intro-40s-orange-organic.webp",
     "showOnHome": true,
     "relatedNodes": [],
     "relatedWritings": [],

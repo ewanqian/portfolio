@@ -14,6 +14,7 @@ const work=new Map(fs.readdirSync(root+'content/works').filter(n=>n.endsWith('.j
   return [projectId(item.id),item]
 }))
 const routes={
+ 'ether-fragment-2023':'works/ether-fragments/',
  'china-ai-gala-2026':'#/projects/china-ai-gala','natgeo-crystal-2026':'#/projects/natgeo-crystal',
  'yujiayun-45ping-visual-2025':'#/projects/yujiayun-45m2','digital-garden-visual-2025':'#/projects/digital-garden',
  'rain-singapore-visual-2026':'#/projects/rain-singapore','xtep-xdna22aw-visual-2022':'#/projects/xtep-xdna',
@@ -48,7 +49,7 @@ export function projectEdition(file,nodes,base){
  const related=Object.entries(edition.projects).find(([,item])=>item.record && file==='works/records/'+item.record+'.html')
  if(related){
    const links=nodes.find(n=>classes(n).includes('linkline'))
-   if(links)links.childNodes=parseFragment('<a href="'+base+'works/projects/'+related[0]+'.html">'+e(related[1].en)+' · 现场图集 / Photographs ↗</a>').childNodes
+   if(links)links.childNodes=parseFragment('<a href="'+base+'works/projects/'+related[0]+'.html">'+e(related[1].en)+(related[1].gallery?.length ? ' · 现场图集 / Photographs' : ' · 作品档案 / Project')+' ↗</a>').childNodes
    return
  }
  const permanent=file.match(/^works\/projects\/([a-z0-9-]+)\.html$/)?.[1]

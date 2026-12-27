@@ -20,7 +20,7 @@ for(const p of ['works/atlas.html','works/cabinet.html','works/timeline.html'])i
 const atlasDir=path.join(ROOT,'works/atlas');
 if(fs.existsSync(atlasDir))for(const name of fs.readdirSync(atlasDir).filter(n=>/^[a-z0-9-]+\.html$/.test(n)))paths.add('/works/atlas/'+name);
 for(const pathSuffix of [
- '/works/field-studies-tokyo/','/works/vaoe.html','/works/onefive-semicolonc.html','/works/system-ersha.html',
+ '/works/hero-dome/','/works/field-studies-tokyo/','/works/vaoe.html','/works/onefive-semicolonc.html','/works/system-ersha.html',
  '/works/observation-and-symbiosis.html','/works/dialogue-of-forms.html',
  '/works/digital-tundra.html','/works/no-further-input-required.html'
 ]){

@@ -1,4 +1,5 @@
 import writings from '../data/generated/writings'
+import { homeImages } from '../data/homeImages.js'
 import edition from '../data/edition.js'
 import './Edition.css'
 
@@ -36,7 +37,7 @@ function HomeInfo() {
           {zh ? '关于' : 'About'}
         </h2>
           <a href={edition.portrait} aria-label={zh?'打开艺术家肖像原图':'View original artist portrait'}>
-            <img src={edition.portrait} alt="钱誉文 / Ewan Qian" width="1290" height="1290" loading="lazy" />
+            <img src={edition.portrait} srcSet={homeImages[edition.portrait]} sizes="260px" alt="钱誉文 / Ewan Qian" width="1290" height="1290" loading="lazy" />
           </a>
         </div>
         <div className="home-info-copy">
@@ -67,6 +68,20 @@ function CurrentResearch() {
     const item = writings.find(entry => entry.id === id && entry.articlePath)
     if (item && !entries.includes(item)) entries.push(item)
   }
+  const highlights = ['moon-performance-review-2026', 'reactor-bpm-system-2026', 'entropy-two-screen-2026']
+  const selected = highlights.map(id => entries.find(item => item.id === id)).filter(Boolean)
+  const remaining = entries.filter(item => !selected.includes(item))
+  function article(item) {
+    const title = zh ? item.title : item.titleEn || item.title
+    return (
+      <article key={item.id} className="home-research-note">
+        {item.publicationUrl
+          ? <a href={item.publicationUrl}>{title}</a>
+          : <Link to={'/writing/' + (item.slug || item.id)}>{title}</Link>}
+        <p>{item.date}　{item.status === 'draft' && (zh ? '研究草案 · ' : 'Draft · ')}{zh ? item.summary : item.summaryEn || item.summary}</p>
+      </article>
+    )
+  }
   return (
     <section id="reading" className="home-current-research r05-section" aria-labelledby="home-research-heading">
       <div className="container home-info-grid">
@@ -75,14 +90,11 @@ function CurrentResearch() {
         </h2>
         <div className="home-info-copy home-research-content">
           <div className="home-research-notes">
-            {entries.map(item => (
-              <article key={item.id} className="home-research-note">
-                {item.publicationUrl
-                  ? <a href={item.publicationUrl}>{zh ? item.title : item.titleEn || item.title}</a>
-                  : <Link to={'/writing/' + (item.slug || item.id)}>{zh ? item.title : item.titleEn || item.title}</Link>}
-                <p>{item.date}　{item.status === 'draft' && (zh ? '研究草案 · ' : 'Draft · ')}{zh ? item.summary : item.summaryEn || item.summary}</p>
-              </article>
-            ))}
+            {selected.map(article)}
+            {remaining.length > 0 && <details className="research-more">
+              <summary>{zh ? '另有 ' + remaining.length + ' 篇选文' : remaining.length + ' more selected texts'}</summary>
+              {remaining.map(article)}
+            </details>}
           </div>
           <Link className="home-research-index-link" to="/writing">
             {zh ? '全部文章' : 'All writing'} ↗
@@ -121,9 +133,9 @@ function HomeDirectory() {
   const zh = language === 'zh'
   const entries = [
     ['works', zh ? '近期作品' : 'Recent works'],
+    ['previous-works', zh ? '现场与系列作品' : 'Live sets & series'],
+    ['production', zh ? '空间与舞台影像' : 'Space & stage'],
     ['reading', zh ? '写作与研究' : 'Writing & research'],
-    ['previous-works', zh ? '作品与现场' : 'Works & live sets'],
-    ['production', zh ? '合作制作' : 'Production'],
     ['about', zh ? '关于' : 'About'],
     ['artist-links', zh ? '公开平台' : 'Links'],
   ]
@@ -195,9 +207,9 @@ export default function Home() {
           <HomeDirectory />
           <div className="r05-content">
             <SelectedWorks part="recent" />
-            <CurrentResearch />
             <SelectedWorks part="earlier" />
             <SelectedWorks part="production" />
+            <CurrentResearch />
             <HomeInfo />
             <ArtistLinks />
           </div>
