@@ -2,7 +2,7 @@
 
 ## 2026-12-28 · PORT-01 · International enquiries V1
 
-[Review, paired screens and measurements](docs/portfolio-maintenance-os/releases/evidence/invitations-v1/). INT-01 through INT-05 cover bookings, multilingual invitations, individual project credits, performance layouts, VAOE and Tokyo field scans. Build and scoped visual review completed locally. Track hosted checks and production verification on the release pull request. Retain the prior CV publication and outstanding media attribution review.
+[Review, paired screens and measurements](docs/portfolio-maintenance-os/releases/evidence/invitations-v1/). INT-01 through INT-05 cover bookings, multilingual invitations, individual project credits, performance layouts, VAOE and Tokyo field scans. Build and scoped visual review completed locally. PR #176 passed all 228 comparison samples. Production review found that a fallback returned HTML at the sitemap URL and email protection required scripts. INT-06 copies the existing sitemap and crawler policy into the deployment and preserves the public contact anchors without scripts. The generated markup differs only in delivery comments. Run scripts/qa-invitations.mjs on the custom domain after publication. Retain the prior CV publication and outstanding media attribution review.
 
 ## 2026-12-27 · PORT-01 · Artist profile and image credits
 
