@@ -4,6 +4,7 @@ import path from 'node:path'
 
 const root = fileURLToPath(new URL('../', import.meta.url))
 const copy = JSON.parse(fs.readFileSync(path.join(root, 'content/invitations.json'), 'utf8'))
+const selection = JSON.parse(fs.readFileSync(path.join(root, 'content/artist-selection.json'), 'utf8'))
 const out = path.join(root, 'works/invite')
 fs.mkdirSync(out, {recursive: true})
 const site = 'https://ewanqian.site'
@@ -81,6 +82,7 @@ ${nav}
     ${email(t.via,t.teamSubject)}
   </section>
   <p class="brief">${esc(t.brief)}</p>
+  <a class="mail" href="../selection/${slug}.html">${esc(selection.labels.cv[slug])} · ${esc(selection.labels.credits[slug])} ↗</a>
 </section>
 <section class="works" aria-labelledby="examples">
   <h2 id="examples">${esc(t.selection)}</h2>

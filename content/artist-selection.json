@@ -1,0 +1,1756 @@
+{
+  "edition": "2026",
+  "bio": {
+    "zh": [
+      "钱誉文，视觉艺术家、现场视听表演者，VIRTURA 联合发起人。他的创作横跨数字影像、现场视觉与虚拟建筑。",
+      "钱誉文关注影像如何改变人对空间的感知。2023 年，他在上海举办个展《虚拟航线》，将四组影像与增强现实作品置于一间临街展厅。同年，《以太碎片》入选第十届西岸艺术与设计博览会 DREAM·video 影像单元。片中，细线与晶体碎片不断聚散，呈现一段信息在传递中的变形。",
+      "在视听现场，他把屏幕当作舞台光源，编写工具实时控制影像的运动与明暗。他在《月球无需真实存在》中错开四个月亮的运行节奏。在与柏大辅、村田有希合作的《机械光合：TITAN 的全息声林》中，他将线条投向两层纱幕，让光在钢琴与演奏者之间形成纵深。",
+      "他也用三维扫描记录山野与工业建筑。在杭州艺术与科技国际双年展开幕演出《滴流》中，他制作了球形全景影像，尾声的山地景观取材于青海点云。"
+    ],
+    "hk": [
+      "錢譽文是視覺藝術家、現場視聽表演者，亦是 VIRTURA 聯合發起人。他的創作涵蓋數碼影像、現場視覺與虛擬建築。",
+      "錢譽文關注影像如何改變人對空間的感知。2023 年，他在上海舉辦個展《虛擬航線》，於一間臨街展廳展出四組影像及擴增實境作品。同年，《以太碎片》入選第十屆西岸藝術與設計博覽會 DREAM·video 影像單元。片中，細線與晶體碎片不斷聚散，呈現訊息在傳遞過程中的變化。",
+      "現場演出時，他以屏幕作為舞台光源，自行編寫程式，即時控制影像的移動與明暗。在《月球無需真實存在》中，他讓四個月亮以不同的節奏運行。在與柏大輔、村田有希合作的《機械光合：TITAN 的全息聲林》中，他將線條投射到兩層紗幕上，以光線在鋼琴與樂手之間營造層次。",
+      "他亦以三維掃描記錄山野與工業建築。他為杭州藝術與科技國際雙年展開幕演出《滴流》製作球形全景影像，尾聲的山景取材自青海的點雲數據。"
+    ],
+    "tw": [
+      "錢譽文，視覺藝術家、現場聲像表演者，VIRTURA 共同發起人。創作橫跨數位影像、現場視覺與虛擬建築。",
+      "錢譽文關注影像如何改變人對空間的感知。2023 年，他在上海一間臨街展廳舉辦個展《虛擬航線》，展出四組影像與擴增實境作品。同年，《以太碎片》入選第十屆西岸藝術與設計博覽會 DREAM·video 影像單元。片中，細線與晶體碎片不斷聚散，呈現訊息在傳遞過程中的變化。",
+      "在聲像演出中，他以螢幕作為舞台光源，並自行編寫程式，即時控制影像的動態與明暗。在《月球無需真實存在》中，他讓四個月亮以不同的節奏運轉。與柏大輔、村田有希合作《機械光合：TITAN 的全息聲林》時，他將線條投向兩層紗幕，在鋼琴與演奏者之間以光線勾勒出空間的深度。",
+      "他也以三維掃描記錄山野與工業建築。杭州藝術與科技國際雙年展開幕演出《滴流》的球面全景影像由他製作，尾聲的山景取材自他在青海掃描取得的點雲。"
+    ],
+    "en": [
+      "Ewan Qian is a visual artist, audiovisual performer and co-founder of VIRTURA. He works across digital video, live visuals and virtual architecture.",
+      "Qian explores how images change our perception of space. His 2023 solo exhibition Virtual Airlines brought four groups of videos and augmented reality works to a storefront gallery in Shanghai. That year, Ether Fragments screened in the DREAM·video programme at the 10th West Bund Art & Design Fair. Fine threads and crystal shards gather and scatter, tracing how a message changes in transit.",
+      "Qian uses screens to light the stage and builds software to control motion and brightness in real time. In The Moon Need Not Be Real, he set four moons rotating at different speeds. For Mechanical Photosynthesis: TITAN’s Holographic Sound Forest with KASHIWA Daisuke and Yuki Murata, he projected lines onto two scrims, creating layers of light between the piano and the musicians.",
+      "Qian also scans mountain landscapes and industrial buildings in 3D. He made the spherical panorama for Drop Flow at the opening of the Hangzhou Art and Technology International Biennale. The closing mountain landscape draws on point clouds from Qinghai."
+    ],
+    "ja": [
+      "銭誉文はビジュアルアーティスト、オーディオビジュアル・パフォーマーであり、VIRTURAの共同発起人。デジタル映像からライブの映像演出、仮想建築まで幅広く手がける。",
+      "銭誉文は、映像が人の空間認識をどう変えるかに関心を寄せる。2023年、上海の通りに面した展示室で個展「仮想航路」を開催し、4組の映像と拡張現実（AR）作品を展示。同年、《エーテルの断片》が第10回ウェストバンド・アート＆デザインフェアの映像部門「DREAM·video」に選出された。細い線と結晶のかけらが集散を繰り返し、伝わる過程で情報が変形していく様子を描いた作品だ。",
+      "ライブではスクリーンを舞台の光源と捉え、自作のツールで映像の動きと明暗をリアルタイムに制御する。《月は実在しなくてもいい》では、四つの月が巡るリズムを少しずつずらした。KASHIWA Daisuke、Yuki Murataとの共演作《機械光合　TITANのホログラフィックな音の森》では、二枚の紗幕に線を投影し、ピアノと演奏者の間に光で奥行きを生み出した。",
+      "山野や産業建築を3Dスキャンで記録する活動も続けている。杭州アート＆テクノロジー国際ビエンナーレの開幕公演《Drop Flow》では全天球映像を担当。終幕の山岳風景には青海の点群データを用いた。"
+    ],
+    "ko": [
+      "Ewan Qian은 시각예술가이자 오디오비주얼 퍼포머로, VIRTURA를 공동 창립했다. 디지털 영상과 라이브 비주얼, 가상 건축을 넘나들며 작업한다.",
+      "Ewan Qian은 영상이 공간을 지각하는 방식을 어떻게 바꾸는지 탐구한다. 2023년 상하이의 거리와 맞닿은 전시장에서 개인전 《가상 항로》를 열고 네 그룹의 영상 작품과 증강현실 작업을 선보였다. 같은 해 〈에테르의 파편〉이 제10회 웨스트번드 아트 & 디자인의 DREAM·video 부문에 선정됐다. 작품 속 가느다란 선과 결정 조각이 모였다 흩어지기를 반복하며 메시지가 전달되는 과정에서 어떻게 변하는지 보여 준다.",
+      "공연에서는 스크린을 무대의 광원으로 삼고 영상의 움직임과 밝기를 실시간으로 조절하는 도구를 직접 개발한다. 〈달은 실재할 필요가 없다〉에서는 네 개의 달이 서로 다른 박자로 움직인다. KASHIWA Daisuke, Yuki Murata와 함께한 〈기계 광합성 — TITAN의 홀로그램 소리숲〉에서는 두 겹의 막에 선을 투사해 피아노와 연주자 사이에 빛으로 깊이를 더했다.",
+      "산과 들, 산업 건축물을 3D 스캔으로 기록하기도 한다. 항저우 국제 예술·기술 비엔날레 개막 공연 〈Drop Flow〉의 구면 파노라마 영상을 제작했다. 마지막 장면의 산세는 칭하이에서 채집한 포인트 클라우드로 만들었다."
+    ]
+  },
+  "labels": {
+    "profile": {
+      "zh": "艺术家简介",
+      "hk": "藝術家簡介",
+      "tw": "藝術家簡介",
+      "en": "Artist profile",
+      "ja": "作家略歴",
+      "ko": "작가 소개"
+    },
+    "cv": {
+      "zh": "艺术履历选录",
+      "hk": "藝術履歷選錄",
+      "tw": "藝術經歷選錄",
+      "en": "Selected artist CV",
+      "ja": "主な活動歴",
+      "ko": "주요 이력"
+    },
+    "credits": {
+      "zh": "项目署名",
+      "hk": "項目署名",
+      "tw": "創作與製作團隊",
+      "en": "Project credits",
+      "ja": "クレジット",
+      "ko": "프로젝트 크레디트"
+    },
+    "digital": {
+      "zh": "数字艺术",
+      "hk": "數碼藝術",
+      "tw": "數位藝術",
+      "en": "Digital art",
+      "ja": "デジタルアート",
+      "ko": "디지털 아트"
+    }
+  },
+  "sections": {
+    "individual": {
+      "title": {
+        "zh": "个人作品与展览",
+        "hk": "個人作品與展覽",
+        "tw": "個人作品與展覽",
+        "en": "Individual works and exhibitions",
+        "ja": "個人作品と展覧会",
+        "ko": "개인 작품과 전시"
+      },
+      "entries": [
+        "inclusion",
+        "jelly-tower",
+        "net",
+        "vaoe",
+        "ether",
+        "glance",
+        "matrix"
+      ]
+    },
+    "space": {
+      "title": {
+        "zh": "空间影像与联合创作",
+        "hk": "空間影像與聯合創作",
+        "tw": "空間影像與共同創作",
+        "en": "Spatial works and collaborations",
+        "ja": "空間映像と共同制作",
+        "ko": "공간 영상과 협업"
+      },
+      "entries": [
+        "tundra",
+        "ersha",
+        "crystal",
+        "drop-chongqing",
+        "drop-biennale",
+        "drop-prize",
+        "aquarium",
+        "garden",
+        "timer-prize",
+        "k11",
+        "praise",
+        "natural"
+      ]
+    },
+    "education": {
+      "title": {
+        "zh": "教育经历",
+        "hk": "學歷",
+        "tw": "學歷",
+        "en": "Education",
+        "ja": "学歴",
+        "ko": "학력"
+      },
+      "entries": [
+        "aalto",
+        "henan"
+      ]
+    },
+    "live": {
+      "title": {
+        "zh": "现场视觉与视听表演",
+        "hk": "現場視覺與視聽表演",
+        "tw": "現場視覺與聲像表演",
+        "en": "Live visuals and AV performance",
+        "ja": "ライブ映像とオーディオビジュアル・パフォーマンス",
+        "ko": "라이브 비주얼과 오디오비주얼 공연"
+      },
+      "entries": [
+        "moon",
+        "argy",
+        "hero",
+        "reactor",
+        "urkl",
+        "entropy",
+        "waves",
+        "sre",
+        "titan",
+        "can-festival",
+        "drop-719",
+        "drop-camp",
+        "timer",
+        "lonely"
+      ]
+    },
+    "stage": {
+      "title": {
+        "zh": "舞台与影像制作",
+        "hk": "舞台與影像製作",
+        "tw": "舞台與影像製作",
+        "en": "Stage and screen",
+        "ja": "舞台と映像制作",
+        "ko": "무대와 영상 제작"
+      },
+      "entries": [
+        "ai-gala",
+        "singland",
+        "yu-45",
+        "shanhai",
+        "onefive",
+        "xtep",
+        "hamburg",
+        "migu",
+        "zcool"
+      ]
+    }
+  },
+  "creditOrder": [
+    "moon",
+    "titan",
+    "drop-biennale",
+    "sre",
+    "drop-719",
+    "drop-camp",
+    "drop-cloud",
+    "timer",
+    "reactor",
+    "urkl",
+    "entropy",
+    "waves",
+    "argy",
+    "hero",
+    "ersha",
+    "glance",
+    "inclusion",
+    "tundra",
+    "crystal",
+    "ai-gala",
+    "yu-45",
+    "onefive",
+    "lonely",
+    "xtep",
+    "hamburg",
+    "migu",
+    "zcool",
+    "garden",
+    "workshops",
+    "spaceport",
+    "vaoe",
+    "singland",
+    "can-festival",
+    "resonance",
+    "drop-chongqing",
+    "shanhai"
+  ],
+  "items": {
+    "moon": {
+      "url": "/works/microwaves-shanghai-2026/index.html",
+      "projectId": "microwaves-shanghai-2026",
+      "title": {
+        "zh": "月球无需真实存在",
+        "hk": "月球無需真實存在",
+        "tw": "月球無需真實存在",
+        "en": "The Moon Need Not Be Real",
+        "ja": "月は実在しなくてもいい",
+        "ko": "달은 실재할 필요가 없다"
+      },
+      "credit": {
+        "zh": "现场视觉、实时控制　钱誉文　　音乐　Izel Yang　　策划　Doris　　摄影　马逍遥、Iris",
+        "hk": "現場視覺、即時控制　錢譽文  音樂　Izel Yang  策劃　Doris　攝影　馬逍遙、Iris",
+        "tw": "現場視覺、即時控制　錢譽文  音樂　Izel Yang  策劃　Doris　攝影　馬逍遙、Iris",
+        "en": "Live visuals and real-time control Ewan Qian  Music Izel Yang  Curator Doris　Photography Xiaoyao Ma, Iris",
+        "ja": "ライブ映像・リアルタイム制御　銭誉文  音楽　Izel Yang  企画　Doris　撮影　馬逍遥、Iris",
+        "ko": "라이브 비주얼·실시간 제어　Ewan Qian  음악　Izel Yang  기획　Doris　사진　Xiaoyao Ma, Iris"
+      },
+      "year": "2026",
+      "entry": {
+        "zh": "《月球无需真实存在》｜SiGNO MICROWAVES SERIES，The Point，上海（现场视觉与实时控制）",
+        "hk": "《月球無需真實存在》｜SiGNO MICROWAVES SERIES，The Point，上海（現場視覺與即時控制）",
+        "tw": "《月球無需真實存在》｜SiGNO MICROWAVES SERIES，The Point，上海（現場視覺與即時控制）",
+        "en": "The Moon Need Not Be Real | SiGNO MICROWAVES SERIES, The Point, Shanghai. Live visuals and real-time control.",
+        "ja": "《月は実在しなくてもいい》｜SiGNO MICROWAVES SERIES、The Point、上海（ライブ映像・リアルタイム制御）",
+        "ko": "〈달은 실재할 필요가 없다〉｜SiGNO MICROWAVES SERIES, The Point, 상하이 (현장 영상·실시간 제어)"
+      },
+      "folio": 2
+    },
+    "titan": {
+      "url": "/works/titan.html",
+      "projectId": "kashiwa-titan-2025",
+      "recordId": "live-031-2025",
+      "title": {
+        "zh": "机械光合 · TITAN 的全息声林",
+        "hk": "機械光合 · TITAN 的全息聲林",
+        "tw": "機械光合 · TITAN 的全息聲林",
+        "en": "Mechanical Photosynthesis · TITAN’s Holographic Sound Forest",
+        "ja": "機械光合・TITANのホログラフィックな音の森",
+        "ko": "기계 광합성 · TITAN의 홀로그램 소리숲"
+      },
+      "credit": {
+        "zh": "纱幕投影、现场视觉　钱誉文　　演奏　柏大辅、村田有希　　策划　张秋童　　灯光　王以玮　　舞台研究图　VIRTURA",
+        "hk": "紗幕投影、現場視覺　錢譽文  演奏　柏大輔、村田有希　策劃　張秋童  燈光　王以瑋  舞台研究圖　VIRTURA",
+        "tw": "紗幕投影、現場視覺　錢譽文  演奏　柏大輔、村田有希　策劃　張秋童  燈光　王以瑋  舞台研究圖　VIRTURA",
+        "en": "Scrim projection and live visuals Ewan Qian  Musicians KASHIWA Daisuke, Yuki Murata　Curator Vickie Zhang  Lighting Yiwei Wang  Stage study VIRTURA",
+        "ja": "紗幕投影・ライブ映像　銭誉文  演奏　KASHIWA Daisuke、Yuki Murata　企画　張秋童  照明　王以瑋  舞台構想図　VIRTURA",
+        "ko": "스크림 투사·라이브 비주얼　Ewan Qian  연주　KASHIWA Daisuke, Yuki Murata　기획　Vickie Zhang  조명　Yiwei Wang  무대 연구 이미지　VIRTURA"
+      },
+      "year": "2025",
+      "entry": {
+        "zh": "《机械光合：TITAN 的全息声林》｜BO LIVE，深圳（纱幕投影与现场视觉）",
+        "hk": "《機械光合：TITAN 的全息聲林》｜BO LIVE，深圳（紗幕投影與現場視覺）",
+        "tw": "《機械光合：TITAN 的全息聲林》｜BO LIVE，深圳（紗幕投影與現場視覺）",
+        "en": "Mechanical Photosynthesis: TITAN’s Holographic Sound Forest | BO LIVE, Shenzhen. Scrim projection and live visuals.",
+        "ja": "《機械光合　TITANのホログラフィックな音の森》｜BO LIVE、深圳（紗幕投影・ライブ映像）",
+        "ko": "〈기계 광합성 — TITAN의 홀로그램 소리숲〉｜BO LIVE, 선전 (스크림 투사·라이브 비주얼)"
+      },
+      "folio": 3
+    },
+    "drop-biennale": {
+      "url": "/works/drop-flow.html#stages",
+      "projectId": "drop-flow",
+      "recordId": "exhibitions-010-2025",
+      "title": {
+        "zh": "滴流 · 杭州双年展",
+        "hk": "滴流 · 杭州雙年展",
+        "tw": "滴流 · 杭州雙年展",
+        "en": "Drop Flow · Hangzhou Biennale",
+        "ja": "Drop Flow・杭州ビエンナーレ",
+        "ko": "Drop Flow · 항저우 비엔날레"
+      },
+      "credit": {
+        "zh": "全景影像　钱誉文　　艺术总监　沈轩　　剧场导演　王家明　　舞蹈　魏琴　　电子音乐　徐昊　　交互装置　许思慧",
+        "hk": "全景影像　錢譽文  藝術總監　沈軒  劇場導演　王家明　舞蹈　魏琴  電子音樂　徐昊  互動裝置　許思慧",
+        "tw": "全景影像　錢譽文  藝術總監　沈軒  劇場導演　王家明　舞蹈　魏琴  電子音樂　徐昊  互動裝置　許思慧",
+        "en": "Panorama Ewan Qian  Art direction Xuan Shen  Theatre direction Jiaming Wang　Dance Wei Qin  Electronic music Hao Xu  Interactive installation Sihui Xu",
+        "ja": "パノラマ映像　銭誉文  芸術監督　沈軒  演出　王家明　ダンス　魏琴  電子音楽　徐昊  インタラクティブ装置　許思慧",
+        "ko": "파노라마 영상　Ewan Qian  예술감독　Xuan Shen  공연 연출　Jiaming Wang　무용　Wei Qin  전자음악　Hao Xu  인터랙티브 설치　Sihui Xu"
+      },
+      "year": "2025",
+      "entry": {
+        "zh": "《滴流》｜首届中国（杭州）艺术与科技国际双年展，余杭美术馆，杭州（开幕演出全景影像）",
+        "hk": "《滴流》｜首屆中國（杭州）藝術與科技國際雙年展，余杭美術館，杭州（開幕演出全景影像）",
+        "tw": "《滴流》｜首屆中國（杭州）藝術與科技國際雙年展，余杭美術館，杭州（開幕演出全景影像）",
+        "en": "Drop Flow | Panoramic video for the opening performance of the first China (Hangzhou) Art and Technology International Biennale, Yuhang Art Museum.",
+        "ja": "《Drop Flow》｜第1回中国（杭州）アート＆テクノロジー国際ビエンナーレ、余杭美術館、杭州（開幕公演のパノラマ映像）",
+        "ko": "〈Drop Flow〉｜제1회 중국 항저우 국제 예술·기술 비엔날레, 위항미술관, 항저우 (개막 공연 파노라마 영상)"
+      },
+      "folio": 4
+    },
+    "sre": {
+      "url": "/works/sre-realtime-liveset.html",
+      "projectId": "sre-realtime-2026",
+      "title": {
+        "zh": "SRE · UFO Terminal 2026",
+        "hk": "SRE · UFO Terminal 2026",
+        "tw": "SRE · UFO Terminal 2026",
+        "en": "SRE · UFO Terminal 2026",
+        "ja": "SRE · UFO Terminal 2026",
+        "ko": "SRE · UFO Terminal 2026"
+      },
+      "credit": {
+        "zh": "实时视觉　钱誉文　　采样与循环　Shukai　　声音处理与同步　Georgy Robakidze",
+        "hk": "即時視覺　錢譽文  取樣與循環播放　Shukai  聲音處理與同步　Georgy Robakidze",
+        "tw": "即時視覺　錢譽文  取樣與循環　Shukai  聲音處理與同步　Georgy Robakidze",
+        "en": "Live visuals Ewan Qian  Samples and loops Shukai  Audio processing and sync Georgy Robakidze",
+        "ja": "リアルタイム映像　銭誉文  サンプリング・ループ　Shukai  音響処理・同期　Georgy Robakidze",
+        "ko": "실시간 영상　Ewan Qian  샘플링·루핑　Shukai  음향 처리·동기화　Georgy Robakidze"
+      },
+      "year": "2026",
+      "entry": {
+        "zh": "SRE｜UFO Terminal · Loading Creation Camp，上海",
+        "hk": "SRE｜UFO Terminal · Loading Creation Camp，上海",
+        "tw": "SRE｜UFO Terminal · Loading Creation Camp，上海",
+        "en": "SRE | UFO Terminal, Loading Creation Camp, Shanghai",
+        "ja": "SRE｜UFO Terminal · Loading Creation Camp、上海",
+        "ko": "SRE｜UFO Terminal · Loading Creation Camp, 상하이"
+      },
+      "folio": 5
+    },
+    "drop-719": {
+      "url": "/works/drop-flow.html#stages",
+      "projectId": "drop-flow",
+      "recordId": "live-033-2025",
+      "title": {
+        "zh": "滴流 3.0 · Rooooooom719",
+        "hk": "滴流 3.0 · Rooooooom719",
+        "tw": "滴流 3.0 · Rooooooom719",
+        "en": "Drop Flow 3.0 · Rooooooom719",
+        "ja": "Drop Flow 3.0・Rooooooom719",
+        "ko": "Drop Flow 3.0 · Rooooooom719"
+      },
+      "credit": {
+        "zh": "视觉与场景　钱誉文　　视觉　马逍遥　　电子音乐　徐昊　　声光装置　许思慧　　联合呈现　UFO Terminal × PRE",
+        "hk": "視覺與場景　錢譽文  視覺　馬逍遙  電子音樂　徐昊  聲光裝置　許思慧　聯合呈現　UFO Terminal × PRE",
+        "tw": "視覺與場景　錢譽文  視覺　馬逍遙  電子音樂　徐昊  聲光裝置　許思慧　聯合呈現　UFO Terminal × PRE",
+        "en": "Visuals and scenes Ewan Qian  Visuals Xiaoyao Ma  Electronics Hao Xu  Sound and light Sihui Xu　Presented by UFO Terminal × PRE",
+        "ja": "映像・空間　銭誉文  映像　馬逍遥  電子音楽　徐昊  音と光の装置　許思慧　共同発表　UFO Terminal × PRE",
+        "ko": "비주얼·장면　Ewan Qian  비주얼　Xiaoyao Ma  전자음악　Hao Xu  음향·조명 설치　Sihui Xu　공동 발표　UFO Terminal × PRE"
+      },
+      "year": "2025",
+      "entry": {
+        "zh": "《滴流 3.0》｜Rooooooom719，UFO Terminal × PRE",
+        "hk": "《滴流 3.0》｜Rooooooom719，UFO Terminal × PRE",
+        "tw": "《滴流 3.0》｜Rooooooom719，UFO Terminal × PRE",
+        "en": "Drop Flow 3.0 | Rooooooom719, UFO Terminal × PRE",
+        "ja": "《Drop Flow 3.0》｜Rooooooom719、UFO Terminal × PRE",
+        "ko": "〈Drop Flow 3.0〉｜Rooooooom719, UFO Terminal × PRE"
+      },
+      "folio": 5
+    },
+    "drop-camp": {
+      "url": "/works/drop-flow.html#stages",
+      "projectId": "drop-flow",
+      "title": {
+        "zh": "滴流 2.0 · 创作营",
+        "hk": "滴流 2.0 · 創作營",
+        "tw": "滴流 2.0 · 創作營",
+        "en": "Drop Flow 2.0 · Creation Camp",
+        "ja": "Drop Flow 2.0・制作合宿",
+        "ko": "Drop Flow 2.0 · 창작 캠프"
+      },
+      "credit": {
+        "zh": "视觉与场景　钱誉文　　电子音乐　徐昊　　AI 视觉　黄敏萱　　交互装置　许思慧",
+        "hk": "視覺與場景　錢譽文  電子音樂　徐昊  AI 視覺　黃敏萱  互動裝置　許思慧",
+        "tw": "視覺與場景　錢譽文  電子音樂　徐昊  AI 視覺　黃敏萱  互動裝置　許思慧",
+        "en": "Visuals and scenes Ewan Qian  Electronics Hao Xu  AI visuals Minxuan Huang  Interactive installation Sihui Xu",
+        "ja": "映像・空間　銭誉文  電子音楽　徐昊  AI映像　黄敏萱  インタラクティブ装置　許思慧",
+        "ko": "비주얼·장면　Ewan Qian  전자음악　Hao Xu  AI 비주얼　Minxuan Huang  인터랙티브 설치　Sihui Xu"
+      },
+      "year": "2025",
+      "entry": {
+        "zh": "《滴流 2.0》｜UFO Terminal · Loading Creation Camp",
+        "hk": "《滴流 2.0》｜UFO Terminal · Loading Creation Camp",
+        "tw": "《滴流 2.0》｜UFO Terminal · Loading Creation Camp",
+        "en": "Drop Flow 2.0 | UFO Terminal, Loading Creation Camp",
+        "ja": "《Drop Flow 2.0》｜UFO Terminal · Loading Creation Camp",
+        "ko": "〈Drop Flow 2.0〉｜UFO Terminal · Loading Creation Camp"
+      },
+      "folio": 5
+    },
+    "drop-cloud": {
+      "url": "/works/drop-flow.html#stages",
+      "projectId": "drop-flow",
+      "title": {
+        "zh": "滴流 1.0",
+        "hk": "滴流 1.0",
+        "tw": "滴流 1.0",
+        "en": "Drop Flow 1.0",
+        "ja": "Drop Flow 1.0",
+        "ko": "Drop Flow 1.0"
+      },
+      "credit": {
+        "zh": "实时视觉、点云控制　钱誉文　　电子音乐　徐昊",
+        "hk": "即時視覺、點雲控制　錢譽文  電子音樂　徐昊",
+        "tw": "即時視覺、點雲控制　錢譽文  電子音樂　徐昊",
+        "en": "Real-time visuals and point cloud control Ewan Qian  Electronic music Hao Xu",
+        "ja": "リアルタイム映像・点群制御　銭誉文  電子音楽　徐昊",
+        "ko": "실시간 영상·포인트 클라우드 제어　Ewan Qian  전자음악　Hao Xu"
+      }
+    },
+    "timer": {
+      "url": "/works/timer.html",
+      "projectId": "timer",
+      "recordId": "exhibitions-015-2024",
+      "title": {
+        "zh": "控时者 · TIMER",
+        "hk": "控時者 · TIMER",
+        "tw": "控時者 · TIMER",
+        "en": "TIMER",
+        "ja": "TIMER",
+        "ko": "TIMER"
+      },
+      "credit": {
+        "zh": "共同创作　钱誉文、徐昊、许思慧　　创作支持　UFO Terminal「加载…计划」",
+        "hk": "共同創作　錢譽文、徐昊、許思慧  創作支援　UFO Terminal「加載…計劃」",
+        "tw": "共同創作　錢譽文、徐昊、許思慧  創作支持　UFO Terminal「加載…計畫」",
+        "en": "Created by Ewan Qian, Hao Xu and Sihui Xu  Support UFO Terminal’s Loading Project",
+        "ja": "共同制作　銭誉文、徐昊、許思慧  制作支援　UFO Terminal「Loading Project」",
+        "ko": "공동 창작　Ewan Qian, Hao Xu, Sihui Xu  창작 지원　UFO Terminal ‘Loading Project’"
+      },
+      "year": "2024",
+      "entry": {
+        "zh": "《控时者》｜UFO Terminal 创作营、展览「加载…权限 2」及杭州国际电子音乐节",
+        "hk": "《控時者》｜UFO Terminal 創作營、展覽「加載…權限 2」及杭州國際電子音樂節",
+        "tw": "《控時者》｜UFO Terminal 創作營、展覽「加載…權限 2」及杭州國際電子音樂節",
+        "en": "TIMER | UFO Terminal Creation Camp, Loading… Access 2 and Hangzhou International Electronic Music Festival",
+        "ja": "《TIMER》｜UFO Terminalの制作合宿、「Loading… Access 2」展、杭州国際電子音楽祭",
+        "ko": "〈TIMER〉｜UFO Terminal 창작 캠프와 《Loading… Access 2》전, 항저우 국제전자음악제"
+      },
+      "folio": 6
+    },
+    "reactor": {
+      "url": "/works/records/live-026-2026.html",
+      "projectId": "reactor-2026",
+      "recordId": "live-026-2026",
+      "title": {
+        "zh": "REACTOR",
+        "hk": "REACTOR",
+        "tw": "REACTOR",
+        "en": "REACTOR",
+        "ja": "REACTOR",
+        "ko": "REACTOR"
+      },
+      "credit": {
+        "zh": "三维动画、现场 VJ　钱誉文",
+        "hk": "三維動畫、現場 VJ　錢譽文",
+        "tw": "三維動畫、現場 VJ　錢譽文",
+        "en": "3D animation and live VJ Ewan Qian",
+        "ja": "3Dアニメーション・VJ　銭誉文",
+        "ko": "3D 애니메이션·라이브 VJ　Ewan Qian"
+      },
+      "year": "2026",
+      "entry": {
+        "zh": "REACTOR｜上海（定制三维动画与整场实时视觉）",
+        "hk": "REACTOR｜上海（特製三維動畫及全場即時影像）",
+        "tw": "REACTOR｜上海（專屬三維動畫與全場即時視覺）",
+        "en": "REACTOR | Shanghai. Custom 3D animation and full-set live visuals.",
+        "ja": "REACTOR｜上海（3Dアニメーション制作・全編のリアルタイム映像）",
+        "ko": "REACTOR｜상하이 (3D 애니메이션·공연 전편 실시간 영상)"
+      },
+      "folio": 7
+    },
+    "urkl": {
+      "url": "/works/records/live-025-2026.html",
+      "projectId": "urkl-2026",
+      "recordId": "live-025-2026",
+      "title": {
+        "zh": "URKL 城市巡回赛",
+        "hk": "URKL 城市巡迴賽",
+        "tw": "URKL 城市巡迴賽",
+        "en": "URKL City Tour",
+        "ja": "URKL都市巡回大会",
+        "ko": "URKL 도시 순회 경기"
+      },
+      "credit": {
+        "zh": "现场 VJ　钱誉文",
+        "hk": "現場 VJ　錢譽文",
+        "tw": "現場 VJ　錢譽文",
+        "en": "Live VJ Ewan Qian",
+        "ja": "VJ　銭誉文",
+        "ko": "라이브 VJ　Ewan Qian"
+      },
+      "year": "2026",
+      "entry": {
+        "zh": "URKL 城市巡回赛｜上海宝山体育馆（现场 VJ）",
+        "hk": "URKL 城市巡迴賽｜上海寶山體育館（現場 VJ）",
+        "tw": "URKL 城市巡迴賽｜上海寶山體育館（現場 VJ）",
+        "en": "URKL City Tour | Shanghai Baoshan Gymnasium. Live VJ.",
+        "ja": "URKL都市巡回大会｜上海宝山体育館（VJ）",
+        "ko": "URKL 도시 순회 경기｜상하이 바오산체육관 (라이브 VJ)"
+      },
+      "folio": 7
+    },
+    "entropy": {
+      "url": "/works/records/live-027-2026.html",
+      "projectId": "entropy-2026",
+      "recordId": "live-027-2026",
+      "title": {
+        "zh": "ENTROPY",
+        "hk": "ENTROPY",
+        "tw": "ENTROPY",
+        "en": "ENTROPY",
+        "ja": "ENTROPY",
+        "ko": "ENTROPY"
+      },
+      "credit": {
+        "zh": "实时视觉　钱誉文　　合作演出　Georgy Robakidze　　现场照片联合发布　Leon Krykhtin、钱誉文",
+        "hk": "即時視覺　錢譽文  合作演出　Georgy Robakidze　共同發佈演出照片　Leon Krykhtin、錢譽文",
+        "tw": "即時視覺　錢譽文  合作演出　Georgy Robakidze　現場照片共同發布　Leon Krykhtin、錢譽文",
+        "en": "Real-time visuals Ewan Qian  Co-performer Georgy Robakidze　Live photos jointly published by Leon Krykhtin and Ewan Qian",
+        "ja": "リアルタイム映像　銭誉文  共演　Georgy Robakidze　公演写真の共同公開　Leon Krykhtin、銭誉文",
+        "ko": "실시간 비주얼　Ewan Qian  협연　Georgy Robakidze　공연 사진 공동 게시　Leon Krykhtin, Ewan Qian"
+      },
+      "year": "2026",
+      "entry": {
+        "zh": "ENTROPY《Atmospheric Escape》｜上海 GWANTSI XR Studio（与 Georgy Robakidze 合作）",
+        "hk": "ENTROPY《Atmospheric Escape》｜上海 GWANTSI XR Studio（與 Georgy Robakidze 合作）",
+        "tw": "ENTROPY《Atmospheric Escape》｜上海 GWANTSI XR Studio（與 Georgy Robakidze 合作）",
+        "en": "ENTROPY: Atmospheric Escape | GWANTSI XR Studio, Shanghai, with Georgy Robakidze",
+        "ja": "ENTROPY《Atmospheric Escape》｜上海 GWANTSI XR Studio（Georgy Robakidzeと共演）",
+        "ko": "ENTROPY 〈Atmospheric Escape〉｜상하이 GWANTSI XR Studio (Georgy Robakidze와 협업)"
+      },
+      "folio": 7
+    },
+    "waves": {
+      "url": "/works/records/live-028-2026.html",
+      "projectId": "waves-cross-2026",
+      "recordId": "live-028-2026",
+      "title": {
+        "zh": "WAVES CROSS VOL.3",
+        "hk": "WAVES CROSS VOL.3",
+        "tw": "WAVES CROSS VOL.3",
+        "en": "WAVES CROSS VOL.3",
+        "ja": "WAVES CROSS VOL.3",
+        "ko": "WAVES CROSS VOL.3"
+      },
+      "credit": {
+        "zh": "合作演出　钱誉文、Georgy Robakidze　　场地　上海 Cedar Land",
+        "hk": "合作演出　錢譽文、Georgy Robakidze  場地　上海 Cedar Land",
+        "tw": "合作演出　錢譽文、Georgy Robakidze  場地　上海 Cedar Land",
+        "en": "Performed by Ewan Qian and Georgy Robakidze at Cedar Land, Shanghai",
+        "ja": "共演　銭誉文、Georgy Robakidze  会場　上海 Cedar Land",
+        "ko": "협연　Ewan Qian, Georgy Robakidze  장소　상하이 Cedar Land"
+      },
+      "year": "2026",
+      "entry": {
+        "zh": "WAVES CROSS VOL.3｜Cedar Land，上海（视听演出）",
+        "hk": "WAVES CROSS VOL.3｜Cedar Land，上海（視聽演出）",
+        "tw": "WAVES CROSS VOL.3｜Cedar Land，上海（聲像演出）",
+        "en": "WAVES CROSS VOL.3 | Cedar Land, Shanghai. Live AV.",
+        "ja": "WAVES CROSS VOL.3｜Cedar Land、上海（音と映像のライブ）",
+        "ko": "WAVES CROSS VOL.3｜Cedar Land, 상하이 (오디오비주얼 공연)"
+      },
+      "folio": 7
+    },
+    "argy": {
+      "url": "/works/hero-dome/",
+      "title": {
+        "zh": "ARGY presents NEWORLD",
+        "hk": "ARGY presents NEWORLD",
+        "tw": "ARGY presents NEWORLD",
+        "en": "ARGY presents NEWORLD",
+        "ja": "ARGY presents NEWORLD",
+        "ko": "ARGY presents NEWORLD"
+      },
+      "credit": {
+        "zh": "场地方视觉制作成员　钱誉文　　现场 VJ　龙龙龙",
+        "hk": "場館視覺製作團隊成員　錢譽文  現場 VJ　龍龍龍",
+        "tw": "場館視覺製作團隊成員　錢譽文  現場 VJ　龍龍龍",
+        "en": "Venue visual production team Ewan Qian  Live VJ 龙龙龙",
+        "ja": "会場映像制作チーム　銭誉文  VJ　龙龙龙",
+        "ko": "공연장 측 영상 제작 참여　Ewan Qian  라이브 VJ　龙龙龙"
+      },
+      "year": "2026",
+      "entry": {
+        "zh": "ARGY presents NEWORLD｜HERO DOME 英雄外滩，上海（场地方视觉制作）",
+        "hk": "ARGY presents NEWORLD｜HERO DOME 英雄外灘，上海（場館視覺製作）",
+        "tw": "ARGY presents NEWORLD｜HERO DOME 英雄外灘，上海（參與場館視覺製作）",
+        "en": "ARGY presents NEWORLD | HERO DOME, Shanghai. Venue visual production team.",
+        "ja": "ARGY presents NEWORLD｜HERO DOME 英雄外灘、上海（会場側の映像制作）",
+        "ko": "ARGY presents NEWORLD｜HERO DOME 잉슝와이탄, 상하이 (공연장 측 영상 제작)"
+      },
+      "folio": 8
+    },
+    "hero": {
+      "url": "/works/hero-dome/",
+      "title": {
+        "zh": "HERO DOME · 英雄外滩",
+        "hk": "HERO DOME · 英雄外灘",
+        "tw": "HERO DOME · 英雄外灘",
+        "en": "HERO DOME",
+        "ja": "HERO DOME・英雄外灘",
+        "ko": "HERO DOME · 잉슝와이탄"
+      },
+      "credit": {
+        "zh": "超宽屏场景适配、三维布光、VJ 工程素材与音画同步测试　钱誉文",
+        "hk": "超寬屏幕場景調整、三維燈光設計、VJ 製作素材及聲畫同步測試　錢譽文",
+        "tw": "超寬螢幕場景調整、三維燈光設計、VJ 專案素材與聲畫同步測試　錢譽文",
+        "en": "Ultra-wide adaptation, 3D lighting, VJ assets and AV sync tests Ewan Qian",
+        "ja": "超ワイド画面への調整・3D照明・VJ用素材・音と映像の同期テスト　銭誉文",
+        "ko": "초광폭 화면 구성·3D 조명·VJ 소스 제작·영상과 음향 동기화 테스트　Ewan Qian"
+      },
+      "year": "2026",
+      "entry": {
+        "zh": "HERO DOME｜上海（超宽屏适配、三维布光与天屏测试）",
+        "hk": "HERO DOME｜上海（超寬屏幕場景調整、三維燈光設計及天幕測試）",
+        "tw": "HERO DOME｜上海（超寬螢幕畫面調整、三維燈光設計與天幕測試）",
+        "en": "HERO DOME | Shanghai. Ultra-wide adaptation, 3D lighting and overhead screen tests.",
+        "ja": "HERO DOME｜上海（超ワイド画面への調整・3D照明・天井画面のテスト）",
+        "ko": "HERO DOME｜상하이 (초광폭 화면 구성·3D 조명·천장 스크린 테스트)"
+      },
+      "folio": 8
+    },
+    "ersha": {
+      "url": "/works/system-ersha.html",
+      "projectId": "system-ersha-2026",
+      "recordId": "production-042-2026",
+      "title": {
+        "zh": "SYSTEM × 二砂包豪斯",
+        "hk": "SYSTEM × 二砂包豪斯",
+        "tw": "SYSTEM × 二砂包豪斯",
+        "en": "SYSTEM × Ersha Bauhaus",
+        "ja": "SYSTEM × 二砂バウハウス",
+        "ko": "SYSTEM × 얼사 바우하우스"
+      },
+      "credit": {
+        "zh": "客户　二砂包豪斯　　创意与制作　SYSTEM 系统　　导演、摄影、剪辑　施康宁　　三维视觉、空间采集与三维重建　钱誉文（3D Visual Artist / Capture & 3D Reconstruction）　　© 河南聚砂成金商业管理有限公司、琦濮文化艺术（上海）有限公司",
+        "hk": "客戶　二砂包豪斯  創意與製作　SYSTEM 系統  導演、攝影、剪輯　施康寧　三維視覺、空間掃描與三維重建　錢譽文（3D Visual Artist / Capture & 3D Reconstruction）　© 河南聚砂成金商业管理有限公司、琦濮文化艺术（上海）有限公司",
+        "tw": "委託單位　二砂包豪斯  創意與製作　SYSTEM 系統  導演、攝影、剪輯　施康寧　三維視覺、空間擷取與三維重建　錢譽文（3D Visual Artist / Capture & 3D Reconstruction）　© 河南聚砂成金商业管理有限公司、琦濮文化艺术（上海）有限公司",
+        "en": "Client Ersha Bauhaus  Concept and production SYSTEM  Direction, camera and editing Kangning Shi　3D Visual Artist / Capture & 3D Reconstruction Ewan Qian　© 河南聚砂成金商业管理有限公司、琦濮文化艺术（上海）有限公司",
+        "ja": "依頼主　二砂バウハウス  企画・制作　SYSTEM 系统  監督・撮影・編集　施康寧　3D映像・空間計測・3D再構成　銭誉文（3D Visual Artist / Capture & 3D Reconstruction）　© 河南聚砂成金商业管理有限公司、琦濮文化艺术（上海）有限公司",
+        "ko": "의뢰　얼사 바우하우스  기획·제작　SYSTEM  연출·촬영·편집　Kangning Shi　3D 영상·공간 기록·3D 재구성　Ewan Qian (3D Visual Artist / Capture & 3D Reconstruction)　© 河南聚砂成金商业管理有限公司、琦濮文化艺术（上海）有限公司"
+      },
+      "year": "2026",
+      "entry": {
+        "zh": "《时间是空间恒久的观察者》｜SYSTEM × 二砂包豪斯，郑州（三维视觉、空间采集与重建）",
+        "hk": "《時間是空間恆久的觀察者》｜SYSTEM × 二砂包豪斯，鄭州（三維視覺、空間掃描與重建）",
+        "tw": "《時間是空間恆久的觀察者》｜SYSTEM × 二砂包豪斯，鄭州（三維視覺、空間擷取與重建）",
+        "en": "Time Is the Eternal Observer of Space | SYSTEM × Ersha Bauhaus, Zhengzhou. 3D visuals, capture and reconstruction.",
+        "ja": "《時間は空間を見つめ続ける》｜SYSTEM × 二砂バウハウス、鄭州（3D映像・空間計測・再構成）",
+        "ko": "〈시간은 공간의 영원한 관찰자〉｜SYSTEM × 얼사 바우하우스, 정저우 (3D 영상·공간 기록·재구성)"
+      },
+      "folio": 9
+    },
+    "glance": {
+      "url": "/works/glance-thousand-install-2023.html",
+      "projectId": "glance-thousand-install-2023",
+      "title": {
+        "zh": "一眼万千",
+        "hk": "一眼萬千",
+        "tw": "一眼萬千",
+        "en": "One Glance, Ten Thousand",
+        "ja": "ひと目に万象",
+        "ko": "한눈에 담은 만상"
+      },
+      "credit": {
+        "zh": "生成视觉、投影装置　钱誉文　　安昌光影艺术季",
+        "hk": "生成式影像、投影裝置　錢譽文  安昌光影藝術季",
+        "tw": "生成式視覺、投影裝置　錢譽文  安昌光影藝術季",
+        "en": "Generative visuals and projection installation Ewan Qian  Anchang Light Festival",
+        "ja": "生成映像・投影装置　銭誉文  安昌光影芸術祭",
+        "ko": "생성 영상·프로젝션 설치　Ewan Qian  안창 빛예술제"
+      },
+      "year": "2023",
+      "entry": {
+        "zh": "《一眼万千》｜安昌光影艺术季，绍兴（古桥投影）",
+        "hk": "《一眼萬千》｜安昌光影藝術季，紹興（古橋投影）",
+        "tw": "《一眼萬千》｜安昌光影藝術季，紹興（古橋投影）",
+        "en": "One Glance, Ten Thousand | Anchang Light Festival, Shaoxing. Bridge projection.",
+        "ja": "《ひと目に万象》｜安昌光影芸術祭、紹興（古橋への投影）",
+        "ko": "〈한눈에 담은 만상〉｜안창 빛예술제, 사오싱 (옛 다리 프로젝션)"
+      },
+      "folio": 9
+    },
+    "inclusion": {
+      "url": "/works/no-further-input-required.html",
+      "projectId": "no-further-input-required",
+      "recordId": "exhibitions-007-2026",
+      "title": {
+        "zh": "无需进一步输入",
+        "hk": "無需進一步輸入",
+        "tw": "無需進一步輸入",
+        "en": "No Further Input Required",
+        "ja": "これ以上の入力は不要です",
+        "ko": "더 이상의 입력은 필요 없다"
+      },
+      "credit": {
+        "zh": "生成式音画系统、单通道影像　钱誉文　　上海外滩大会 AI 概念艺术展",
+        "hk": "生成式聲畫系統、單頻道影像　錢譽文  上海外灘大會 AI 概念藝術展",
+        "tw": "生成式聲像系統、單頻道影像　錢譽文  上海外灘大會 AI 概念藝術展",
+        "en": "Generative AV system and single-channel video Ewan Qian  INCLUSION AI Concept Art Exhibition, Shanghai",
+        "ja": "音と映像の生成システム・単チャンネル映像　銭誉文  上海外灘大会 AIコンセプチュアルアート展",
+        "ko": "생성형 오디오비주얼 시스템·단채널 영상　Ewan Qian  상하이 와이탄 콘퍼런스 AI 개념미술전"
+      },
+      "year": "2026",
+      "entry": {
+        "zh": "《无需进一步输入》｜外滩大会 AI 概念艺术展，上海（单通道生成影像）",
+        "hk": "《無需進一步輸入》｜外灘大會 AI 概念藝術展，上海（單頻道生成式影像）",
+        "tw": "《無需進一步輸入》｜外灘大會 AI 概念藝術展，上海（單頻道生成式影像）",
+        "en": "No Further Input Required | INCLUSION AI Concept Art Exhibition, Shanghai. Single-channel generative video.",
+        "ja": "《これ以上の入力は不要です》｜外灘大会 AIコンセプチュアルアート展、上海（単チャンネル生成映像）",
+        "ko": "〈더 이상의 입력은 필요 없다〉｜와이탄 콘퍼런스 AI 개념미술전, 상하이 (단채널 생성 영상)"
+      },
+      "folio": 9
+    },
+    "tundra": {
+      "url": "/works/digital-tundra.html",
+      "projectId": "digital-tundra-2026",
+      "recordId": "exhibitions-008-2026",
+      "links": [
+        {
+          "url": "/works/observation-and-symbiosis.html",
+          "title": {
+            "zh": "观察与共生",
+            "hk": "觀察與共生",
+            "tw": "觀察與共生",
+            "en": "Observation and Symbiosis",
+            "ja": "観察と共生",
+            "ko": "관찰과 공생"
+          }
+        },
+        {
+          "url": "/works/dialogue-of-forms.html",
+          "title": {
+            "zh": "形态的对话",
+            "hk": "形態的對話",
+            "tw": "形態的對話",
+            "en": "Dialogue of Forms",
+            "ja": "かたちの対話",
+            "ko": "형태의 대화"
+          }
+        }
+      ],
+      "title": {
+        "zh": "观察与共生、形态的对话",
+        "hk": "觀察與共生、形態的對話",
+        "tw": "觀察與共生、形態的對話",
+        "en": "Observation and Symbiosis, Dialogue of Forms",
+        "ja": "観察と共生、かたちの対話",
+        "ko": "관찰과 공생, 형태의 대화"
+      },
+      "credit": {
+        "zh": "共同创作　沈轩、钱誉文　　郑州展览图像　河南省文化馆线上导览",
+        "hk": "共同創作　沈軒、錢譽文  鄭州展覽圖片來源　河南省文化館網上導覽",
+        "tw": "共同創作　沈軒、錢譽文  鄭州展覽圖像　河南省文化館線上導覽",
+        "en": "Artists Xuan Shen, Ewan Qian  Zhengzhou images Henan Provincial Cultural Center online guide",
+        "ja": "共同制作　沈軒、銭誉文  鄭州展の画像　河南省文化館オンラインガイド",
+        "ko": "공동 창작　Xuan Shen, Ewan Qian  정저우 전시 이미지　허난성문화관 온라인 안내서"
+      },
+      "year": "2026",
+      "entry": {
+        "zh": "「数字苔原」｜河南省文化馆，郑州（与沈轩合作）",
+        "hk": "「數字苔原」｜河南省文化館，鄭州（與沈軒合作）",
+        "tw": "「數字苔原」｜河南省文化館，鄭州（與沈軒合作）",
+        "en": "Digital Tundra | Henan Provincial Cultural Center, Zhengzhou, with Xuan Shen",
+        "ja": "「デジタル・ツンドラ」｜河南省文化館、鄭州（沈軒と共同制作）",
+        "ko": "《디지털 툰드라》｜허난성문화관, 정저우 (Xuan Shen과 협업)"
+      },
+      "folio": 10
+    },
+    "crystal": {
+      "url": "/#/projects/natgeo-crystal",
+      "projectId": "natgeo-crystal-2026",
+      "recordId": "production-044-2026",
+      "title": {
+        "zh": "矿晶空间影像",
+        "hk": "礦晶空間影像",
+        "tw": "礦晶空間影像",
+        "en": "Crystal Landscape",
+        "ja": "鉱物結晶の空間映像",
+        "ko": "광물 결정의 풍경"
+      },
+      "credit": {
+        "zh": "空间扫描、矿晶渲染　钱誉文　　多屏影像编排　VIRTURA　　制作　T-ZONE 图域",
+        "hk": "空間掃描、礦晶渲染　錢譽文  多屏影像編排　VIRTURA  製作　T-ZONE 圖域",
+        "tw": "空間掃描、礦晶算圖　錢譽文  多螢幕影像編排　VIRTURA  製作　T-ZONE 圖域",
+        "en": "Scans and crystal renders Ewan Qian  Multi-screen composition VIRTURA  Production T-ZONE",
+        "ja": "空間スキャン・結晶のレンダリング　銭誉文  多画面構成　VIRTURA  制作　T-ZONE 图域",
+        "ko": "공간 스캔·결정 렌더링　Ewan Qian  다중 화면 구성　VIRTURA  제작　T-ZONE"
+      },
+      "year": "2026",
+      "entry": {
+        "zh": "矿晶空间影像｜中国国家地理酒店（空间扫描与矿晶影像设计）",
+        "hk": "礦晶空間影像｜中國國家地理酒店（空間掃描與礦晶影像設計）",
+        "tw": "礦晶空間影像｜中國國家地理酒店（空間掃描與礦晶影像設計）",
+        "en": "Crystal Landscape | Chinese National Geography Hotel. Spatial scans and crystal imagery.",
+        "ja": "鉱物結晶の空間映像｜中国国家地理ホテル（空間スキャン・結晶の映像設計）",
+        "ko": "〈광물 결정의 풍경〉｜중국국가지리 호텔 (공간 스캔·광물 결정 영상 디자인)"
+      },
+      "folio": 10
+    },
+    "ai-gala": {
+      "url": "/#/projects/china-ai-gala",
+      "projectId": "china-ai-gala-2026",
+      "recordId": "production-043-2026",
+      "title": {
+        "zh": "中国·AI 盛典",
+        "hk": "中國·AI 盛典",
+        "tw": "中國·AI 盛典",
+        "en": "China AI Gala",
+        "ja": "中国・AI盛典",
+        "ko": "중국 AI 갈라"
+      },
+      "credit": {
+        "zh": "开场秀机械臂与机器人动画　钱誉文参与制作",
+        "hk": "開場表演中的機械臂及機械人動畫　錢譽文參與製作",
+        "tw": "開場秀機械手臂與機器人動畫　錢譽文參與製作",
+        "en": "Opening animation of robotic arms and robots Ewan Qian, contributing artist",
+        "ja": "ロボットアームとロボットの開幕アニメーション制作に銭誉文が参加",
+        "ko": "오프닝 쇼 로봇 팔·로봇 애니메이션 제작 참여　Ewan Qian"
+      },
+      "year": "2026",
+      "entry": {
+        "zh": "中国·AI 盛典｜开场秀机械臂与机器人影像",
+        "hk": "中國·AI 盛典｜開場表演機械臂與機械人影像",
+        "tw": "中國·AI 盛典｜開場秀機械手臂與機器人影像",
+        "en": "China AI Gala | Opening visuals for robotic arms and robots",
+        "ja": "中国・AI盛典｜開幕のロボットアームとロボットの映像",
+        "ko": "중국 AI 갈라｜오프닝 쇼 로봇 팔·로봇 영상"
+      },
+      "folio": 11
+    },
+    "yu-45": {
+      "url": "/#/projects/yujiayun-45m2",
+      "projectId": "yujiayun-45ping-visual-2025",
+      "recordId": "production-050-2025",
+      "title": {
+        "zh": "余佳运「45㎡」演唱会",
+        "hk": "余佳運「45㎡」演唱會",
+        "tw": "余佳運「45㎡」演唱會",
+        "en": "Yu Jiayun 45 m² concert",
+        "ja": "余佳運「45㎡」コンサート",
+        "ko": "Yu Jiayun 〈45㎡〉 콘서트"
+      },
+      "credit": {
+        "zh": "开场影片、MRI 扫描段落　钱誉文　　另参与部分曲目与地屏影像制作",
+        "hk": "開場影片、MRI 掃描片段　錢譽文  另參與部分曲目及地台屏幕的影像製作",
+        "tw": "開場影片、MRI 掃描段落　錢譽文  另參與部分曲目與地板螢幕影像製作",
+        "en": "Opening film and MRI sequence Ewan Qian, with additional visuals for selected songs and the LED floor",
+        "ja": "冒頭映像・MRIスキャンの場面　銭誉文  一部の楽曲と床面の映像制作にも参加",
+        "ko": "오프닝 영상·MRI 스캔 장면　Ewan Qian  일부 곡 영상과 바닥 화면 제작에도 참여"
+      },
+      "year": "2025",
+      "entry": {
+        "zh": "余佳运「45㎡」演唱会｜宁波奥体中心体育馆（开场影片、MRI 扫描段落）",
+        "hk": "余佳運「45㎡」演唱會｜寧波奧體中心體育館（開場影片、MRI 掃描段落）",
+        "tw": "余佳運「45㎡」演唱會｜寧波奧體中心體育館（開場影片、MRI 掃描段落）",
+        "en": "Yu Jiayun 45 m² | Ningbo Olympic Sports Center Gymnasium. Opening film and MRI sequence.",
+        "ja": "余佳運「45㎡」コンサート｜寧波オリンピックスポーツセンター体育館（冒頭映像・MRIスキャン）",
+        "ko": "Yu Jiayun 〈45㎡〉 콘서트｜닝보 올림픽스포츠센터 체육관 (오프닝 영상·MRI 스캔 장면)"
+      },
+      "folio": 11
+    },
+    "onefive": {
+      "url": "/works/onefive-semicolonc.html",
+      "projectId": "semicolon-c-onefive",
+      "recordId": "production-053-2023",
+      "links": [
+        {
+          "url": "/works/onefive-semicolonc.html#underground",
+          "title": {
+            "zh": "Underground",
+            "hk": "Underground",
+            "tw": "Underground",
+            "en": "Underground",
+            "ja": "Underground",
+            "ko": "Underground"
+          }
+        },
+        {
+          "url": "/works/onefive-semicolonc.html#overground",
+          "title": {
+            "zh": "Overground",
+            "hk": "Overground",
+            "tw": "Overground",
+            "en": "Overground",
+            "ja": "Overground",
+            "ko": "Overground"
+          }
+        },
+        {
+          "url": "/works/onefive-semicolonc.html#chocolove",
+          "title": {
+            "zh": "ChocoLove",
+            "hk": "ChocoLove",
+            "tw": "ChocoLove",
+            "en": "ChocoLove",
+            "ja": "ChocoLove",
+            "ko": "ChocoLove"
+          }
+        }
+      ],
+      "title": {
+        "zh": "@onefive",
+        "hk": "@onefive",
+        "tw": "@onefive",
+        "en": "@onefive",
+        "ja": "@onefive",
+        "ko": "@onefive"
+      },
+      "credit": {
+        "zh": "演出视觉、歌词视频《ChocoLove》　钱誉文（分号 C）　　大阪、东京",
+        "hk": "演出視覺、歌詞影片《ChocoLove》　錢譽文（分號 C）  大阪、東京",
+        "tw": "演出視覺、歌詞影片《ChocoLove》　錢譽文（分號 C）  大阪、東京",
+        "en": "Concert visuals and ChocoLove lyric video Ewan Qian (semicolonC), Osaka and Tokyo",
+        "ja": "公演映像・《ChocoLove》リリックビデオ　銭誉文（semicolonC）  大阪、東京",
+        "ko": "공연 영상·〈ChocoLove〉 가사 영상　Ewan Qian (semicolonC)  오사카, 도쿄"
+      },
+      "year": "2023–24",
+      "entry": {
+        "zh": "@onefive｜《Underground》《Overground》演出视觉及《ChocoLove》歌词视频（分号 C）",
+        "hk": "@onefive｜《Underground》《Overground》演出視覺及《ChocoLove》歌詞影片（分號 C）",
+        "tw": "@onefive｜《Underground》《Overground》演出視覺及《ChocoLove》歌詞影片（分號 C）",
+        "en": "@onefive | Underground and Overground live visuals and ChocoLove lyric video with semicolonC",
+        "ja": "@onefive｜《Underground》《Overground》公演映像・《ChocoLove》リリックビデオ（semicolonC）",
+        "ko": "@onefive｜〈Underground〉·〈Overground〉 공연 영상, 〈ChocoLove〉 가사 영상 (semicolonC)"
+      },
+      "folio": 11
+    },
+    "lonely": {
+      "url": "/works/records/live-036-2023.html",
+      "projectId": "lonely-av-live-2023",
+      "recordId": "live-036-2023",
+      "title": {
+        "zh": "孤独？",
+        "hk": "孤獨？",
+        "tw": "孤獨？",
+        "en": "Lonely?",
+        "ja": "孤独？",
+        "ko": "고독?"
+      },
+      "credit": {
+        "zh": "舞台影像　钱誉文　　上海广播艺术中心",
+        "hk": "舞台影像　錢譽文  上海廣播藝術中心",
+        "tw": "舞台影像　錢譽文  上海廣播藝術中心",
+        "en": "Stage visuals Ewan Qian  Shanghai Broadcasting Art Center",
+        "ja": "舞台映像　銭誉文  上海広播芸術中心",
+        "ko": "무대 영상　Ewan Qian  상하이 방송예술센터"
+      },
+      "year": "2023",
+      "entry": {
+        "zh": "《孤独？》｜上海广播艺术中心（舞台视觉）",
+        "hk": "《孤獨？》｜上海廣播藝術中心（舞台視覺）",
+        "tw": "《孤獨？》｜上海廣播藝術中心（舞台視覺）",
+        "en": "Lonely? | Shanghai Broadcasting Art Center. Stage visuals.",
+        "ja": "《孤独？》｜上海広播芸術中心（舞台映像）",
+        "ko": "〈고독?〉｜상하이 방송예술센터 (무대 영상)"
+      },
+      "folio": 11
+    },
+    "xtep": {
+      "url": "/#/projects/xtep-xdna",
+      "projectId": "xtep-xdna22aw-visual-2022",
+      "recordId": "production-057-2022",
+      "title": {
+        "zh": "上海时装周 · 特步",
+        "hk": "上海時裝周 · 特步",
+        "tw": "上海時裝週 · 特步",
+        "en": "Shanghai Fashion Week · XTEP",
+        "ja": "上海ファッションウィーク・XTEP",
+        "ko": "상하이 패션위크 · XTEP"
+      },
+      "credit": {
+        "zh": "开场影片、秀场视觉制作与投影校准　钱誉文参与",
+        "hk": "開場影片、時裝表演影像製作及投影校準　錢譽文參與",
+        "tw": "開場影片、時裝秀視覺製作與投影校準　錢譽文參與",
+        "en": "Opening film, runway visuals and projection calibration Ewan Qian, contributing artist",
+        "ja": "冒頭映像・会場映像の制作と投影調整に銭誉文が参加",
+        "ko": "오프닝 영상·런웨이 영상 제작 및 프로젝션 조정 참여　Ewan Qian"
+      },
+      "year": "2022",
+      "entry": {
+        "zh": "特步 XTEP XDnA｜上海时装周（开场影片、秀场影像与投影校准）",
+        "hk": "特步 XTEP XDnA｜上海時裝周（開場影片、時裝表演影像及投影校準）",
+        "tw": "特步 XTEP XDnA｜上海時裝週（開場影片、時裝秀影像與投影校準）",
+        "en": "XTEP XDnA | Shanghai Fashion Week. Opening film, runway visuals and projection calibration.",
+        "ja": "XTEP XDnA｜上海ファッションウィーク（冒頭映像・会場映像・投影調整）",
+        "ko": "XTEP XDnA｜상하이 패션위크 (오프닝 영상·쇼 영상·프로젝션 조정)"
+      },
+      "folio": 11
+    },
+    "hamburg": {
+      "url": "",
+      "title": {
+        "zh": "谭盾《卧虎藏龙》音乐会",
+        "hk": "譚盾《臥虎藏龍》音樂會",
+        "tw": "譚盾《臥虎藏龍》音樂會",
+        "en": "Tan Dun · Crouching Tiger, Hidden Dragon",
+        "ja": "タン・ドゥン《グリーン・デスティニー》コンサート",
+        "ko": "탄둔 〈와호장룡〉 콘서트"
+      },
+      "credit": {
+        "zh": "水主题影像　钱誉文（semicolonC 影像团队，汉堡节目单署名 Yuwen Qian）",
+        "hk": "以水為題的影像　錢譽文（semicolonC 影像團隊，漢堡場刊署名 Yuwen Qian）",
+        "tw": "水主題影像　錢譽文（semicolonC 影像團隊，漢堡節目單署名 Yuwen Qian）",
+        "en": "Water imagery Ewan Qian (semicolonC video team, credited as Yuwen Qian in Hamburg)",
+        "ja": "水を主題とする映像　銭誉文（semicolonC映像チーム、ハンブルク公演プログラム表記はYuwen Qian）",
+        "ko": "물 주제 영상　Ewan Qian (semicolonC 영상팀, 함부르크 공연 프로그램에 Yuwen Qian으로 표기)"
+      },
+      "year": "2022",
+      "entry": {
+        "zh": "CHINA TIME 音乐会｜莱斯音乐厅，汉堡（分号 C 影像团队，水主题影像制作）",
+        "hk": "CHINA TIME 音樂會｜萊斯音樂廳，漢堡（分號 C 影像團隊，製作以水為題的影像）",
+        "tw": "CHINA TIME 音樂會｜萊斯音樂廳，漢堡（分號 C 影像團隊，水主題影像製作）",
+        "en": "CHINA TIME | Laeiszhalle, Hamburg. Water imagery with semicolonC’s video team.",
+        "ja": "CHINA TIMEコンサート｜ライスハレ、ハンブルク（semicolonC映像チーム、水を主題とする映像）",
+        "ko": "CHINA TIME 콘서트｜함부르크 라이스할레 (semicolonC 영상팀, 물 주제 영상)"
+      },
+      "folio": 11
+    },
+    "migu": {
+      "url": "",
+      "title": {
+        "zh": "中国移动咪咕",
+        "hk": "中國移動咪咕",
+        "tw": "中國移動咪咕",
+        "en": "China Mobile Migu",
+        "ja": "中国移動・咪咕",
+        "ko": "차이나모바일 MIGU"
+      },
+      "credit": {
+        "zh": "北京冬奥会宣传片部分后期视觉特效　钱誉文",
+        "hk": "北京冬奧會宣傳片部分後期視覺特效　錢譽文",
+        "tw": "北京冬奧會宣傳片部分後製視覺特效　錢譽文",
+        "en": "Selected visual effects for the Beijing Winter Olympics promotional film Ewan Qian",
+        "ja": "北京冬季五輪プロモーション映像の一部VFX　銭誉文",
+        "ko": "베이징 동계올림픽 홍보 영상 후반 시각효과 일부　Ewan Qian"
+      },
+      "year": "2022",
+      "entry": {
+        "zh": "中国移动咪咕｜北京冬奥影像（部分后期特效）",
+        "hk": "中國移動咪咕｜北京冬奧影像（部分後期特效）",
+        "tw": "中國移動咪咕｜北京冬奧影像（部分後製特效）",
+        "en": "China Mobile Migu | Beijing Winter Olympics. Selected visual effects.",
+        "ja": "中国移動・咪咕｜北京冬季五輪映像（一部VFX）",
+        "ko": "차이나모바일 MIGU｜베이징 동계올림픽 영상 (후반 시각효과 일부)"
+      },
+      "folio": 11
+    },
+    "zcool": {
+      "url": "/#/projects/zcool-hp-g8",
+      "projectId": "zcool-hp-live-2021",
+      "title": {
+        "zh": "站酷 CUBE 设计大会",
+        "hk": "站酷 CUBE 設計大會",
+        "tw": "站酷 CUBE 設計大會",
+        "en": "ZCOOL CUBE Design Conference",
+        "ja": "站酷 CUBEデザイン大会",
+        "ko": "ZCOOL CUBE 디자인 콘퍼런스"
+      },
+      "credit": {
+        "zh": "惠普 G8 发布会现场视觉　钱誉文",
+        "hk": "惠普 G8 發佈會現場視覺　錢譽文",
+        "tw": "惠普 G8 發表會現場視覺　錢譽文",
+        "en": "Live visuals for the HP G8 launch Ewan Qian",
+        "ja": "HP G8発表会のライブ映像　銭誉文",
+        "ko": "HP G8 발표회 라이브 비주얼　Ewan Qian"
+      },
+      "year": "2021",
+      "entry": {
+        "zh": "站酷 CUBE 设计大会｜北京（惠普 G8 发布会音画表演视觉）",
+        "hk": "站酷 CUBE 設計大會｜北京（惠普 G8 發佈會聲畫演出的視覺製作）",
+        "tw": "站酷 CUBE 設計大會｜北京（惠普 G8 發表會聲像演出視覺）",
+        "en": "ZCOOL CUBE Design Conference | HP G8 launch, Beijing. Live visuals.",
+        "ja": "站酷 CUBEデザイン大会｜北京（HP G8発表会のライブ映像）",
+        "ko": "ZCOOL CUBE 디자인 콘퍼런스｜베이징 (HP G8 발표회 오디오비주얼 공연 영상)"
+      },
+      "folio": 11
+    },
+    "garden": {
+      "url": "/#/projects/digital-garden",
+      "projectId": "digital-garden-visual-2025",
+      "recordId": "production-051-2025",
+      "title": {
+        "zh": "数字游园",
+        "hk": "數字遊園",
+        "tw": "數字遊園",
+        "en": "Digital Garden",
+        "ja": "デジタル庭園巡り",
+        "ko": "디지털 정원 산책"
+      },
+      "credit": {
+        "zh": "实时影像　钱誉文　　视觉指导　郭晓彤　　出品　Special 1",
+        "hk": "即時影像　錢譽文  視覺指導　郭曉彤  出品　Special 1",
+        "tw": "即時影像　錢譽文  視覺指導　郭曉彤  出品　Special 1",
+        "en": "Real-time visuals Ewan Qian  Visual direction Xiaotong Guo  Producer Special 1",
+        "ja": "リアルタイム映像　銭誉文  ビジュアルディレクション　郭暁彤  製作　Special 1",
+        "ko": "실시간 영상　Ewan Qian  비주얼 디렉터　Xiaotong Guo  제작　Special 1"
+      },
+      "year": "2025",
+      "entry": {
+        "zh": "「数字游园」｜西安万象城（实时影像制作）",
+        "hk": "「數字遊園」｜西安萬象城（即時影像製作）",
+        "tw": "「數字遊園」｜西安萬象城（即時影像製作）",
+        "en": "Digital Garden | Xi’an MixC. Real-time visuals.",
+        "ja": "「デジタル庭園巡り」｜西安万象城（リアルタイム映像制作）",
+        "ko": "〈디지털 정원 산책〉｜시안 완샹청 (실시간 영상 제작)"
+      },
+      "folio": 12
+    },
+    "workshops": {
+      "url": "/#/workshops/stage-replica",
+      "recordId": "workshops-037-2026",
+      "links": [
+        {
+          "url": "/#/workshops/stage-replica",
+          "title": {
+            "zh": "舞台复刻",
+            "hk": "舞台復刻",
+            "tw": "舞台復刻",
+            "en": "Stage Replica",
+            "ja": "舞台を再現する",
+            "ko": "무대 재현"
+          }
+        },
+        {
+          "url": "/#/workshops/gamified-ai-new-media-art-engineer-101",
+          "title": {
+            "zh": "极简输入：构建视听系统",
+            "hk": "極簡輸入：構建視聽系統",
+            "tw": "極簡輸入：構建視聽系統",
+            "en": "Minimal Input: Building an AV System",
+            "ja": "最小限の入力で音と映像のシステムを組む",
+            "ko": "최소 입력 — 시청각 시스템 만들기"
+          }
+        },
+        {
+          "url": "/works/records/workshops-041-2025.html",
+          "title": {
+            "zh": "游戏化 AI 生活解构师",
+            "hk": "遊戲化 AI 生活解構師",
+            "tw": "遊戲化 AI 生活解構師",
+            "en": "Gamified AI Life Deconstructors",
+            "ja": "AIとゲームで日常を解きほぐす",
+            "ko": "게임과 AI로 일상 해체하기"
+          }
+        }
+      ],
+      "title": {
+        "zh": "工作坊",
+        "hk": "工作坊",
+        "tw": "工作坊",
+        "en": "Workshops",
+        "ja": "ワークショップ",
+        "ko": "워크숍"
+      },
+      "credit": {
+        "zh": "《舞台复刻》《游戏化 AI 生活解构师》　钱誉文　　《极简输入》　钱誉文、yiyisogreen",
+        "hk": "《舞台復刻》《遊戲化 AI 生活解構師》　錢譽文  《極簡輸入》　錢譽文、yiyisogreen",
+        "tw": "《舞台復刻》《遊戲化 AI 生活解構師》　錢譽文  《極簡輸入》　錢譽文、yiyisogreen",
+        "en": "Stage Replica and Gamified AI Life Deconstructors Ewan Qian  Minimal Input Ewan Qian and yiyisogreen",
+        "ja": "「舞台を再現する」「AIとゲームで日常を解きほぐす」　銭誉文  「最小限の入力」　銭誉文、yiyisogreen",
+        "ko": "〈무대 재현〉·〈게임과 AI로 일상 해체하기〉　Ewan Qian  〈최소 입력〉　Ewan Qian, yiyisogreen"
+      }
+    },
+    "spaceport": {
+      "url": "/works/vaoe.html#spaceport",
+      "links": [
+        {
+          "url": "#digital-net",
+          "title": {
+            "zh": "NET：一种空间的诗意",
+            "hk": "NET：一種空間的詩意",
+            "tw": "NET：一種空間的詩意",
+            "en": "NET: A Kind of Poetry of Space",
+            "ja": "NET　空間の詩情",
+            "ko": "NET — 공간의 시학"
+          }
+        },
+        {
+          "url": "#digital-ozone",
+          "title": {
+            "zh": "O3　臭氧",
+            "hk": "O3　臭氧",
+            "tw": "O3　臭氧",
+            "en": "O3  /  Ozone",
+            "ja": "O3　オゾン",
+            "ko": "O3　오존"
+          }
+        }
+      ],
+      "title": {
+        "zh": "数字太空港与数字作品",
+        "hk": "數字太空港與數碼作品",
+        "tw": "數字太空港與其他數位作品",
+        "en": "Spaceport and digital works",
+        "ja": "デジタル宇宙港とデジタル作品",
+        "ko": "디지털 우주항과 디지털 작품"
+      },
+      "credit": {
+        "zh": "虚拟空间与视觉设计、NET 与 O3 系列创作　钱誉文",
+        "hk": "虛擬空間與視覺設計、NET 與 O3 系列創作　錢譽文",
+        "tw": "虛擬空間與視覺設計、NET 與 O3 系列創作　錢譽文",
+        "en": "Virtual spaces, visual design, NET and O3 series Ewan Qian",
+        "ja": "仮想空間・ビジュアルデザイン、NET・O3シリーズ制作　銭誉文",
+        "ko": "가상공간·비주얼 디자인, NET 및 O3 연작　Ewan Qian"
+      }
+    },
+    "vaoe": {
+      "url": "/works/vaoe.html",
+      "projectId": "vaoe-2023",
+      "recordId": "exhibitions-018-2023",
+      "links": [
+        {
+          "url": "/works/ether-fragments/",
+          "title": {
+            "zh": "以太碎片",
+            "hk": "以太碎片",
+            "tw": "以太碎片",
+            "en": "Ether Fragments",
+            "ja": "エーテルの断片",
+            "ko": "에테르의 파편"
+          }
+        },
+        {
+          "url": "/works/records/exhibitions-022-2022.html",
+          "title": {
+            "zh": "矩阵导航",
+            "hk": "矩陣導航",
+            "tw": "矩陣導航",
+            "en": "Matrix Navigation",
+            "ja": "マトリクス航法",
+            "ko": "매트릭스 내비게이션"
+          }
+        },
+        {
+          "url": "/works/ar-shenzhen-2022.html",
+          "title": {
+            "zh": "AR 深圳计划",
+            "hk": "AR 深圳計劃",
+            "tw": "AR 深圳計畫",
+            "en": "AR Shenzhen Plan",
+            "ja": "AR深圳計画",
+            "ko": "AR 선전 프로젝트"
+          }
+        }
+      ],
+      "title": {
+        "zh": "影像、个展与增强现实",
+        "hk": "影像、個展與擴增實境",
+        "tw": "影像、個展與擴增實境",
+        "en": "Film, solo exhibition and AR",
+        "ja": "映像、個展、拡張現実",
+        "ko": "영상, 개인전과 증강현실"
+      },
+      "credit": {
+        "zh": "影像与增强现实作品　钱誉文　　「AR 深圳计划」联合创作　陈瑛楠、钱誉文",
+        "hk": "影像與擴增實境作品　錢譽文  「AR 深圳計劃」聯合創作　陳瑛楠、錢譽文",
+        "tw": "影像與擴增實境作品　錢譽文  「AR 深圳計畫」聯合創作　陳瑛楠、錢譽文",
+        "en": "Video and AR Ewan Qian  AR Shenzhen Plan Yingnan Chen and Ewan Qian",
+        "ja": "映像・AR作品　銭誉文  「AR深圳計画」共同制作　陳瑛楠、銭誉文",
+        "ko": "영상·증강현실 작품　Ewan Qian  ‘AR 선전 프로젝트’ 공동 창작　Yingnan Chen, Ewan Qian"
+      },
+      "year": "2023",
+      "entry": {
+        "zh": "《虚拟航线》｜个人展览，南昌路 312 号，上海（影像与增强现实）",
+        "hk": "《虛擬航線》｜個展，南昌路 312 號，上海（影像與擴增實境）",
+        "tw": "《虛擬航線》｜個展，南昌路 312 號，上海（影像與擴增實境）",
+        "en": "Virtual Airlines | Solo show, 312 Nanchang Road, Shanghai. Video and AR.",
+        "ja": "「仮想航路」｜個展、南昌路312号、上海（映像・AR）",
+        "ko": "《가상 항로》｜개인전, 상하이 난창루 312번지 (영상·증강현실)"
+      },
+      "folio": 14
+    },
+    "singland": {
+      "url": "/#/projects/rain-singapore",
+      "projectId": "rain-singapore-visual-2026",
+      "recordId": "production-049-2025",
+      "title": {
+        "zh": "SINGLAND FESTIVAL 2026",
+        "hk": "SINGLAND FESTIVAL 2026",
+        "tw": "SINGLAND FESTIVAL 2026",
+        "en": "SINGLAND FESTIVAL 2026",
+        "ja": "SINGLAND FESTIVAL 2026",
+        "ko": "SINGLAND FESTIVAL 2026"
+      },
+      "credit": {
+        "zh": "钱誉文参与开场动画、艺人入场短片与曲目视觉制作。后两项由 Fortune Art Production 制作。",
+        "hk": "錢譽文參與製作開場動畫、藝人出場短片及曲目影像。後兩項由 Fortune Art Production 製作。",
+        "tw": "錢譽文參與開場動畫、藝人出場短片與曲目視覺製作。後兩項由 Fortune Art Production 製作。",
+        "en": "Ewan Qian contributed to the opening animation and to the artist entrance films and concert visuals produced by Fortune Art Production.",
+        "ja": "銭誉文は開幕アニメーション、出演者の入場映像、楽曲映像の制作に参加。入場映像と楽曲映像はFortune Art Productionが制作。",
+        "ko": "Ewan Qian은 오프닝 애니메이션과 출연자 입장 영상, 곡별 영상 제작에 참여했다. 뒤의 두 작업은 Fortune Art Production이 제작했다."
+      },
+      "year": "2026",
+      "entry": {
+        "zh": "SINGLAND FESTIVAL｜新加坡（开场与曲目视觉）",
+        "hk": "SINGLAND FESTIVAL｜新加坡（開場與曲目視覺）",
+        "tw": "SINGLAND FESTIVAL｜新加坡（開場與曲目視覺）",
+        "en": "SINGLAND FESTIVAL | Singapore. Opening and song visuals.",
+        "ja": "SINGLAND FESTIVAL｜シンガポール（開幕・楽曲映像）",
+        "ko": "SINGLAND FESTIVAL｜싱가포르 (오프닝·곡별 영상)"
+      },
+      "folio": 16
+    },
+    "can-festival": {
+      "url": "/works/records/live-032-2025.html",
+      "projectId": "kashiwa-band-visual-2025",
+      "recordId": "live-032-2025",
+      "title": {
+        "zh": "KASHIWA Daisuke · CAN Festival",
+        "hk": "KASHIWA Daisuke · CAN Festival",
+        "tw": "KASHIWA Daisuke · CAN Festival",
+        "en": "KASHIWA Daisuke · CAN Festival",
+        "ja": "KASHIWA Daisuke · CAN Festival",
+        "ko": "KASHIWA Daisuke · CAN Festival"
+      },
+      "credit": {
+        "zh": "现场 VJ　钱誉文　　灯光　Wei　　摄像　CAN Festival Video Team",
+        "hk": "現場 VJ　錢譽文  燈光　Wei  攝錄　CAN Festival Video Team",
+        "tw": "現場 VJ　錢譽文  燈光　Wei  錄影　CAN Festival Video Team",
+        "en": "Live VJ Ewan Qian  Lighting Wei  Video CAN Festival Video Team",
+        "ja": "VJ　銭誉文  照明　Wei  映像撮影　CAN Festival Video Team",
+        "ko": "라이브 VJ　Ewan Qian  조명　Wei  촬영　CAN Festival Video Team"
+      },
+      "year": "2025",
+      "entry": {
+        "zh": "CAN Festival｜KASHIWA Daisuke，舟山（现场 VJ）",
+        "hk": "CAN Festival｜KASHIWA Daisuke，舟山（現場 VJ）",
+        "tw": "CAN Festival｜KASHIWA Daisuke，舟山（現場 VJ）",
+        "en": "CAN Festival | Live VJ for KASHIWA Daisuke, Zhoushan",
+        "ja": "CAN Festival｜KASHIWA Daisuke、舟山（VJ）",
+        "ko": "CAN Festival｜KASHIWA Daisuke, 저우산 (라이브 VJ)"
+      },
+      "folio": 16
+    },
+    "resonance": {
+      "url": "/works/records/live-035-2024.html",
+      "projectId": "illusion-resonance-2024",
+      "recordId": "live-035-2024",
+      "title": {
+        "zh": "幻觉共振",
+        "hk": "幻覺共振",
+        "tw": "幻覺共振",
+        "en": "Hallucination Resonance",
+        "ja": "幻覚共振",
+        "ko": "환각의 공명"
+      },
+      "credit": {
+        "zh": "视觉演出执行　钱誉文　　音乐合作　水门汀　　上海南京东路 THE BOXX",
+        "hk": "現場視覺操作　錢譽文  音樂合作　水門汀  上海南京東路 THE BOXX",
+        "tw": "視覺演出執行　錢譽文  音樂合作　水門汀  上海南京東路 THE BOXX",
+        "en": "Live visuals Ewan Qian  Music collaborator 水门汀  THE BOXX, East Nanjing Road, Shanghai",
+        "ja": "映像オペレーション　銭誉文  音楽協力　水门汀  上海・南京東路 THE BOXX",
+        "ko": "라이브 영상 운용　Ewan Qian  음악 협업　水门汀  상하이 난징둥루 THE BOXX"
+      }
+    },
+    "drop-chongqing": {
+      "url": "/works/records/exhibitions-011-2025.html",
+      "projectId": "drop-flow",
+      "recordId": "exhibitions-011-2025",
+      "title": {
+        "zh": "滴流 · 重庆",
+        "hk": "滴流 · 重慶",
+        "tw": "滴流 · 重慶",
+        "en": "Drop Flow · Chongqing",
+        "ja": "Drop Flow・重慶",
+        "ko": "Drop Flow · 충칭"
+      },
+      "credit": {
+        "zh": "异形屏版　VIRTURA　　「流光绘影」光影科技艺术节",
+        "hk": "異形屏版　VIRTURA  「流光繪影」光影科技藝術節",
+        "tw": "異形螢幕版　VIRTURA  「流光繪影」光影科技藝術節",
+        "en": "Custom screen version VIRTURA  Light & Shadow Technology Art Festival",
+        "ja": "変形スクリーン版　VIRTURA  「流光絵影」光影科技芸術祭",
+        "ko": "비정형 스크린 버전　VIRTURA  ‘빛으로 그린 풍경’ 빛과 영상 기술예술제"
+      },
+      "year": "2025",
+      "entry": {
+        "zh": "《滴流》异形屏版｜重庆「流光绘影」优秀作品奖（VIRTURA）",
+        "hk": "《滴流》異形屏版｜重慶「流光繪影」優秀作品獎（VIRTURA）",
+        "tw": "《滴流》異形螢幕版｜重慶「流光繪影」優秀作品獎（VIRTURA）",
+        "en": "Drop Flow, custom screen | Light & Shadow, Chongqing. Excellent Work Award (VIRTURA).",
+        "ja": "《Drop Flow》変形スクリーン版｜重慶「流光絵影」優秀作品賞（VIRTURA）",
+        "ko": "〈Drop Flow〉 비정형 스크린 버전｜충칭 ‘빛으로 그린 풍경’ 우수작품상 (VIRTURA)"
+      },
+      "folio": 16
+    },
+    "shanhai": {
+      "url": "/works/records/production-048-2025.html",
+      "projectId": "shanhaifusheng2-visual-2025",
+      "recordId": "production-048-2025",
+      "title": {
+        "zh": "山海浮生 II · 八荒祭",
+        "hk": "山海浮生 II · 八荒祭",
+        "tw": "山海浮生 II · 八荒祭",
+        "en": "The Floating Life II · Bahuang Ji",
+        "ja": "山海浮生 II・八荒祭",
+        "ko": "산해부생 II · 팔황제"
+      },
+      "credit": {
+        "zh": "部分舞台视觉与平面物料　钱誉文参与制作　　爱丁堡艺穗节「聚焦中国」",
+        "hk": "部分舞台視覺與平面設計　錢譽文參與製作  愛丁堡藝穗節「聚焦中國」",
+        "tw": "部分舞台視覺與平面宣傳品　錢譽文參與製作  愛丁堡藝穗節「聚焦中國」",
+        "en": "Selected stage visuals and graphics Ewan Qian, contributing artist  Focus China, Edinburgh Festival Fringe",
+        "ja": "舞台映像の一部と印刷物の制作に銭誉文が参加  エディンバラ・フリンジ「聚焦中国」",
+        "ko": "무대 영상과 그래픽 일부 제작 참여　Ewan Qian  에든버러 프린지 ‘Focus China’"
+      },
+      "year": "2025",
+      "entry": {
+        "zh": "《山海浮生 II：八荒祭》｜爱丁堡艺穗节「聚焦中国」（部分舞台视觉与平面物料）",
+        "hk": "《山海浮生 II：八荒祭》｜愛丁堡藝穗節「聚焦中國」（部分舞台視覺與平面設計）",
+        "tw": "《山海浮生 II：八荒祭》｜愛丁堡藝穗節「聚焦中國」（部分舞台視覺與平面宣傳品）",
+        "en": "The Floating Life II: Bahuang Ji | Focus China, Edinburgh Festival Fringe. Selected stage visuals and graphics.",
+        "ja": "《山海浮生 II　八荒祭》｜エディンバラ・フリンジ「聚焦中国」（舞台映像の一部・印刷物）",
+        "ko": "〈산해부생 II — 팔황제〉｜에든버러 프린지 ‘Focus China’ (무대 영상·그래픽 일부)"
+      },
+      "folio": 16
+    },
+    "jelly-tower": {
+      "url": "#digital-jelly",
+      "year": "2025",
+      "entry": {
+        "zh": "《数字果冻》《信息塔》｜数字影像",
+        "hk": "《數字果凍》《信息塔》｜數碼影像",
+        "tw": "《數字果凍》《信息塔》｜數位影像",
+        "en": "Digital Jelly and Information Tower | Digital video",
+        "ja": "《デジタルゼリー》《情報の塔》｜デジタル映像",
+        "ko": "〈디지털 젤리〉, 〈정보의 탑〉｜디지털 영상"
+      },
+      "folio": 15
+    },
+    "net": {
+      "url": "#digital-net",
+      "year": "2024",
+      "entry": {
+        "zh": "《NET：一种空间的诗意》｜三维渲染，九幅",
+        "hk": "《NET：一種空間的詩意》｜三維渲染，九幅",
+        "tw": "《NET：一種空間的詩意》｜三維算圖，九幅",
+        "en": "NET: A Kind of Poetry of Space | Nine 3D renders",
+        "ja": "《NET　空間の詩情》｜3Dレンダリング、全9点",
+        "ko": "〈NET — 공간의 시학〉｜3D 렌더링 9점"
+      },
+      "folio": 15
+    },
+    "ether": {
+      "url": "/works/ether-fragments/",
+      "year": "2023",
+      "entry": {
+        "zh": "《以太碎片》｜第十届西岸艺术与设计博览会 DREAM·video 影像单元，上海",
+        "hk": "《以太碎片》｜第十屆西岸藝術與設計博覽會 DREAM·video 影像單元，上海",
+        "tw": "《以太碎片》｜第十屆西岸藝術與設計博覽會 DREAM·video 影像單元，上海",
+        "en": "Ether Fragments | DREAM·video, 10th West Bund Art & Design Fair, Shanghai",
+        "ja": "《エーテルの断片》｜第10回ウェストバンド・アート＆デザインフェア「DREAM·video」、上海",
+        "ko": "〈에테르의 파편〉｜제10회 웨스트번드 아트 & 디자인 DREAM·video 부문, 상하이"
+      },
+      "folio": 14
+    },
+    "matrix": {
+      "url": "/works/records/exhibitions-022-2022.html",
+      "year": "2022",
+      "entry": {
+        "zh": "《矩阵导航》｜第八届上海青年艺术博览会，海派艺术馆，上海",
+        "hk": "《矩陣導航》｜第八屆上海青年藝術博覽會，海派藝術館，上海",
+        "tw": "《矩陣導航》｜第八屆上海青年藝術博覽會，海派藝術館，上海",
+        "en": "Matrix Navigation | 8th Shanghai Young Art Fair, Shanghai Style Art Museum",
+        "ja": "《マトリクス航法》｜第8回上海青年芸術博覧会、海派芸術館、上海",
+        "ko": "〈매트릭스 내비게이션〉｜제8회 상하이 청년아트페어, 하이파이미술관, 상하이"
+      },
+      "folio": 14
+    },
+    "drop-prize": {
+      "url": "/works/records/awards-004-2025.html",
+      "year": "2025",
+      "entry": {
+        "zh": "《滴流》｜杭州国际电子音乐作曲比赛 C 组一等奖（作曲徐昊，视觉钱誉文）",
+        "hk": "《滴流》｜杭州國際電子音樂作曲比賽 C 組一等獎（作曲徐昊，視覺錢譽文）",
+        "tw": "《滴流》｜杭州國際電子音樂作曲比賽 C 組一等獎（作曲徐昊，視覺錢譽文）",
+        "en": "Drop Flow | First Prize, Group C, Hangzhou International Electronic Music Composition Competition. Music Hao Xu, visuals Ewan Qian.",
+        "ja": "《Drop Flow》｜杭州国際電子音楽作曲コンクールC部門一等賞（作曲　徐昊、映像　銭誉文）",
+        "ko": "〈Drop Flow〉｜항저우 국제전자음악 작곡 경연 C조 1등상 (작곡 Hao Xu, 영상 Ewan Qian)"
+      },
+      "folio": 4
+    },
+    "aquarium": {
+      "url": "/works/records/exhibitions-013-2025.html",
+      "year": "2025",
+      "entry": {
+        "zh": "《观察与共生》｜「数字水族馆」，坪山展览馆，深圳（沈轩、钱誉文）",
+        "hk": "《觀察與共生》｜「數字水族館」，坪山展覽館，深圳（沈軒、錢譽文）",
+        "tw": "《觀察與共生》｜「數字水族館」，坪山展覽館，深圳（沈軒、錢譽文）",
+        "en": "Observation and Symbiosis | Digital Aquarium, Pingshan Exhibition Gallery, Shenzhen. Xuan Shen and Ewan Qian.",
+        "ja": "《観察と共生》｜「デジタル水族館」、坪山展覧館、深圳（沈軒、銭誉文）",
+        "ko": "〈관찰과 공생〉｜《디지털 수족관》, 핑산전시관, 선전 (Xuan Shen, Ewan Qian)"
+      },
+      "folio": 12
+    },
+    "timer-prize": {
+      "url": "/works/records/award-chinagraph-2024-timer.html",
+      "year": "2024",
+      "entry": {
+        "zh": "《控时者》｜ChinaGraph 电子剧场优秀音乐作品二等奖（徐昊、钱誉文）",
+        "hk": "《控時者》｜ChinaGraph 電子劇場優秀音樂作品二等獎（徐昊、錢譽文）",
+        "tw": "《控時者》｜ChinaGraph 電子劇場優秀音樂作品二等獎（徐昊、錢譽文）",
+        "en": "TIMER | Second Prize for Music, ChinaGraph Electronic Theatre (Hao Xu, Ewan Qian)",
+        "ja": "《TIMER》｜ChinaGraph 電子劇場 優秀音楽作品二等賞（徐昊、銭誉文）",
+        "ko": "〈TIMER〉｜ChinaGraph 전자극장 우수 음악 작품 2등상 (Hao Xu, Ewan Qian)"
+      },
+      "folio": 6
+    },
+    "k11": {
+      "url": "/works/records/exhibitions-019-2023.html",
+      "year": "2023",
+      "entry": {
+        "zh": "《观察与共生》｜上海 K11「看见生命力」艺术展",
+        "hk": "《觀察與共生》｜上海 K11「看見生命力」藝術展",
+        "tw": "《觀察與共生》｜上海 K11「看見生命力」藝術展",
+        "en": "Observation and Symbiosis | Seeing Vitality, K11 Shanghai",
+        "ja": "《観察と共生》｜上海K11「生命力を見る」展",
+        "ko": "〈관찰과 공생〉｜상하이 K11 《생명력을 보다》전"
+      },
+      "folio": 17
+    },
+    "praise": {
+      "url": "/works/records/exhibitions-020-2023.html",
+      "year": "2023",
+      "entry": {
+        "zh": "《生命的礼赞》｜上海世纪汇广场（气膜装置视觉）",
+        "hk": "《生命的禮讚》｜上海世紀匯廣場（氣膜裝置視覺）",
+        "tw": "《生命的禮讚》｜上海世紀匯廣場（氣膜裝置視覺）",
+        "en": "In Praise of Life | Century Link, Shanghai. Inflatable installation visuals.",
+        "ja": "《生命への賛歌》｜上海世紀匯広場（空気膜造形の映像）",
+        "ko": "〈생명 예찬〉｜상하이 스지후이 광장 (공기막 설치 영상)"
+      },
+      "folio": 17
+    },
+    "natural": {
+      "url": "/works/records/exhibitions-021-2023.html",
+      "year": "2023",
+      "entry": {
+        "zh": "《数字空间与自然共生》｜龙湖上海奉贤天街（影像装置）",
+        "hk": "《數字空間與自然共生》｜龍湖上海奉賢天街（影像裝置）",
+        "tw": "《數字空間與自然共生》｜龍湖上海奉賢天街（影像裝置）",
+        "en": "Digital Space and Natural Symbiosis | Longfor Fengxian Paradise Walk, Shanghai. Video installation.",
+        "ja": "《デジタル空間と自然の共生》｜龍湖上海奉賢天街（映像インスタレーション）",
+        "ko": "〈디지털 공간과 자연의 공생〉｜룽후 상하이 펑셴 톈제 (영상 설치)"
+      },
+      "folio": 17
+    },
+    "aalto": {
+      "url": "/works/records/education-aalto-introduction-to-vr-2024.html",
+      "year": "2024",
+      "entry": {
+        "zh": "阿尔托大学暑期学校｜Introduction to VR，芬兰（短期课程）",
+        "hk": "阿爾托大學暑期學校｜Introduction to VR，芬蘭（短期課程）",
+        "tw": "阿爾托大學暑期學校｜Introduction to VR，芬蘭（短期課程）",
+        "en": "Introduction to VR | Aalto University Summer School, Finland. Short course.",
+        "ja": "アールト大学サマースクール｜Introduction to VR、フィンランド（短期課程）",
+        "ko": "알토대학교 여름학교｜Introduction to VR, 핀란드 (단기 과정)"
+      },
+      "folio": 17
+    },
+    "henan": {
+      "url": "/works/records/education-hen-an-university-2017-2021.html",
+      "year": "2021",
+      "entry": {
+        "zh": "河南工程学院｜数字媒体艺术，郑州（艺术学学士）",
+        "hk": "河南工程學院｜數字媒體藝術，鄭州（藝術學學士）",
+        "tw": "河南工程學院｜數位媒體藝術，鄭州（藝術學學士）",
+        "en": "BA in Digital Media Art | Henan University of Engineering, Zhengzhou",
+        "ja": "河南工程学院｜デジタルメディアアート、鄭州（学士・芸術学）",
+        "ko": "허난공정학원｜디지털미디어아트, 정저우 (예술학사)"
+      },
+      "folio": 17
+    }
+  },
+  "artworks": [
+    {
+      "id": "net",
+      "title": {
+        "zh": "NET：一种空间的诗意",
+        "hk": "NET：一種空間的詩意",
+        "tw": "NET：一種空間的詩意",
+        "en": "NET: A Kind of Poetry of Space",
+        "ja": "NET　空間の詩情",
+        "ko": "NET — 공간의 시학"
+      },
+      "description": {
+        "zh": "绿色长带穿行于白色梁柱之间。在这组九幅作品里，钱誉文不断变换视点和天空的颜色。远看，几何结构像一座悬在轨道上的空间站。靠近后，一条带子就能横贯整个画面。",
+        "hk": "綠色長帶穿梭於白色樑柱之間。錢譽文在這組九幅作品中不斷變換視角和天空的顏色。遠看，幾何結構猶如懸在軌道上的太空站。近看，一條綠帶已足以橫跨整個畫面。",
+        "tw": "綠色長帶穿梭在白色梁柱之間。在這組九幅作品中，錢譽文不斷變換視點與天空的顏色。遠看，幾何結構猶如懸在軌道上的太空站。靠近時，光是一條帶子就橫跨整個畫面。",
+        "en": "Long green ribbons weave between white beams and columns. Across nine images, Ewan Qian varies the viewpoint and the colour of the sky. From a distance, the structure resembles a space station in orbit. Up close, a single ribbon spans the frame.",
+        "ja": "緑の帯が白い梁と柱の間を縫う。全9点の連作で、銭誉文は視点と空の色を次々と変えていく。遠くから見れば、幾何学的な構造は軌道上に浮かぶ宇宙ステーションのようだ。近づくと、一本の帯が画面の端から端まで伸びる。",
+        "ko": "흰 기둥과 보 사이로 긴 녹색 띠가 지나간다. 아홉 점의 연작에서 Ewan Qian은 시점과 하늘의 색을 거듭 바꾼다. 멀리서 보면 기하학적 구조물이 궤도에 떠 있는 우주 정거장 같다. 가까이 다가가면 띠 하나가 화면 전체를 가로지른다."
+      },
+      "images": [
+        {
+          "file": "net1.jpg",
+          "sha256": "f1938b7329dd703767ca14cb65085fa3d231413618426e06b2bf1a4dd6ec36fc"
+        },
+        {
+          "file": "net4.jpg",
+          "sha256": "3bd065eb0d3c42eee88cf3437e4d2910a0dbb7ad299b81e9ef96282d31840382"
+        },
+        {
+          "file": "net9.jpg",
+          "sha256": "7cb3d7e0bf4c6a17c2294f23cd2541cbe77f0f21878e35488a7cc89eed0b0d88"
+        }
+      ],
+      "caption": {
+        "zh": "NET-1、NET-4、NET-9　 /　 九幅三维渲染作品选三",
+        "hk": "NET-1、NET-4、NET-9　 /　 選自九幅三維渲染作品",
+        "tw": "NET-1、NET-4、NET-9　 /　 選自九幅三維算圖作品",
+        "en": "NET-1, NET-4, NET-9  /  Three of nine 3D renders",
+        "ja": "NET-1、NET-4、NET-9　 /　 3Dレンダリング全9点より3点",
+        "ko": "NET-1, NET-4, NET-9　 /　 3D 렌더링 9점 중 3점"
+      }
+    },
+    {
+      "id": "ozone",
+      "title": {
+        "zh": "O3　臭氧",
+        "hk": "O3　臭氧",
+        "tw": "O3　臭氧",
+        "en": "O3  /  Ozone",
+        "ja": "O3　オゾン",
+        "ko": "O3　오존"
+      },
+      "description": {
+        "zh": "从地面向上望，珊瑚色的碎片穿过一层层蓝色。钱誉文以这个视角想象地球与太空交界的地方。",
+        "hk": "從地面仰望，珊瑚色的碎片穿過層層藍色。錢譽文從這個角度想像地球與太空的交界。",
+        "tw": "從地面往上看，珊瑚色的碎片穿過層層藍色。錢譽文從這個角度想像地球與太空的交界。",
+        "en": "Seen from the ground, coral-coloured fragments pass through layers of blue. From this vantage point, Qian imagines the boundary between Earth and space.",
+        "ja": "地上から見上げると、珊瑚色のかけらが幾重にも重なる青を貫く。銭誉文はこの視点から、地球と宇宙の境目を思い描いた。",
+        "ko": "지상에서 올려다보면 산호색 파편들이 겹겹의 푸른빛을 뚫고 지나간다. Ewan Qian은 이 시점에서 지구와 우주의 경계를 상상했다."
+      },
+      "images": [
+        {
+          "file": "ozone.jpg",
+          "sha256": "5e7ef72ba194f83c57971bb6203e34aea6770d81f1383c90b5720232c6b61adc"
+        }
+      ],
+      "caption": {
+        "zh": "三维渲染",
+        "hk": "三維渲染",
+        "tw": "三維算圖",
+        "en": "3D rendering",
+        "ja": "3Dレンダリング",
+        "ko": "3D 렌더링"
+      }
+    },
+    {
+      "id": "frame",
+      "title": {
+        "zh": "数字装裱",
+        "hk": "數字裝裱",
+        "tw": "數字裝裱",
+        "en": "Digitally framed",
+        "ja": "Digitally framed",
+        "ko": "디지털 액자"
+      },
+      "description": {
+        "zh": "画面、落在墙上的影子和下方的展签，都在同一个三维场景里渲染完成。",
+        "hk": "畫面、投在牆上的影子和下方的作品標籤，均在同一個三維場景中渲染而成。",
+        "tw": "作品畫面、映在牆上的影子與下方的作品標籤，都在同一個三維場景中算繪而成。",
+        "en": "Qian rendered the image, its shadow on the wall and the label below in a single 3D scene.",
+        "ja": "作品の画面も、壁に落ちる影も、その下のキャプションも、すべて同じ3D空間でレンダリングした。",
+        "ko": "그림과 벽에 드리운 그림자, 아래쪽의 작품 설명표까지 모두 하나의 3D 장면에서 렌더링했다."
+      },
+      "images": [
+        {
+          "file": "frame.jpg",
+          "sha256": "717a7bbabed6a20a303fe372ac51a271d6df324805407cef39cc2419467c7b8b"
+        }
+      ]
+    },
+    {
+      "id": "jelly",
+      "title": {
+        "zh": "数字果冻",
+        "hk": "數字果凍",
+        "tw": "數字果凍",
+        "en": "Digital Jelly",
+        "ja": "デジタルゼリー",
+        "ko": "디지털 젤리"
+      },
+      "description": {
+        "zh": "半透明的色带反复拉长、折叠，呈现出果冻般的质感。",
+        "hk": "半透明色帶反覆拉長、摺疊，呈現啫喱般的質感。",
+        "tw": "半透明的色帶反覆拉長、摺疊，呈現果凍般的質地。",
+        "en": "Translucent bands of colour stretch and fold repeatedly, taking on the texture of jelly.",
+        "ja": "半透明の色の帯が何度も引き伸ばされ、折り畳まれ、ゼリーのような質感を帯びる。",
+        "ko": "반투명한 색 띠가 길게 늘어났다 접히기를 반복하며 젤리 같은 질감을 드러낸다."
+      },
+      "images": [
+        {
+          "file": "jelly.jpg",
+          "sha256": "43e3a8f3a9b137569468f8dca7d4daae32de65ac50bd9dd8eee254598fee5743"
+        }
+      ],
+      "caption": {
+        "zh": "影像，2025",
+        "hk": "影像，2025",
+        "tw": "影像，2025",
+        "en": "Video, 2025",
+        "ja": "映像、2025",
+        "ko": "영상, 2025"
+      }
+    },
+    {
+      "id": "tower",
+      "title": {
+        "zh": "信息塔",
+        "hk": "信息塔",
+        "tw": "信息塔",
+        "en": "Information Tower",
+        "ja": "情報の塔",
+        "ko": "정보의 탑"
+      },
+      "description": {
+        "zh": "一座塔从黑色砾石中升起。视点缓缓移动，看似坚实的墙面逐渐分解成一排排独立的薄片。",
+        "hk": "一座塔從黑色礫石中升起。視點緩緩移動，看似堅固的牆面逐漸分解成一排排薄片。",
+        "tw": "一座塔從黑色礫石中升起。隨著視點緩緩移動，看似堅實的牆面逐漸分解成一排排獨立的薄片。",
+        "en": "A tower rises from black gravel. As the viewpoint shifts, its solid-looking walls break into rows of thin sheets.",
+        "ja": "黒い砂利の中から塔が立ち上がる。視点がゆっくり移るにつれ、堅固に見えた壁が幾列もの薄片に分かれていく。",
+        "ko": "검은 자갈 사이에서 탑이 솟아오른다. 시점이 천천히 움직이면 단단해 보이던 벽면이 한 줄씩 늘어선 얇은 조각들로 갈라진다."
+      },
+      "images": [
+        {
+          "file": "tower.jpg",
+          "sha256": "71d648dca4ba84ad6f0cf001f62132f9e6b0dd1a3be9395f9ad1d58cd97a25ef"
+        }
+      ],
+      "caption": {
+        "zh": "影像，2025",
+        "hk": "影像，2025",
+        "tw": "影像，2025",
+        "en": "Video, 2025",
+        "ja": "映像、2025",
+        "ko": "영상, 2025"
+      }
+    }
+  ]
+}

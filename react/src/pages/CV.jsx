@@ -38,6 +38,11 @@ export default function CV() {
             <Link className="button" to="/" state={{ scrollTo: 'about' }}>{isZh ? '关于' : 'About'}</Link>
           </div>
           <p className="cv-release">{isZh ? '中英文 PDF · 2026 年 11 月版 · 各三页' : 'Chinese & English PDFs · November 2026 edition · Three pages each'}</p>
+          <nav className="cv-editions" aria-label={isZh ? '艺术履历选录与项目署名' : 'Selected CV and project credits'}>
+            <span>{isZh ? '履历选录与项目署名' : 'Selected CV & credits'}</span>
+            {[['zh','zh-CN','简体中文'],['hk','zh-HK','繁中（香港）'],['tw','zh-TW','繁中（台灣）'],['en','en','English'],['ja','ja','日本語'],['ko','ko','한국어']].map(([id,lang,label]) =>
+              <a key={id} href={base + '/works/selection/' + id + '.html'} lang={lang} hrefLang={lang}>{label}</a>)}
+          </nav>
           <p><a href="/works/microwaves-shanghai-2026/index.html">{isZh ? '2026.12.04 · SiGNO MICROWAVES SERIES · 月球无需真实存在' : '2026.12.04 · SiGNO MICROWAVES SERIES · The Moon Need Not Be Real'} ↗</a></p>
         </div>
         <figure className="cv-screen-portrait"><img src={`${base}/assets/profile/ewan-portrait-formal.webp`} alt="Ewan Qian / 钱誉文" /></figure>
