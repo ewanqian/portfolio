@@ -1,5 +1,9 @@
 # 从这里继续 / Portfolio Resume
 
+## 2026-12-27 · PORT-01 · Artist profile and image credits
+
+[Music collaboration profile handoff](docs/portfolio-maintenance-os/handoffs/2026-12-27-artist-profile.md) · [Bilingual artist introduction](about/media-profile-2026.md). Read before selecting personal press images or reusing UFO Terminal captions. The 719 performance and the 2025 Loading Project trio are distinct. MEDIA-03 now separates personal crystal renders from team case images. The issued CV, web build, Atlas and routes have not been replaced. Continue the existing R10 review and MEDIA-03 checks. Use [local intake](cms/INTAKE.md) for source folders.
+
 ## PORT-01 · R10 · Atlas reader
 
 The public Atlas at /works/atlas.html has four views. The chart plots 163 dated items by start year. The timeline and index include eight undated records. Every source, date, photo and reading path is resolved by scripts/atlas-catalog.mjs from the existing registries and content/atlas-curation.json. Keep the 171 stable IDs, public routes and 276 editorial links. Photos retain their full frame in the reader. No thumbnail sprite is needed to draw the chart. The exhibition image and the project reference have distinct captions.

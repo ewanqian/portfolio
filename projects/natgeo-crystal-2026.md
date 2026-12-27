@@ -32,13 +32,19 @@ Supporting repositories are evidence layers, not separate works:
 - `ewanqian/cng-design-archive` — 中国国家地理酒店空间数字档案；
 - `ewanqian/cng-spatial-tour` — 8 个区域 / 27 个全景视点的空间漫游与标注工具（公开仓库已存在，线上部署地址待验证；局部大厅 Mesh 不是整栋酒店的数字孪生）。
 
+## 个人渲染与团队案例 / Image credits · 2026-12-27
+
+钱誉文为矿晶空间影像渲染了透明石英、紫晶和琥珀色晶簇，也参与了酒店与体验中心的三维扫描。个人作品介绍优先采用这组三维渲染，并与建筑实拍分开标注。
+
+For the personal profile, use the clear quartz, purple quartz and amber-coloured crystal renders by Ewan Qian. The lobby image and the pink landscape are team documentation by another contributor. Neither represents Qian’s own rendering. Keep photography credits and permission for reuse separate from the visual design credit.
+
 ## Public media set
 
 Current public source assets:
 
-1. `space-lobby.jpg` — 酒店大堂多画布现场，优先 Hero；
+1. `space-lobby.jpg` — 团队大堂案例，仅作场地语境，排除于个人渲染选片；
 2. `space-preview.gif` — 现场动态；
-3. `crystal-landscape-pink.webp` — 三维内容；
+3. `crystal-landscape-pink.webp` — 团队三维内容，排除于个人渲染选片；
 4. `hero-crystal.jpg` — 晶簇主视觉；
 5. `quartz-white.jpg` — 白色石英；
 6. `quartz-amber.jpg` — 色彩版本；
@@ -67,5 +73,5 @@ Before considering homepage promotion:
 
 - confirm one concise individual-role line;
 - copy approved public media into the personal Portfolio asset tree instead of relying permanently on remote URLs;
-- visually review `space-lobby.jpg` against current TITAN / Drop Flow / TIMER / Digital Garden hero images;
+- review the artist’s credited renders at their native aspect ratio and check web publication rights before selecting a personal cover;
 - keep it in Work / Archive if it does not displace an existing Selected Work on image and authorship strength.

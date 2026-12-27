@@ -6,6 +6,14 @@
 
 Ewan Qian is an independent media artist, live visual performer and co-founder of VIRTURA. His work spans moving images, live audiovisual performance, spatial imagery and generative systems. Recent experiments use sound signals, computational rules and spatial data to compose images and develop tools for his own creative and performance practice.
 
+## 音乐合作 / Live visuals for music
+
+钱誉文在上海生活和工作。他与柏大辅、村田有希合作《TITAN》时，把线条投在钢琴前方的折角纱幕上，让画面一直延伸到乐手身后的透明屏。与 Izel Yang 演出《月球无需真实存在》时，他用自己开发的工具，把一段月面影像里的不同时刻排在同一块屏幕上。到了 REACTOR 的舞池，他把屏幕当作灯光使用。画面可以缓慢地移动，一次闪光却要准确地落在鼓点上。
+
+Ewan Qian is a Shanghai-based visual artist and live performer. For TITAN with KASHIWA Daisuke and Yuki Murata, he projected lines onto angled scrims in front of the piano and carried the drawing onto a transparent screen behind the musicians. In The Moon Need Not Be Real with Izel Yang, he built tools to play several moments of the same lunar film side by side. At REACTOR, he uses the screen to light the dance floor. The image can move slowly while a single flash lands on the beat.
+
+[月球现场片段 / Watch the four-minute excerpt](https://youtu.be/8OweyseJulI) · [TITAN](https://ewanqian.site/works/titan.html) · [REACTOR](https://ewanqian.site/works/projects/reactor-2026.html)
+
 ## 2026 年作品与合作 / Works and collaborations
 
 2026 年，《无需进一步输入》在外滩大会 AI 概念艺术展呈现；12 月 4 日，钱誉文在 SiGNO MICROWAVES SERIES（The Point Shanghai）呈现《月球无需真实存在》的现场视觉，音乐为 Izel Yang 的《Towards Silence》。同年与 Leon Krykhtin、RÖ 合作 ENTROPY — ATMOSPHERIC ESCAPE，并与 Shukai / Mark、RÖ 开展 BPM Link Experiment。

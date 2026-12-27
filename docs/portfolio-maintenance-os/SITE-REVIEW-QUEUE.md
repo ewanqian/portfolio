@@ -38,7 +38,7 @@ PM owns priorities, scope and evidence gate; design reviewer owns tokens, compos
 |---|---|---|
 | MEDIA-01 | P0 | China AI Gala: personally contributed robotic imagery and mechanical-arm visuals, local original images, no other contributor's frame; verify homepage, Works, detail, permanent record. |
 | MEDIA-02 | P0 candidate restored | Both original owner-supplied exhibition photographs recovered; cover and gallery patched. Verify actual screenshots and deployment; title-only cover not accepted. |
-| MEDIA-03 | P0 | NatGeo Crystal: original lobby and crystal imagery on same-origin site; verify Works/detail/permanent record. |
+| MEDIA-03 | P0 · attribution correction 2026-12-27 | [Crystal Landscape](../../projects/natgeo-crystal-2026.md). The current lobby and pink landscape are team assets, excluded from personal render selection. Check reuse permission for the artist’s quartz renders, then inspect Works, detail, permanent record and Atlas in both languages and viewport sizes. Retain existing URLs. |
 | MEDIA-04 | P0 | Owner rejected Observation and Symbiosis, Pingshan, Workshop images; suppress wrong assignments, preserve history, recover correct distinct images if verified. |
 | IA-01 | P0 | Archive chronological within each section; no duplicated exact record ID; presentation variants retained; One Glance, Ten Thousand has Anchang Light Art Season context. |
 | IA-02 | P1 | Home: 3:2 uniform display boxes with contain (no cropping), concrete research titles; inspect actual screenshots. |

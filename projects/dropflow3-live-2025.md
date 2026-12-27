@@ -1,4 +1,14 @@
-# Rooooooom719 音画现场「滴流3.0」 2025
+# 《滴流》在 UFO Terminal 的两次呈现（2025）
+
+## Drop Flow 3.0 · Loading Project
+
+钱誉文、徐昊、许思慧在 UFO Terminal 2025 年「加载…计划」创作营中共同发展了《滴流》三人版。该版本与下列 7 月 19 日的四人现场分别署名。
+
+Ewan Qian, Hao Xu and Sihui Xu developed Drop Flow 3.0 as a trio during UFO Terminal’s 2025 Loading Project. The performance on 19 July had a separate programme and a four-person line-up.
+
+## Rooooooom719 · UFO Terminal × PRE
+
+以下活动日期、四人乘务组、流程和舞台设定均对应 719 现场。参见[演出履历](../works/records/live-033-2025.html)与[系列作品页](../works/drop-flow.html)。
 
 > 沉浸式叙事视听现场 - 深海数据流探险
 
