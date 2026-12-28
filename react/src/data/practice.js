@@ -5,7 +5,7 @@ export const practice = [
     zh: '演出邀约', en: 'Live bookings', action: ['洽询演出档期', 'Ask about dates'],
     examples: [
       ['/works/microwaves-shanghai-2026/', '月球无需真实存在 · 现场视觉', 'The Moon Need Not Be Real · Live visuals'],
-      ['/works/drop-flow.html', '滴流 · VIRTURA 环幕演出', 'Drop Flow · VIRTURA live'],
+      ['/works/drop-flow.html#room719', '滴流 3.0 · Rooooooom719', 'Drop Flow 3.0 · Rooooooom719'],
       ['/works/sre-realtime-liveset.html', 'SRE · 视听现场', 'SRE · Audiovisual set'],
     ],
   },
@@ -23,7 +23,7 @@ export const practice = [
     zh: '展览与工作坊', en: 'Exhibitions & workshops', action: ['邀请参展或授课', 'Invite to exhibit or teach'],
     examples: [
       ['/works/field-studies-tokyo/', '实地扫描 · 东京', 'Field studies · Tokyo'],
-      ['/works/vaoe.html', '虚拟航线 · 展览与数字太空港', 'Virtual Airlines · Exhibition and spaceport'],
+      ['/works/vaoe.html#spaceport', '虚拟航线 · 展览与数字太空港', 'Virtual Airlines · Exhibition and spaceport'],
       ['/#/workshops', '工作坊与课程', 'Workshops and courses'],
     ],
   },

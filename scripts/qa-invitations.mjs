@@ -5,6 +5,8 @@ import { pathToFileURL } from 'node:url'
 const { chromium } = await import(process.env.QA_PLAYWRIGHT ? pathToFileURL(process.env.QA_PLAYWRIGHT).href : 'playwright')
 const site = (process.env.QA_ORIGIN || 'http://127.0.0.1:4173').replace(/\/$/, '')
 const copy = JSON.parse(readFileSync('content/invitations.json', 'utf8'))
+const editions = ['zh','hk','en','ja','ko']
+const languageLabels = ['简体中文','繁體中文','English','日本語','한국어']
 const browser = await chromium.launch({ executablePath: process.env.CHROME_BIN || undefined, headless: true })
 const errors = []
 async function pageFor(width, locale, javaScriptEnabled = true) {
@@ -41,7 +43,7 @@ try {
   }
   const sitemap = await getText('/sitemap.xml')
   assert.match(sitemap, /<urlset\b/)
-  for (const slug of Object.keys(copy)) assert.ok(sitemap.includes('/works/invite/' + slug + '.html'))
+  for (const slug of editions) assert.ok(sitemap.includes('/works/invite/' + slug + '.html'))
   assert.ok(sitemap.includes('/works/field-studies-tokyo/'))
   const robots = await getText('/robots.txt')
   assert.ok(robots.includes('Sitemap: https://ewanqian.site/sitemap.xml'))
@@ -55,8 +57,9 @@ try {
     const path = '/works/invite/' + slug + '.html'
     await page.goto(site + path)
     assert.equal(await page.locator('html').getAttribute('lang'), lang)
-    assert.equal(await page.locator('link[rel="canonical"]').getAttribute('href'), 'https://ewanqian.site' + path)
-    assert.equal(await page.locator('nav a[hreflang]').count(), Object.keys(copy).length)
+    assert.equal(await page.locator('link[rel="canonical"]').getAttribute('href'), 'https://ewanqian.site' + path.replace('/tw.html','/hk.html'))
+    assert.deepEqual(await page.locator('nav a[hreflang]').allTextContents(), languageLabels)
+    assert.equal(await page.locator('a[href*="tw.html"]').count(), 0)
     await checkMail(page)
     await checkImages(page, 'main img', 3)
     await page.close()
@@ -67,6 +70,7 @@ try {
     await page.goto(site + '/')
     await page.locator('a[href$="/production#contact"]').first().click()
     await page.locator('#contact .commission-address').waitFor()
+    assert.deepEqual(await page.locator('.commission-languages a').allTextContents(), languageLabels)
     await page.waitForTimeout(550)
     const y = (await page.locator('#contact').boundingBox()).y
     assert.ok(y >= -4 && y <= 400, String(y))

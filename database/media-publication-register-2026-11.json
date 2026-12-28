@@ -502,6 +502,21 @@
       "media_role": "exhibition_documentation",
       "caption_zh": "2026 外滩大会 AI 概念艺术展，《无需进一步输入》现场展台（保留原图水印）。",
       "caption_en": "2026 Inclusion AI Concept Art Exhibition — No Further Input Required, installation view (original watermarks retained)."
+    },
+    {
+      "asset_id": "cover-reactor-2026",
+      "project_id": "reactor-2026",
+      "url_or_path": "/assets/reactor-2026/reactor-2026-06.webp",
+      "origin": "web-edition",
+      "bytes": 152994,
+      "git_blob_sha1": "0111b201c5a091d8c349f2670994ed55faed7fe0",
+      "credit_status": "credited_in_web_edition",
+      "photographer_or_media_author": "Ewan Qian",
+      "permission_status": "requires_review_before_external_redistribution",
+      "editorial_status": "matched_to_project; pending_rights_review",
+      "media_role": "performance_documentation",
+      "caption_zh": "REACTOR 开幕首日，上海 C PARK。摄影／钱誉文",
+      "caption_en": "REACTOR opening day, C PARK, Shanghai. Photo by Ewan Qian."
     }
   ],
   "withheld_assets": [

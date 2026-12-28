@@ -122,7 +122,7 @@ if (exists('react/src/pages/YuJiayun45m2.jsx')) {
 
 if (exists('content/works/yujiayun-45ping-visual-2025.json')) {
   const work = JSON.parse(read('content/works/yujiayun-45ping-visual-2025.json'))
-  if (!work.image?.includes('/portfolio/assets/yujiayun-45ping/')) {
+  if (!/^\/(?:portfolio\/)?assets\/yujiayun-45ping\//.test(work.image) || work.image.includes('..')) {
     findings.push('45m2 content entry image does not use portfolio 45m2 asset path')
   }
   if (!work.sourceDocs?.includes('projects/yujiayun-45ping-visual-2025.md')) {

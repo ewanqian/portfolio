@@ -1,107 +1,48 @@
-import { Link } from 'react-router-dom'
-import { practice } from '../../data/practice'
-import { display } from '../../data/edition.js'
-import works from '../../data/generated/works'
-import { getWorkTargetUrl } from '../../data/siteDisplay'
-import { homeMainlineWorkIds, pickWorksByIds } from '../../data/siteTaxonomy'
-import { useLanguage } from '../../i18n/LanguageContext.jsx'
-import { localizeWork } from '../../i18n/content.js'
-import WorkCover from '../content/WorkCover'
+import { cover, publication, ui } from '../../data/reading.js'
+import { homeMainlineWorkIds } from '../../data/siteTaxonomy.js'
+import { homeImages } from '../../data/homeImages.js'
 
-function ProjectGrid({ items, language, featured = false }) {
-  return (
-    <div
-      className={
-        'selected-project-grid editorial-work-grid' +
-        (featured ? ' editorial-recent-grid' : ' editorial-previous-grid')
-      }
-    >
-      {items.map((work) => {
-        const local = localizeWork(work, language)
-        const card = display(work.id)
-        const title = card?.[language] || local.title
-        const context = (language==='zh'?card?.context:card?.contextEn) || local.years
-        const role = (language==='zh'?card?.role:card?.roleEn) || local.subtitle
-        const url = getWorkTargetUrl(work)
-        return (
-          <article key={work.id} data-work-id={work.id} className="selected-project-card editorial-work-card">
-            <a href={url} className="selected-project-thumb editorial-work-image" aria-label={title} tabIndex={-1}>
-              <WorkCover editorial work={work} title={title} lazy={!featured} preview />
-            </a>
-            <div className="selected-project-content editorial-work-copy">
-              <h3>
-                <a href={url}>{title}</a>
-              </h3>
-              <div className="editorial-work-meta">
-                <span>{context}</span>
-              </div>
-              <div className="editorial-work-role">{role}</div>
-            </div>
-          </article>
-        )
-      })}
-    </div>
-  )
+function supplements(key, locale) {
+  const t = ui(locale)
+  const link = k => {
+    const { url, title } = publication(k,locale)
+    return [url,title]
+  }
+  switch (key) {
+    case 'drop-biennale': return [
+      link('sre'), link('drop-719'), link('drop-camp'),
+      link('drop-cloud'),
+    ]
+    case 'reactor': return [link('urkl'), link('entropy'), link('waves'), [link('argy')[0],'ARGY presents NEWORLD · HERO DOME']]
+    case 'ersha': return [link('glance'), ['/works/field-studies-tokyo/',t('东京 · 实地扫描','東京 · 實地掃描','Tokyo · Field studies','東京・現地スキャン','도쿄 · 현장 스캔')]]
+    case 'inclusion': return [link('tundra'), link('crystal')]
+    case 'ai-gala': return [link('yu-45'),link('onefive'),link('xtep')]
+    case 'garden': return [['/#/workshops',link('workshops')[1]]]
+    case 'spaceport': return [
+      ['/works/vaoe.html#balloon',t('太空气球','太空氣球','Balloon Live Space','Balloon Live Space','Balloon Live Space')],
+      ['/works/vaoe.html#avatar','EwanCodeTalker · VRChat'],
+      ['/works/ether-fragments/',t('以太碎片','以太碎片','Ether Fragments','エーテルの断片','에테르 조각')],
+      ['/works/vaoe.html',t('虚拟航线 · 个展','虛擬航線 · 個展','Virtual Airlines · Solo exhibition','バーチャル・エアラインズ 個展','가상 항로 · 개인전')],
+      ['/works/selection/'+locale+'.html#digital-net','NET'],
+    ]
+    default: return []
+  }
 }
-// Keep every existing homepage project; reorganize only its presentation.
-const production = new Set(['system-ersha-2026', 'digital-garden-visual-2025', 'china-ai-gala-2026'])
-export default function SelectedWorks({ part = 'all' }) {
-  const { language } = useLanguage()
-  const zh = language === 'zh'
-  const selected = pickWorksByIds(works, homeMainlineWorkIds),
-    older = selected.slice(2)
-  const recent = (
-    <section
-      id="works"
-      data-curation="canonical"
-      className="selected-projects-section editorial-work-section r05-section"
-    >
-      <div className="container">
-        <div className="editorial-work-heading">
-          <h2>{zh ? '近期作品' : 'Recent works'}</h2>
-          <a href="#/works">{zh ? '全部作品' : 'All works'} ↗</a>
-        </div>
-        <ProjectGrid items={selected.slice(0, 2)} featured language={language} />
-        <nav className="practice-index" aria-label={zh ? '按合作方向查看案例' : 'Commissions by format'}>
-          {practice.map(item => (
-            <Link to={'/production#' + item.id} key={item.id}>
-              {item[language]} <span aria-hidden="true">↗</span>
-            </Link>
-          ))}
-        </nav>
-      </div>
-    </section>
-  )
-  const historical = (
-    <section id="previous-works" className="selected-projects-section editorial-work-section r05-section">
-      <div className="container">
-        <div className="editorial-work-heading">
-          <h2>{zh ? '现场与系列作品' : 'Live sets & series'}</h2>
-          <a href="#/archive">{zh ? '查看档案' : 'Archive'} ↗</a>
-        </div>
-        <ProjectGrid items={older.filter((w) => !production.has(w.id))} language={language} />
-      </div>
-    </section>
-  )
-  const collaborations = (
-    <section id="production" className="selected-projects-section editorial-work-section r05-section">
-      <div className="container">
-        <div className="editorial-work-heading">
-          <h2>{zh ? '空间与舞台影像' : 'Space & stage'}</h2>
-          <a href="#/production">{zh ? '项目与邀约' : 'Projects & enquiries'} ↗</a>
-        </div>
-        <ProjectGrid items={older.filter((w) => production.has(w.id))} language={language} />
-      </div>
-    </section>
-  )
-  if (part === 'recent') return recent
-  if (part === 'production') return collaborations
-  if (part === 'earlier') return historical
-  return (
-    <>
-      {recent}
-      {historical}
-      {collaborations}
-    </>
-  )
+
+export default function SelectedWorks({ ids = homeMainlineWorkIds, locale, opening = false }) {
+  return <div className="folio-grid">
+    {ids.map(id => {
+      const work = cover(id, locale)
+      const links = supplements(work.id,locale)
+      return <article className="editorial-work-card" data-work-id={id} key={id}>
+        <a className="plate" href={work.url}>
+          <img src={homeImages[work.src] || work.src} alt="" loading={opening ? "eager" : "lazy"} fetchPriority={opening ? "high" : "auto"} decoding="async" />
+          <h3>{work.title}<span aria-hidden="true">↗</span></h3>
+        </a>
+        <div>{work.note && <p className="plate-title">{work.note}</p>}<p>{work.year && !work.title.includes(work.year) && <time>{work.year}</time>}{work.caption}{opening && work.id==='moon' && <>　/　{ui(locale)('音乐','音樂','Music','音楽','음악')}　Izel Yang</>}</p></div>
+        {links.length > 0 && <nav aria-label={work.title}>{links.map(([href,title]) =>
+          <a key={href} href={href}>{title} <span aria-hidden="true">↗</span></a>)}</nav>}
+      </article>
+    })}
+  </div>
 }

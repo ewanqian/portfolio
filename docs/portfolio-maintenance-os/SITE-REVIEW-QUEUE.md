@@ -1,4 +1,11 @@
 # Website review board / 网站专项维护
+
+## 2026-12-29 · PORT-01 · CV reading V4
+
+The release branch uses the CV reading sequence on the homepage, separates Drop Flow presentations, and connects the six regional readers to credits and permanent records. The opening film has three stills. The Spaceport feature includes the avatar and Balloon Live Space. The Ersha feature uses architectural scans and separate film and reconstruction credits. Existing released PDFs remain unchanged.
+
+Release scope differs from the design preview. Eleven additional registry covers and the location photographs remain outside this release. Use the existing four-moon, TITAN and Hangzhou performance assets. Local checks include the 10 home works at 390 and 1440 px, both CV entry paths, registration and preservation, and public text on changed pages. See the PR for pinned screenshot pairs, coverage, CI and deployment status. Check ewanqian.site and its shared assets after the generated root update.
+
 ## 2026-12-28 · PORT-01 · Regional artist selection V3
 
 [Reader and screen comparison](releases/evidence/cv-selection-v3/). Six regional editions share a keyed selection with 44 entries, 36 credits and five digital works. See content/artist-selection.json, scripts/build-artist-selection.mjs and scripts/qa-artist-selection.mjs. Keep the November release separate. Reconcile the Hamburg and Migu source wording before adding those two case links. Existing media review and full-site localisation remain open. Check the PR for CI and live status.

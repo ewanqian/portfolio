@@ -28,7 +28,20 @@ const editorial=/^works\/(?:(?:projects|records|atlas)\/[^/]+|atlas|cabinet|time
 const feature=/^works\/(?:titan(?:-tracks)?|no-further-input-required|microwaves-shanghai-2026\/index)\.html$/
 const additional=/^works\/(?:timer|drop-flow|sre-realtime-liveset|mke-terminal)\.html$/
 const aliases={'nfi-lattice.html':'works/no-further-input-required-lattice/', 'playground.html':'works/topological-playground.html'}
-function pager(file){
+// Follow the published profile in the four main performance readers.
+// The individual Drop Flow scenes keep their own version-specific controls.
+const sequence = {
+ 'works/microwaves-shanghai-2026/index.html':[['#/','首页','Home'],['works/titan.html','机械光合 · TITAN 的全息声林','TITAN']],
+ 'works/titan.html':[['works/microwaves-shanghai-2026/','月球无需真实存在','The Moon Need Not Be Real'],['works/drop-flow.html#biennale','滴流 · 杭州双年展','Drop Flow · Hangzhou Biennale']],
+ 'works/timer.html':[['works/drop-flow.html#point-cloud','滴流 1.0','Drop Flow 1.0'],['works/projects/reactor-2026.html','REACTOR','REACTOR']],
+ 'works/sre-realtime-liveset.html':[['works/drop-flow.html#biennale','滴流 · 杭州双年展','Drop Flow · Hangzhou Biennale'],['works/drop-flow.html#room719','滴流 3.0','Drop Flow 3.0']],
+ 'works/system-ersha.html':[['works/hero-dome/','HERO DOME','HERO DOME'],['works/glance-thousand-install-2023.html','一眼万千','A Thousand Glances']],
+}
+function pager(file,base){
+ if(sequence[file]){
+   const pair=sequence[file].map(([url,zh,en],i)=>'<a href="'+base+url+'">'+(i?'':'← ')+zh+(en===zh?'':' / '+en)+(i?' →':'')+'</a>')
+   return '<div class="eq-pager" data-reading-order="2026">'+pair.join('')+'</div>'
+ }
  const [,group,id]=file.match(/^works\/(projects|records)\/(.+)\.html$/)||[]
  if(!group)return ''
  const rows=groups[group],at=rows.findIndex(r=>r.id===id)
@@ -42,7 +55,7 @@ function compose(file,root){
  const body=find('body'),head=find('head')
  const base='../'.repeat(file.split('/').length-1)
  projectEdition(file,nodes,base)
- const links=items=>items.map(([,zh,en,url])=>'<a href="'+(url==='music/reawakening/'?'/':base)+url+'" data-eq-en="'+en+'" data-eq-zh="'+zh+'">'+zh+'</a>').join('')
+ const links=items=>items.map(([id,zh,en,url])=>'<a '+(id==='cv'&&items===primary?'data-cv-reader ':'')+'href="'+(url==='music/reawakening/'?'/':base)+(id==='cv'&&items===primary?'works/selection/zh.html':url)+'" data-eq-en="'+en+'" data-eq-zh="'+zh+'">'+zh+'</a>').join('')
  const docPage=editorial.test(file),tt=file.startsWith('works/titan')
  if(docPage||feature.test(file)){
    const old=tt?nodes.find(n=>attrs(n).id==='tt-nav'):file.endsWith('/no-further-input-required.html')?nodes.find(n=>attrs(n).class==='nav'):find('nav')
@@ -69,7 +82,7 @@ function compose(file,root){
  add(head,'<link rel="stylesheet" href="'+base+'assets/reader.css"><script defer src="'+base+'assets/reader.js"></script>')
  if(/\/(?:kashiwa-titan-2025|live-031-2025|performance-titan-bolive-2025|note-kashiwa-[^/]+)\.html$/.test(file))
    add(body,'<div class="eq-related"><strong>TITAN</strong><a href="../titan.html#historical-video-archive">演出影像 / Performance Archive</a><a href="../titan-tracks.html#tracks">逐曲原图 / Track visuals</a><a href="../titan.html#credits">完整署名 / Credits</a></div>')
- add(body,pager(file)+'<div class="eq-end" role="navigation" aria-label="更多 / Explore"><strong><a href="'+base+'#/">Ewan Qian / 钱誉文</a></strong><div>'+links(secondary)+'</div></div>')
+ add(body,pager(file,base)+'<div class="eq-end" role="navigation" aria-label="更多 / Explore"><strong><a href="'+base+'#/">Ewan Qian / 钱誉文</a></strong><div>'+links(secondary)+'</div></div>')
  fs.writeFileSync(path.join(root,file),serialize(doc))
 }
 for(const root of [dist,dist+'/portfolio']){

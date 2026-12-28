@@ -16,7 +16,7 @@ export const works = [
     id: "timer",
     title: "TIMER 控时者",
     description: "围绕时间、节拍、频段与图像内部结构展开的音画互动系列。",
-    image: "/assets/home/featured-timer-main.webp",
+    image: "/assets/home/archive-timer-clean.webp",
     links: [
       { text: "详情页", url: "./works/timer.html" },
       { text: "看录像", url: "https://www.bilibili.com/video/BV1sWNWeVEVB/" }

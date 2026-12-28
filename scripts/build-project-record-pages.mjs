@@ -37,9 +37,10 @@ for(const p of registry){
  const authors=Array.isArray(p.authors)?p.authors.join(' / '):'';
  const mediaInfo=mediaById.get(p.id);
  const caption=mediaInfo?.caption_zh?'<figcaption>'+esc(mediaInfo.caption_zh)+'</figcaption>':'';
- const cover=isPublicCover(p)?'<figure class="art"><img src="'+esc(p.image)+'" alt="'+esc(p.zh)+'" loading="lazy">'+caption+'</figure>':'';
+ const cover=isPublicCover(p)&&!card?.gallery?.some(image=>image.src===p.image)?'<figure class="art"><img src="'+esc(p.image)+'" alt="'+esc(p.zh)+'" loading="lazy">'+caption+'</figure>':'';
  const workUrl=validUrl(p.url)&&!p.url.includes('/works/projects/'+p.id+'.html')?p.url:null;
- const direct=workUrl?'<a href="'+esc(workUrl)+'">完整作品或合作案例 / View work</a>':'';
+ const label=workUrl?.includes('/#/writing/')?'阅读文章 / Read article':'完整作品或合作案例 / View work';
+ const direct=workUrl?'<a href="'+esc(workUrl)+'">'+label+'</a>':'';
  const sourceEntries=(ev?.sources||[]).filter(s=>validUrl(s.url)).slice(0,12);
  const cv=records.filter(r=>r.id===card?.record||r.project_id===p.id||r.related_work_ids?.includes(p.id));
  const variants=Array.isArray(p.variants)?p.variants:[];

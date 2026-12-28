@@ -13,8 +13,8 @@ export default [
       "light-art",
       "public-art"
     ],
-    "coverImage": "archive-observation-clean.webp",
-    "image": "/assets/home/archive-observation-clean.webp",
+    "coverImage": "ar-shenzhen-info-resort-sohu.webp",
+    "image": "/assets/web-candidates/ar-shenzhen-info-resort-sohu.webp",
     "showOnHome": false,
     "relatedNodes": [],
     "relatedWritings": [],
@@ -116,7 +116,7 @@ export default [
       "apple-vision-pro"
     ],
     "coverImage": "derive-dual-city-poster.webp",
-    "image": "/portfolio/assets/raw-library/derive-dual-city-poster.webp",
+    "image": "/assets/raw-library/derive-dual-city-poster.webp",
     "showOnHome": false,
     "relatedNodes": [],
     "relatedWritings": [],
@@ -157,7 +157,7 @@ export default [
       "mixc"
     ],
     "coverImage": "digital-garden-xian-mixc-01.webp",
-    "image": "/portfolio/assets/digital-garden/digital-garden-xian-mixc-01.webp",
+    "image": "/assets/digital-garden/digital-garden-xian-mixc-01.webp",
     "showOnHome": false,
     "relatedNodes": [],
     "relatedWritings": [],
@@ -240,8 +240,8 @@ export default [
       "immersive",
       "vr"
     ],
-    "coverImage": "featured-dropflow-hangzhou-biennale-scene.webp",
-    "image": "/assets/home/featured-dropflow-hangzhou-biennale-scene.webp",
+    "coverImage": "dropflow-hangzhou-performance.jpg",
+    "image": "/assets/shared-project-media/2026/dropflow-hangzhou-performance.jpg",
     "showOnHome": true,
     "relatedNodes": [
       "drop-flow-hangzhou-biennale"
@@ -347,7 +347,7 @@ export default [
       "emotional container"
     ],
     "coverImage": "ether-fragment-1280.webp",
-    "image": "/portfolio/works/ether-fragments/images/ether-fragment-1280.webp",
+    "image": "/works/ether-fragments/images/ether-fragment-1280.webp",
     "showOnHome": false,
     "relatedNodes": [],
     "relatedWritings": [],
@@ -435,8 +435,8 @@ export default [
       "projection",
       "audiovisual"
     ],
-    "coverImage": "posterwall.webp",
-    "image": "/assets/home/posterwall.webp",
+    "coverImage": "ewan-event-phantom-resonance.webp",
+    "image": "/assets/raw-library/ewan-event-phantom-resonance.webp",
     "showOnHome": false,
     "relatedNodes": [],
     "relatedWritings": [],
@@ -712,8 +712,8 @@ export default [
       "museum",
       "conceptual"
     ],
-    "coverImage": "featured-perceptual-environments.webp",
-    "image": "/assets/home/featured-perceptual-environments.webp",
+    "coverImage": "event-2025-babel-bottle-new-media-artist-simulator-exhibition.webp",
+    "image": "/assets/raw-library/event-2025-babel-bottle-new-media-artist-simulator-exhibition.webp",
     "showOnHome": false,
     "relatedNodes": [
       "babel-bottle"
@@ -1267,8 +1267,8 @@ export default [
       "audiovisual",
       "ongoing"
     ],
-    "coverImage": "featured-timer-main.webp",
-    "image": "/assets/home/featured-timer-main.webp",
+    "coverImage": "archive-timer-clean.webp",
+    "image": "/assets/home/archive-timer-clean.webp",
     "showOnHome": false,
     "lifecycle": "active",
     "relatedNodes": [
@@ -1466,7 +1466,7 @@ export default [
       "production"
     ],
     "coverImage": "xtep-selected-01.webp",
-    "image": "/portfolio/assets/xtep-xdna/xtep-selected-01.webp",
+    "image": "/assets/xtep-xdna/xtep-selected-01.webp",
     "showOnHome": false,
     "portfolioTier": "external",
     "publicationStatus": "published",
@@ -1519,7 +1519,7 @@ export default [
       "floor-led"
     ],
     "coverImage": "intro-40s-orange-organic.webp",
-    "image": "/portfolio/assets/yujiayun-45ping/final-intro-wide/intro-40s-orange-organic.webp",
+    "image": "/assets/yujiayun-45ping/final-intro-wide/intro-40s-orange-organic.webp",
     "showOnHome": true,
     "relatedNodes": [],
     "relatedWritings": [],
@@ -1562,7 +1562,7 @@ export default [
       "production"
     ],
     "coverImage": "zcool-hp-g8-live-collage.webp",
-    "image": "/portfolio/assets/zcool-hp-g8/zcool-hp-g8-live-collage.webp",
+    "image": "/assets/zcool-hp-g8/zcool-hp-g8-live-collage.webp",
     "showOnHome": false,
     "portfolioTier": "external",
     "publicationStatus": "published",

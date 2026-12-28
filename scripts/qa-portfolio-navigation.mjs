@@ -8,7 +8,7 @@ const { chromium } = await import(
 )
 const origin = (process.env.QA_ORIGIN || 'http://127.0.0.1:4173').replace(/\/$/, '')
 const browser = await chromium.launch({ executablePath: process.env.CHROME_BIN || undefined, headless: true })
-const ids = ['works', 'previous-works', 'production', 'reading', 'about', 'artist-links']
+const ids = ['works', 'previous-works', 'production', 'about', 'reading', 'artist-links']
 try {
   for (const [width, height] of [
     [390, 844],

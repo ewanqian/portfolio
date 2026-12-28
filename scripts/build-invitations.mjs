@@ -17,7 +17,7 @@ const photos = [
 ]
 const esc = t => t.replaceAll('&','&amp;').replaceAll('"','&quot;').replaceAll('<','&lt;').replaceAll('>','&gt;')
 const page = slug => site + '/works/invite/' + slug + '.html'
-const entries = Object.entries(copy)
+const entries = ['zh','hk','en','ja','ko'].map(id => [id,copy[id]])
 const arrow = '<span class="arrow" aria-hidden="true">↗</span>'
 const alternates = entries.map(([id, item]) =>
   `<link rel="alternate" hreflang="${item.lang}" href="${page(id)}">`).join('\n')
@@ -27,16 +27,17 @@ function email(label, subject) {
 }
 function project([src, width, height, year], index, data) {
   const [name,role,alt] = data
-  return `<li><a class="project" href="${routes[index]}">
+  return `<li id="project-${index+1}"><a class="project" href="${routes[index]}">
   <img src="../..${src}" width="${width}" height="${height}" alt="${esc(alt)}" ${index ? 'loading="lazy"' : 'fetchpriority="high"'} decoding="async">
   <div class="caption"><h3>${esc(name)} ${arrow}</h3><time datetime="${year}">${year}</time></div>
   <p>${esc(role)}</p>
 </a></li>`
 }
-for (const [slug, t] of entries) {
+for (const [slug, t] of Object.entries(copy)) {
+  const current = slug === 'tw' ? 'hk' : slug
   const title = esc(t.title + ' — ' + t.name)
   const desc = esc(t.scope + ' · VIRTURA — ' + t.group)
-  const nav = entries.map(([id,v]) => `<a lang="${v.lang}" hreflang="${v.lang}" href="${id}.html"${id === slug ? ' aria-current="page"' : ''}>${esc(v.language)}</a>`).join('\n')
+  const nav = entries.map(([id,v]) => `<a lang="${v.lang}" hreflang="${v.lang}" href="${id}.html"${id === current ? ' aria-current="page"' : ''}>${esc(id === 'hk' ? '繁體中文' : v.language)}</a>`).join('\n')
   const html = `<!doctype html>
 <html lang="${t.lang}">
 <head>
@@ -45,7 +46,7 @@ for (const [slug, t] of entries) {
 <meta name="color-scheme" content="dark">
 <title>${title}</title>
 <meta name="description" content="${desc}">
-<link rel="canonical" href="${page(slug)}">
+<link rel="canonical" href="${page(current)}">
 ${alternates}
 <link rel="alternate" hreflang="x-default" href="${page('en')}">
 <meta property="og:type" content="website">
@@ -53,17 +54,18 @@ ${alternates}
 <meta property="og:title" content="${title}">
 <meta property="og:description" content="${desc}">
 <meta property="og:site_name" content="Ewan Qian">
-<meta property="og:url" content="${page(slug)}">
+<meta property="og:url" content="${page(current)}">
 <meta property="og:image" content="${site + photos[0][0]}">
 <meta property="og:image:width" content="${photos[0][1]}">
 <meta property="og:image:height" content="${photos[0][2]}">
 <meta property="og:image:alt" content="${esc(t.projects[0][2])}">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="invite.css">
+<script src="../selection/position.js" defer></script>
 </head>
 <body>
 <header>
-<a class="home" href="../../"><span aria-hidden="true">←</span> Ewan Qian <span>${esc(t.home)}</span></a>
+<a class="home" href="../../" aria-label="Ewan Qian · ${esc(t.home)}"><span aria-hidden="true">←</span><span class="name">Ewan Qian</span><span>${esc(t.home)}</span></a>
 <nav aria-label="${esc(t.languages)}">
 ${nav}
 </nav>
@@ -71,18 +73,18 @@ ${nav}
 <main>
 <section class="intro" aria-labelledby="title">
   <h1 id="title">${esc(t.title)}</h1>
-  <section>
+  <section id="personal">
     <h2>${esc(t.personal)}</h2>
     <p>${esc(t.scope)}</p>
     ${email(address,t.subject)}
   </section>
-  <section>
+  <section id="team">
     <h2>${esc(t.team)}</h2>
     <p>${esc(t.group)}</p>
     ${email(t.via,t.teamSubject)}
   </section>
   <p class="brief">${esc(t.brief)}</p>
-  <a class="mail" href="../selection/${slug}.html">${esc(selection.labels.cv[slug])} · ${esc(selection.labels.credits[slug])} ↗</a>
+  <a class="mail" href="../selection/${current}.html">CV ${selection.edition} · ${esc(selection.labels.credits[slug])} ↗</a>
 </section>
 <section class="works" aria-labelledby="examples">
   <h2 id="examples">${esc(t.selection)}</h2>

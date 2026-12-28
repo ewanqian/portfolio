@@ -7,26 +7,28 @@
       "role": "独立媒体艺术家 / 现场视觉创作者",
       "team": "VIRTURA 创作团队联合发起人",
       "short": "制作动态影像，进行现场视听与生成系统实验。",
-      "bio": "钱誉文（Ewan Qian），独立媒体艺术家、现场视觉创作者，VIRTURA 创作团队联合发起人。创作涉及动态影像、现场视听、空间影像与生成系统。近期尝试以声音信号、程序规则和空间数据组织影像，并开发用于个人创作与演出的工具。",
-      "extended": "钱誉文，1998 年生，现居上海。2021 年毕业于河南工程学院数字媒体艺术专业，毕业论文研究扩展现实中的虚拟舞台设计。他与合作者一起制作视听作品，也在音乐现场操作影像。\n\n2023 年，他把粒子生成的花朵和线网投在绍兴安昌的石桥上。光落在台阶和桥栏上，走过桥的人也进入了画面。此后的合作作品《控时者》在 UFO Terminal 展出，《滴流》参加了中国（杭州）艺术与科技国际双年展。\n\n2025 年，在柏大辅和村田有希的深圳演出《TITAN》中，他把近处折角纱幕和远处冰屏当作两层画面来处理。到 2026 年，他一面在《无需进一步输入》中研究程序如何生成影像，一面为自己的演出开发实时工具。\n\n在上海 The Point，他与 Izel Yang 合作演出《月球无需真实存在》。同一段月面影像被拆成许多个时间切片，现场改变延迟，一整排月球便重新排列。演出后，他把制作、操作和回看录像时的判断写成复盘。这些笔记和他在 REACTOR 开幕现场看 DJ 波形的经验，一同收在「写作与研究」中。"
+      "bio": "钱誉文，视觉艺术家、现场视听表演者，VIRTURA 联合发起人。他的创作横跨数字影像、现场视觉与虚拟建筑。",
+      "extended": "钱誉文关注影像如何改变人对空间的感知。2023 年，他在上海举办个展《虚拟航线》，将四组影像与增强现实作品置于一间临街展厅。同年，《以太碎片》入选第十届西岸艺术与设计博览会 DREAM·video 影像单元。片中，细线与晶体碎片不断聚散，呈现一段信息在传递中的变形。\n\n在视听现场，他把屏幕当作舞台光源，编写工具实时控制影像的运动与明暗。他在《月球无需真实存在》中错开四个月亮的运行节奏。在与柏大辅、村田有希合作的《机械光合：TITAN 的全息声林》中，他将线条投向两层纱幕，让光在钢琴与演奏者之间形成纵深。\n\n他也用三维扫描记录山野与工业建筑。在杭州艺术与科技国际双年展开幕演出《滴流》中，他制作了球形全景影像，尾声的山地景观取材于青海点云。"
     },
     "en": {
       "role": "Independent media artist / live visual performer",
       "team": "Co-founder of VIRTURA",
       "short": "Moving images, live visuals and experiments with generative systems.",
-      "bio": "Ewan Qian is an independent media artist, live visual performer and co-founder of VIRTURA. His work spans moving images, live audiovisual performance, spatial imagery and generative systems. Recent experiments use sound signals, computational rules and spatial data to compose images and develop tools for his own creative and performance practice.",
-      "extended": "Born in 1998 and based in Shanghai, Ewan Qian graduated in Digital Media Art from Henan University of Engineering in 2021. His graduation thesis examined virtual stage design in extended reality.\n\nIn 2023, Qian projected particle-generated flowers and lines onto a stone bridge in Anchang, Shaoxing. The steps, railings and passing pedestrians became part of the image. His collaborative works include TIMER at UFO Terminal and Drop Flow at the Hangzhou Art and Technology Biennale.\n\nFor KASHIWA Daisuke and Yuki Murata’s TITAN performance in Shenzhen in 2025, he worked across an angled scrim and a transparent LED screen. In 2026 he developed generative images for No Further Input Required and built tools for live performance.\n\nAt The Point Shanghai, Qian performed The Moon Need Not Be Real with Izel Yang. Changing a delay parameter rearranged a row of moons sampled from different moments in the same footage. His writing returns to decisions made during that performance and to his experience reading DJ waveforms at REACTOR."
+      "bio": "Ewan Qian is a visual artist, audiovisual performer and co-founder of VIRTURA. He works across digital video, live visuals and virtual architecture.",
+      "extended": "Qian explores how images change our perception of space. His 2023 solo exhibition Virtual Airlines brought four groups of videos and augmented reality works to a storefront gallery in Shanghai. That year, Ether Fragments screened in the DREAM·video programme at the 10th West Bund Art & Design Fair. Fine threads and crystal shards gather and scatter, tracing how a message changes in transit.\n\nQian uses screens to light the stage and builds software to control motion and brightness in real time. In The Moon Need Not Be Real, he set four moons rotating at different speeds. For Mechanical Photosynthesis: TITAN’s Holographic Sound Forest with KASHIWA Daisuke and Yuki Murata, he projected lines onto two scrims, creating layers of light between the piano and the musicians.\n\nQian also scans mountain landscapes and industrial buildings in 3D. He made the spherical panorama for Drop Flow at the opening of the Hangzhou Art and Technology International Biennale. The closing mountain landscape draws on point clouds from Qinghai."
     }
   },
   "home": [
     "microwaves-shanghai-2026",
-    "no-further-input-required",
+    "kashiwa-titan-2025",
     "drop-flow",
     "timer",
-    "kashiwa-titan-2025",
+    "reactor-2026",
     "system-ersha-2026",
+    "no-further-input-required",
+    "china-ai-gala-2026",
     "digital-garden-visual-2025",
-    "china-ai-gala-2026"
+    "vaoe-2023"
   ],
   "projects": {
     "microwaves-shanghai-2026": {
@@ -36,7 +38,7 @@
       "contextEn": "2026 · The Point Shanghai",
       "role": "现场视觉 · 音乐：Izel Yang",
       "roleEn": "Live visuals · Music: Izel Yang",
-      "cover": "/works/microwaves-shanghai-2026/media/live-moons.webp"
+      "cover": "/works/microwaves-shanghai-2026/media/cover-four-moons-2560.webp"
     },
     "no-further-input-required": {
       "zh": "无需进一步输入",
@@ -48,13 +50,15 @@
       "cover": "/assets/projects/no-further-input-required/inclusion-landscape.webp"
     },
     "drop-flow": {
-      "zh": "Drop Flow / 滴流",
-      "en": "Drop Flow",
-      "context": "2025 · 上海 UFO Terminal",
-      "contextEn": "2025 · UFO Terminal, Shanghai",
-      "role": "VIRTURA · 环幕视听现场",
-      "roleEn": "VIRTURA · Panoramic live performance",
-      "cover": "/assets/home/hero-dropflow-ufo-2025.webp"
+      "zh": "滴流 · 杭州双年展",
+      "en": "Drop Flow · Hangzhou Biennale",
+      "context": "2025 · 余杭美术馆",
+      "contextEn": "2025 · Yuhang Art Museum",
+      "role": "双年展开幕演出 · 球形全景影像",
+      "roleEn": "Biennale opening · Spherical projections",
+      "cover": "/assets/public-nodes/dropflow-hangzhou.webp",
+      "summary": "《滴流》｜首届中国（杭州）艺术与科技国际双年展，余杭美术馆，杭州（开幕演出全景影像）",
+      "summaryEn": "Drop Flow | Panoramic video for the opening performance of the first China (Hangzhou) Art and Technology International Biennale, Yuhang Art Museum."
     },
     "timer": {
       "zh": "TIMER / 控时者",
@@ -66,22 +70,26 @@
       "cover": "/assets/home/timer-loading-access-2-poster.webp"
     },
     "kashiwa-titan-2025": {
-      "zh": "柏大辅《TITAN》",
-      "en": "KASHIWA Daisuke — TITAN",
+      "zh": "机械光合 · TITAN 的全息声林",
+      "en": "Mechanical Photosynthesis · TITAN’s Holographic Sound Forest",
       "context": "2025 · BO LIVE 深圳",
       "contextEn": "2025 · BO LIVE Shenzhen",
       "role": "现场视觉制作",
       "roleEn": "Live visual production",
-      "cover": "/assets/raw-picks/titan-bolive-clean-16x9.webp"
+      "cover": "/assets/home/featured-kashiwa-bolive-shenzhen-2.webp",
+      "summary": "《机械光合：TITAN 的全息声林》｜BO LIVE，深圳（纱幕投影与现场视觉）",
+      "summaryEn": "Mechanical Photosynthesis: TITAN’s Holographic Sound Forest | BO LIVE, Shenzhen. Scrim projection and live visuals."
     },
     "system-ersha-2026": {
-      "zh": "SYSTEM × 二砂",
-      "en": "SYSTEM × ERSHA",
+      "zh": "SYSTEM × 二砂包豪斯",
+      "en": "SYSTEM × Ersha Bauhaus",
       "context": "2026 · 郑州",
       "contextEn": "2026 · Zhengzhou",
-      "role": "空间采集与点云影像",
-      "roleEn": "Spatial capture and point-cloud imagery",
-      "cover": "/assets/home/system-ersha-structure.webp"
+      "role": "三维视觉、空间采集与三维重建",
+      "roleEn": "3D visuals, capture and reconstruction",
+      "cover": "/assets/home/system-ersha-structure.webp",
+      "summary": "《时间是空间恒久的观察者》｜SYSTEM × 二砂包豪斯，郑州（三维视觉、空间采集与重建）",
+      "summaryEn": "Time Is the Eternal Observer of Space | SYSTEM × Ersha Bauhaus, Zhengzhou. 3D visuals, capture and reconstruction."
     },
     "digital-garden-visual-2025": {
       "zh": "数字游园",
@@ -178,6 +186,15 @@
       "summary": "钱誉文的单通道影像《以太碎片》于 2023 年在上海西岸艺术与设计博览会 DREAM·video 单元展映。",
       "summaryEn": "Ether Fragment, a single-channel video by Ewan Qian, screened in the DREAM·video programme at the 2023 West Bund Art & Design Fair in Shanghai.",
       "record": "exhibitions-017-2023"
+    },
+    "vaoe-2023": {
+      "zh": "VIRTURA 2114 数字太空港",
+      "en": "VIRTURA 2114 Spaceport",
+      "cover": "/assets/artist-edition/virtura-2114-overview-2023.webp",
+      "context": "虚拟航线 · VRChat",
+      "contextEn": "Virtual Airlines · VRChat",
+      "role": "虚拟空间与视觉设计",
+      "roleEn": "Virtual spaces and visual design"
     }
   },
   "archiveNotes": {

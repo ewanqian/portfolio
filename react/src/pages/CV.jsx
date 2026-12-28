@@ -1,3 +1,4 @@
+import { languages } from '../data/reading.js'
 import { Link } from 'react-router-dom'
 import Header from '../components/layout/Header'
 import Footer from '../components/layout/Footer'
@@ -30,7 +31,12 @@ export default function CV() {
             <p className="eyebrow">CURRICULUM VITAE</p>
           </div>
           <h1>{isZh ? '钱誉文' : 'Ewan Qian'}<span>{isZh ? 'Ewan Qian / 履历' : '钱誉文 / CV'}</span></h1>
-          <p className="cv-screen-lead">{isZh ? '独立媒体艺术家、现场视觉创作者，VIRTURA 联合发起人。' : 'Independent media artist, live visual performer and co-founder of VIRTURA.'}</p>
+          <p className="cv-screen-lead">{isZh ? '视觉艺术家、现场视听表演者，VIRTURA 联合发起人。' : 'Visual artist, audiovisual performer and co-founder of VIRTURA.'}</p>
+          <nav className="cv-editions" aria-label={isZh ? '艺术履历选录与项目署名' : 'Selected CV and project credits'}>
+            <span>CV 2026 · {isZh ? '履历选录与项目署名' : 'Selected CV & credits'}</span>
+            {languages.map(([id,lang,label]) =>
+              <a key={id} href={base + '/works/selection/' + id + '.html'} lang={lang} hrefLang={lang}>{label}</a>)}
+          </nav>
           <div className="cv-screen-downloads">
             <a className="button primary" href={pdfUrl('ZH')} target="_blank" rel="noopener noreferrer">{isZh ? '中文 PDF' : 'Chinese PDF'} ↗</a>
             <a className="button" href={pdfUrl('EN')} target="_blank" rel="noopener noreferrer">English PDF ↗</a>
@@ -38,12 +44,6 @@ export default function CV() {
             <Link className="button" to="/" state={{ scrollTo: 'about' }}>{isZh ? '关于' : 'About'}</Link>
           </div>
           <p className="cv-release">{isZh ? '中英文 PDF · 2026 年 11 月版 · 各三页' : 'Chinese & English PDFs · November 2026 edition · Three pages each'}</p>
-          <nav className="cv-editions" aria-label={isZh ? '艺术履历选录与项目署名' : 'Selected CV and project credits'}>
-            <span>{isZh ? '履历选录与项目署名' : 'Selected CV & credits'}</span>
-            {[['zh','zh-CN','简体中文'],['hk','zh-HK','繁中（香港）'],['tw','zh-TW','繁中（台灣）'],['en','en','English'],['ja','ja','日本語'],['ko','ko','한국어']].map(([id,lang,label]) =>
-              <a key={id} href={base + '/works/selection/' + id + '.html'} lang={lang} hrefLang={lang}>{label}</a>)}
-          </nav>
-          <p><a href="/works/microwaves-shanghai-2026/index.html">{isZh ? '2026.12.04 · SiGNO MICROWAVES SERIES · 月球无需真实存在' : '2026.12.04 · SiGNO MICROWAVES SERIES · The Moon Need Not Be Real'} ↗</a></p>
         </div>
         <figure className="cv-screen-portrait"><img src={`${base}/assets/profile/ewan-portrait-formal.webp`} alt="Ewan Qian / 钱誉文" /></figure>
       </section>
@@ -56,8 +56,8 @@ export default function CV() {
           <div className="cv-screen-related"><Link to="/works">{isZh ? '代表作品' : 'Selected works'} ↗</Link><Link to="/writing">{isZh ? '写作与研究' : 'Writing & research'} ↗</Link><a href={`${base}/works/cv-records.html`}>{isZh ? '履历检索' : 'Record index'} ↗</a></div>
         </aside>
         <div className="cv-screen-sections">
-          {cv.sections.map((section,index) => <section className="cv-screen-section" id={`cv-${section.id}`} key={section.id}>
-            <header className="cv-screen-section-heading"><span>{String(index+1).padStart(2,'0')}</span><h2>{title(section.id)}</h2></header>
+          {cv.sections.map(section => <section className="cv-screen-section" id={`cv-${section.id}`} key={section.id}>
+            <header className="cv-screen-section-heading"><h2>{title(section.id)}</h2></header>
             <div className="cv-screen-rows">{section.record_ids.map(id => {
               const record=byId.get(id)
               const node=atlas[id]
