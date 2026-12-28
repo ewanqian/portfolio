@@ -134,7 +134,7 @@ main.folio .practice-index {font-size:17px}
 
 /* Keep the same visible frame as the biennale plate in the artist profile. */
 main.folio [data-work-id="drop-flow"] .plate img,
-main.folio #series-drop-biennale img {aspect-ratio:2136/1034;object-fit:cover;object-position:center 11%}
+main.folio #series-drop-biennale img {aspect-ratio:2136/1034;object-fit:cover;object-position:center 4%}
 
 main.folio .contents .r05-section-nav button::before, .folio .folio-heading h2::before,
 .folio .catalogue-part h2::before {
