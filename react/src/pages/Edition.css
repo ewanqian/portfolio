@@ -145,3 +145,27 @@ main.folio .contents .r05-section-nav button {align-items:center}
 main.folio .contents .r05-section-nav button::before {margin:0}
 .folio .catalogue-part article > a {grid-template-columns:max(12%,4.5rem) minmax(0,1fr) auto}
 .folio .catalogue-part article time {white-space:nowrap}
+
+/* The 1920 × 536 strip keeps both edges of the rehearsal visible. */
+.rehearsal button {background:none; color:inherit; border:0; padding:0; font:inherit; cursor:pointer}
+.rehearsal .rehearsal-trigger {display:block; width:100%; margin:0 0 clamp(18px,2vw,32px)}
+.rehearsal-cover {
+  display:block; aspect-ratio:240/67;
+  background:#000 url('/assets/home/rehearsal.jpg') center/contain no-repeat;
+  background-image:image-set(url('/assets/home/rehearsal.avif') type('image/avif'),url('/assets/home/rehearsal.jpg') type('image/jpeg'));
+}
+.rehearsal video {display:block; width:100%; height:auto; aspect-ratio:240/67; object-fit:contain}
+.rehearsal-cover video {opacity:0; pointer-events:none}
+.rehearsal-cover .playing {opacity:1}
+.rehearsal-line,.rehearsal-bar {display:flex; align-items:center; justify-content:space-between; gap:8px; font-size:15px; line-height:1.4}
+.rehearsal-line {padding:10px 0; border-bottom:1px solid var(--key);font-variant-numeric:tabular-nums}
+.rehearsal-trigger:hover .rehearsal-line span:last-child {text-decoration:underline; text-underline-offset:4px}
+.rehearsal dialog {margin:auto; width:min(96vw,1920px); max-width:none; max-height:100dvh; padding:0; border:0; background:#060606; color:white}
+.rehearsal dialog::backdrop {background:rgb(0 0 0 / .95)}
+.rehearsal dialog video {max-height:calc(100dvh - 54px);background:#000}
+.rehearsal-bar {padding:0 14px}
+.rehearsal-bar button {min-height:48px; padding:0 6px}
+.rehearsal dialog a {display:block; color:inherit; padding:24px}
+.rehearsal button:focus-visible {outline:2px solid currentColor; outline-offset:-3px}
+html:has(.rehearsal dialog[open]) {overflow:hidden}
+@media(max-width:640px){.rehearsal-line {font-size:13px}}

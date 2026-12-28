@@ -1,3 +1,4 @@
+import Rehearsal from "../components/sections/Rehearsal"
 import { useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import Header from '../components/layout/Header'
@@ -98,6 +99,7 @@ export default function Home() {
               <p>{t('上海　／　VIRTURA 联合发起人','上海　／　VIRTURA 聯合發起人','Shanghai, China　 /　 Co-founder of VIRTURA','上海　／　VIRTURA 共同創設者','상하이　 /　 VIRTURA 공동 창립자')}</p>
             </div>
           </div>
+          <Rehearsal locale={locale} />
           <div className="opening-pair">
             <SelectedWorks ids={ids.slice(0,2)} locale={locale} opening />
           </div>
