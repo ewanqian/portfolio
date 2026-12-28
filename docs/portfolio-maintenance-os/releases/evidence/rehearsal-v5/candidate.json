@@ -1,0 +1,461 @@
+{
+  "commit": "f2314072ad2e91aedcfb19d2f8999db93ba3f050",
+  "rows": [
+    {
+      "path": "/",
+      "requestedLang": "zh",
+      "actualLang": "zh-CN",
+      "viewport": {
+        "id": "desktop",
+        "width": 1440,
+        "height": 900
+      },
+      "viewportWidth": 1440,
+      "scrollWidth": 1440,
+      "brokenImages": [],
+      "imageSizes": [
+        {
+          "src": "http://127.0.0.1:5382/works/microwaves-shanghai-2026/media/cover-four-moons-2560.webp",
+          "width": 2560,
+          "height": 1440,
+          "alt": "",
+          "fit": "contain",
+          "gallery": false
+        },
+        {
+          "src": "http://127.0.0.1:5382/assets/home/featured-kashiwa-bolive-shenzhen-2.webp",
+          "width": 2000,
+          "height": 1333,
+          "alt": "",
+          "fit": "contain",
+          "gallery": false
+        },
+        {
+          "src": "http://127.0.0.1:5382/assets/public-nodes/dropflow-hangzhou.webp",
+          "width": 1176,
+          "height": 1042,
+          "alt": "",
+          "fit": "cover",
+          "gallery": false
+        },
+        {
+          "src": "http://127.0.0.1:5382/assets/home/timer-loading-access-2-poster.webp",
+          "width": 1412,
+          "height": 1155,
+          "alt": "",
+          "fit": "contain",
+          "gallery": false
+        },
+        {
+          "src": "http://127.0.0.1:5382/assets/reactor-2026/reactor-2026-06.webp",
+          "width": 1800,
+          "height": 1237,
+          "alt": "",
+          "fit": "contain",
+          "gallery": false
+        },
+        {
+          "src": "http://127.0.0.1:5382/assets/home/reading/system-ersha-structure-1280.webp",
+          "width": 1280,
+          "height": 597,
+          "alt": "",
+          "fit": "contain",
+          "gallery": false
+        },
+        {
+          "src": "http://127.0.0.1:5382/assets/projects/no-further-input-required/inclusion-landscape.webp",
+          "width": 1080,
+          "height": 720,
+          "alt": "",
+          "fit": "contain",
+          "gallery": false
+        },
+        {
+          "src": "http://127.0.0.1:5382/assets/projects/china-ai-gala-2026/mechanical-arm.jpg",
+          "width": 1280,
+          "height": 720,
+          "alt": "",
+          "fit": "contain",
+          "gallery": false
+        },
+        {
+          "src": "http://127.0.0.1:5382/assets/home/reading/digital-garden-xian-mixc-01-1280.webp",
+          "width": 1280,
+          "height": 855,
+          "alt": "",
+          "fit": "contain",
+          "gallery": false
+        },
+        {
+          "src": "http://127.0.0.1:5382/assets/artist-edition/virtura-2114-overview-2023.webp",
+          "width": 1920,
+          "height": 1080,
+          "alt": "",
+          "fit": "contain",
+          "gallery": false
+        },
+        {
+          "src": "http://127.0.0.1:5382/assets/home/reading/ewan-qian-artist-portrait-2026-original-640.webp",
+          "width": 640,
+          "height": 640,
+          "alt": "钱誉文",
+          "fit": "contain",
+          "gallery": false
+        }
+      ],
+      "bodyStyle": {
+        "text": "Ewan Qian / 钱誉文\n简体中文\n繁體中文\nEnglish\n日本語\n한국어\n作品\n关于我\nCV 2026\n合作\n写作\n档案\n图谱\n钱誉文\n\n视觉艺术家、现场视听表演者\n\n上海　／　VIRTURA 联合发起人\n\n排练片段\n播放完整片段　00:12　▶\n月",
+        "size": "16px",
+        "weight": "400",
+        "lineHeight": "27.2px",
+        "family": "-apple-system, \"system-ui\", \"Helvetica Neue\", Helvetica, Arial, \"PingFang SC\", \"Noto Sans SC\", sans-serif",
+        "letterSpacing": "normal",
+        "width": 1440,
+        "color": "rgb(240, 240, 240)"
+      },
+      "issues": []
+    },
+    {
+      "path": "/",
+      "requestedLang": "en",
+      "actualLang": "en",
+      "viewport": {
+        "id": "desktop",
+        "width": 1440,
+        "height": 900
+      },
+      "viewportWidth": 1440,
+      "scrollWidth": 1440,
+      "brokenImages": [],
+      "imageSizes": [
+        {
+          "src": "http://127.0.0.1:5382/works/microwaves-shanghai-2026/media/cover-four-moons-2560.webp",
+          "width": 2560,
+          "height": 1440,
+          "alt": "",
+          "fit": "contain",
+          "gallery": false
+        },
+        {
+          "src": "http://127.0.0.1:5382/assets/home/featured-kashiwa-bolive-shenzhen-2.webp",
+          "width": 2000,
+          "height": 1333,
+          "alt": "",
+          "fit": "contain",
+          "gallery": false
+        },
+        {
+          "src": "http://127.0.0.1:5382/assets/public-nodes/dropflow-hangzhou.webp",
+          "width": 1176,
+          "height": 1042,
+          "alt": "",
+          "fit": "cover",
+          "gallery": false
+        },
+        {
+          "src": "http://127.0.0.1:5382/assets/home/timer-loading-access-2-poster.webp",
+          "width": 1412,
+          "height": 1155,
+          "alt": "",
+          "fit": "contain",
+          "gallery": false
+        },
+        {
+          "src": "http://127.0.0.1:5382/assets/reactor-2026/reactor-2026-06.webp",
+          "width": 1800,
+          "height": 1237,
+          "alt": "",
+          "fit": "contain",
+          "gallery": false
+        },
+        {
+          "src": "http://127.0.0.1:5382/assets/home/reading/system-ersha-structure-1280.webp",
+          "width": 1280,
+          "height": 597,
+          "alt": "",
+          "fit": "contain",
+          "gallery": false
+        },
+        {
+          "src": "http://127.0.0.1:5382/assets/projects/no-further-input-required/inclusion-landscape.webp",
+          "width": 1080,
+          "height": 720,
+          "alt": "",
+          "fit": "contain",
+          "gallery": false
+        },
+        {
+          "src": "http://127.0.0.1:5382/assets/projects/china-ai-gala-2026/mechanical-arm.jpg",
+          "width": 1280,
+          "height": 720,
+          "alt": "",
+          "fit": "contain",
+          "gallery": false
+        },
+        {
+          "src": "http://127.0.0.1:5382/assets/home/reading/digital-garden-xian-mixc-01-1280.webp",
+          "width": 1280,
+          "height": 855,
+          "alt": "",
+          "fit": "contain",
+          "gallery": false
+        },
+        {
+          "src": "http://127.0.0.1:5382/assets/artist-edition/virtura-2114-overview-2023.webp",
+          "width": 1920,
+          "height": 1080,
+          "alt": "",
+          "fit": "contain",
+          "gallery": false
+        },
+        {
+          "src": "http://127.0.0.1:5382/assets/home/reading/ewan-qian-artist-portrait-2026-original-640.webp",
+          "width": 640,
+          "height": 640,
+          "alt": "Ewan Qian",
+          "fit": "contain",
+          "gallery": false
+        }
+      ],
+      "bodyStyle": {
+        "text": "Ewan Qian / 钱誉文\n简体中文\n繁體中文\nEnglish\n日本語\n한국어\nWorks\nAbout\nCV 2026\nCollaborate\nWriting\nArchive\nAtlas\nEwan Qian\n\nVisual artist and audio",
+        "size": "16px",
+        "weight": "400",
+        "lineHeight": "27.2px",
+        "family": "-apple-system, \"system-ui\", \"Helvetica Neue\", Helvetica, Arial, \"PingFang SC\", \"Noto Sans SC\", sans-serif",
+        "letterSpacing": "normal",
+        "width": 1440,
+        "color": "rgb(240, 240, 240)"
+      },
+      "issues": []
+    },
+    {
+      "path": "/",
+      "requestedLang": "zh",
+      "actualLang": "zh-CN",
+      "viewport": {
+        "id": "mobile",
+        "width": 390,
+        "height": 844
+      },
+      "viewportWidth": 390,
+      "scrollWidth": 390,
+      "brokenImages": [],
+      "imageSizes": [
+        {
+          "src": "http://127.0.0.1:5382/works/microwaves-shanghai-2026/media/cover-four-moons-2560.webp",
+          "width": 2560,
+          "height": 1440,
+          "alt": "",
+          "fit": "contain",
+          "gallery": false
+        },
+        {
+          "src": "http://127.0.0.1:5382/assets/home/featured-kashiwa-bolive-shenzhen-2.webp",
+          "width": 2000,
+          "height": 1333,
+          "alt": "",
+          "fit": "contain",
+          "gallery": false
+        },
+        {
+          "src": "http://127.0.0.1:5382/assets/public-nodes/dropflow-hangzhou.webp",
+          "width": 1176,
+          "height": 1042,
+          "alt": "",
+          "fit": "cover",
+          "gallery": false
+        },
+        {
+          "src": "http://127.0.0.1:5382/assets/home/timer-loading-access-2-poster.webp",
+          "width": 1412,
+          "height": 1155,
+          "alt": "",
+          "fit": "contain",
+          "gallery": false
+        },
+        {
+          "src": "http://127.0.0.1:5382/assets/reactor-2026/reactor-2026-06.webp",
+          "width": 1800,
+          "height": 1237,
+          "alt": "",
+          "fit": "contain",
+          "gallery": false
+        },
+        {
+          "src": "http://127.0.0.1:5382/assets/home/reading/system-ersha-structure-1280.webp",
+          "width": 1280,
+          "height": 597,
+          "alt": "",
+          "fit": "contain",
+          "gallery": false
+        },
+        {
+          "src": "http://127.0.0.1:5382/assets/projects/no-further-input-required/inclusion-landscape.webp",
+          "width": 1080,
+          "height": 720,
+          "alt": "",
+          "fit": "contain",
+          "gallery": false
+        },
+        {
+          "src": "http://127.0.0.1:5382/assets/projects/china-ai-gala-2026/mechanical-arm.jpg",
+          "width": 1280,
+          "height": 720,
+          "alt": "",
+          "fit": "contain",
+          "gallery": false
+        },
+        {
+          "src": "http://127.0.0.1:5382/assets/home/reading/digital-garden-xian-mixc-01-1280.webp",
+          "width": 1280,
+          "height": 855,
+          "alt": "",
+          "fit": "contain",
+          "gallery": false
+        },
+        {
+          "src": "http://127.0.0.1:5382/assets/artist-edition/virtura-2114-overview-2023.webp",
+          "width": 1920,
+          "height": 1080,
+          "alt": "",
+          "fit": "contain",
+          "gallery": false
+        },
+        {
+          "src": "http://127.0.0.1:5382/assets/home/reading/ewan-qian-artist-portrait-2026-original-640.webp",
+          "width": 640,
+          "height": 640,
+          "alt": "钱誉文",
+          "fit": "contain",
+          "gallery": false
+        }
+      ],
+      "bodyStyle": {
+        "text": "Ewan Qian / 钱誉文\n简体中文\n繁體中文\nEnglish\n日本語\n한국어\n钱誉文\n\n视觉艺术家、现场视听表演者\n\n上海　／　VIRTURA 联合发起人\n\n排练片段\n播放完整片段　00:12　▶\n月球无需真实存在\n↗\n\n2026上海 The Point",
+        "size": "16px",
+        "weight": "400",
+        "lineHeight": "27.2px",
+        "family": "-apple-system, \"system-ui\", \"Helvetica Neue\", Helvetica, Arial, \"PingFang SC\", \"Noto Sans SC\", sans-serif",
+        "letterSpacing": "normal",
+        "width": 390,
+        "color": "rgb(240, 240, 240)"
+      },
+      "issues": []
+    },
+    {
+      "path": "/",
+      "requestedLang": "en",
+      "actualLang": "en",
+      "viewport": {
+        "id": "mobile",
+        "width": 390,
+        "height": 844
+      },
+      "viewportWidth": 390,
+      "scrollWidth": 390,
+      "brokenImages": [],
+      "imageSizes": [
+        {
+          "src": "http://127.0.0.1:5382/works/microwaves-shanghai-2026/media/cover-four-moons-2560.webp",
+          "width": 2560,
+          "height": 1440,
+          "alt": "",
+          "fit": "contain",
+          "gallery": false
+        },
+        {
+          "src": "http://127.0.0.1:5382/assets/home/featured-kashiwa-bolive-shenzhen-2.webp",
+          "width": 2000,
+          "height": 1333,
+          "alt": "",
+          "fit": "contain",
+          "gallery": false
+        },
+        {
+          "src": "http://127.0.0.1:5382/assets/public-nodes/dropflow-hangzhou.webp",
+          "width": 1176,
+          "height": 1042,
+          "alt": "",
+          "fit": "cover",
+          "gallery": false
+        },
+        {
+          "src": "http://127.0.0.1:5382/assets/home/timer-loading-access-2-poster.webp",
+          "width": 1412,
+          "height": 1155,
+          "alt": "",
+          "fit": "contain",
+          "gallery": false
+        },
+        {
+          "src": "http://127.0.0.1:5382/assets/reactor-2026/reactor-2026-06.webp",
+          "width": 1800,
+          "height": 1237,
+          "alt": "",
+          "fit": "contain",
+          "gallery": false
+        },
+        {
+          "src": "http://127.0.0.1:5382/assets/home/reading/system-ersha-structure-1280.webp",
+          "width": 1280,
+          "height": 597,
+          "alt": "",
+          "fit": "contain",
+          "gallery": false
+        },
+        {
+          "src": "http://127.0.0.1:5382/assets/projects/no-further-input-required/inclusion-landscape.webp",
+          "width": 1080,
+          "height": 720,
+          "alt": "",
+          "fit": "contain",
+          "gallery": false
+        },
+        {
+          "src": "http://127.0.0.1:5382/assets/projects/china-ai-gala-2026/mechanical-arm.jpg",
+          "width": 1280,
+          "height": 720,
+          "alt": "",
+          "fit": "contain",
+          "gallery": false
+        },
+        {
+          "src": "http://127.0.0.1:5382/assets/home/reading/digital-garden-xian-mixc-01-1280.webp",
+          "width": 1280,
+          "height": 855,
+          "alt": "",
+          "fit": "contain",
+          "gallery": false
+        },
+        {
+          "src": "http://127.0.0.1:5382/assets/artist-edition/virtura-2114-overview-2023.webp",
+          "width": 1920,
+          "height": 1080,
+          "alt": "",
+          "fit": "contain",
+          "gallery": false
+        },
+        {
+          "src": "http://127.0.0.1:5382/assets/home/reading/ewan-qian-artist-portrait-2026-original-640.webp",
+          "width": 640,
+          "height": 640,
+          "alt": "Ewan Qian",
+          "fit": "contain",
+          "gallery": false
+        }
+      ],
+      "bodyStyle": {
+        "text": "Ewan Qian / 钱誉文\n简体中文\n繁體中文\nEnglish\n日本語\n한국어\nEwan Qian\n\nVisual artist and audiovisual performer\n\nShanghai, China　 /　 Co-founder of VI",
+        "size": "16px",
+        "weight": "400",
+        "lineHeight": "27.2px",
+        "family": "-apple-system, \"system-ui\", \"Helvetica Neue\", Helvetica, Arial, \"PingFang SC\", \"Noto Sans SC\", sans-serif",
+        "letterSpacing": "normal",
+        "width": 390,
+        "color": "rgb(240, 240, 240)"
+      },
+      "issues": []
+    }
+  ]
+}
