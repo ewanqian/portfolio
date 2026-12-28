@@ -1,3 +1,4 @@
+import { languages } from '../data/reading.js'
 import { useState } from 'react'
 import { practice } from '../data/practice'
 import { Link, useLocation } from 'react-router-dom'
@@ -54,7 +55,7 @@ function Contact({ zh }) {
       <p>{zh ? '来信请简单介绍项目、时间和地点。如有场地图、屏幕规格或预算范围，欢迎一并附上。'
         : 'A short description, dates and location are enough to start. A floor plan, screen specifications or a budget range can help.'}</p>
       <nav className="commission-languages" aria-label={zh ? '其他语言的合作简介' : 'Artist and booking information'}>
-        {[['zh','zh-CN','简体中文'],['en','en','English'],['ja','ja','日本語'],['ko','ko','한국어'],['hk','zh-HK','繁中（香港）'],['tw','zh-TW','繁中（台灣）']].map(([slug, lang, label]) =>
+        {languages.map(([slug, lang, label]) =>
           <a key={slug} lang={lang} href={'/works/invite/' + slug + '.html'}>{label}</a>)}
       </nav>
     </section>

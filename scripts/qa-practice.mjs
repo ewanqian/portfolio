@@ -20,7 +20,7 @@ try {
       assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), route)
     }
     await open('/', '.practice-index')
-    assert.equal(await find('.editorial-work-card').count(), 8)
+    assert.equal(await find('.editorial-work-card').count(), 10)
     assert.equal(await find('.home-research-note:visible').count(), 3)
     await find('.research-more summary').click()
     assert.ok(await find('.home-research-note:visible').count() > 3)

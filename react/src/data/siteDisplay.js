@@ -56,7 +56,7 @@ export const homeNodeIds = [
 export const nodeLinks = {
   'babel-bottle': '',
   'can-festival': '/works/projects/kashiwa-band-visual-2025.html',
-  'drop-flow-hangzhou-biennale': '/portfolio/works/drop-flow.html',
+  'drop-flow-hangzhou-biennale': '/works/drop-flow.html#biennale',
   'observation-and-symbiosis': '',
   'ufo-terminal': '/portfolio/works/drop-flow.html'
 }
@@ -83,6 +83,8 @@ const productionRecords = {
 }
 
 function originalWorkTarget(work) {
+  if (work?.id === 'drop-flow') return '/works/drop-flow.html#biennale'
+  if (work?.id === 'system-ersha-2026') return '/works/system-ersha.html'
   if (work?.id === 'ar-shenzhen-resort-2022') return '/works/ar-shenzhen-2022.html'
   if (productionRecords[work?.id]) return '/works/projects/' + productionRecords[work.id] + '.html'
   if (work?.id === 'obs-symbiosis-2025') return '/works/observation-and-symbiosis.html'

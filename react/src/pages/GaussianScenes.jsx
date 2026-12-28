@@ -18,7 +18,7 @@ const pageCopy = {
     statViews: '可见浏览量',
     ctaProduction: '查看合作方式',
     ctaArchive: '返回档案索引',
-    ctaWorkflow: '查看方法说明',
+    ctaWorkflow: '东京实地扫描',
     readTitle: '扫描与查看结构',
     readIntro: '这一页按作品转译、环境扫描、查看位置和后续空间展示四个层级组织。每个条目保留高清图、SuperSplat 查看链接和基本扫描说明。',
     progressTitle: '档案层级',
@@ -175,7 +175,7 @@ const pageCopy = {
     statViews: 'Documented Views',
     ctaProduction: 'Open Production',
     ctaArchive: 'Back to Archive',
-    ctaWorkflow: 'Open Method Note',
+    ctaWorkflow: 'Tokyo field studies',
     readTitle: 'Spatial Sample Structure',
     readIntro: 'The archive is organized through team-project translations, independent field scans, XR extension paths, and reusable method notes.',
     progressTitle: 'Archive Layers',
@@ -429,7 +429,7 @@ function GaussianScenes() {
               <Link to="/production" className="button primary">{copy.ctaProduction}</Link>
               <Link to="/archive" className="button">{copy.ctaArchive}</Link>
               <a
-                href="https://github.com/ewanqian/portfolio/blob/main/archive/gaussian-scenes/gaussian-spatial-workflow-note.md"
+                href="/works/field-studies-tokyo/"
                 target="_blank"
                 rel="noreferrer"
                 className="button"

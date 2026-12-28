@@ -15,7 +15,6 @@ import RainSingapore from './pages/RainSingapore.jsx'
 import KashiwaTitan from './pages/KashiwaTitan.jsx'
 import DigitalGarden from './pages/DigitalGarden.jsx'
 import NatGeoCrystal from './pages/NatGeoCrystal.jsx'
-import SystemErsha from './pages/SystemErsha.jsx'
 import ChinaAIGala from './pages/ChinaAIGala.jsx'
 import CommissionedVisualProject from './pages/CommissionedVisualProject.jsx'
 import TopologicalPlayground from './pages/TopologicalPlayground.jsx'
@@ -27,10 +26,18 @@ import './styles/home-system.css'
 import './styles/navigation-adjustments.css'
 import './styles/editorial-home.css'
 import './styles/editorial-2026-dec.css'
+import './pages/Edition.css'
 
 const STATIC_WORK_SLUGS = {
   'drop-flow': true, 'timer': true, 'titan': true, 'kashiwa': true,
   'mke-terminal': true, 'sre-realtime-liveset': true, 'no-further-input-required': true,
+}
+
+function ErshaRedirect() {
+  const base = window.location.pathname.startsWith('/portfolio/') ? '/portfolio' : ''
+  const target = base + '/works/system-ersha.html'
+  useEffect(() => { window.location.replace(target) }, [target])
+  return <a href={target}>SYSTEM × 二砂包豪斯</a>
 }
 
 function App() {
@@ -42,8 +49,8 @@ function App() {
     const slug = decodeURIComponent(match[1]).replace(/\.html$/i, '')
     if (!STATIC_WORK_SLUGS[slug]) return
     const base = window.location.pathname.indexOf('/portfolio') === 0 ? '/portfolio' : ''
-    window.location.replace(`${base}/works/${slug}.html`)
-  }, [pathname])
+    window.location.replace(`${base}/works/${slug}.html${location.search}${hash}`)
+  }, [pathname, location.search, hash])
   useEffect(() => {
     const targetId = state?.scrollTo || (['/', '/cv', '/production'].includes(pathname) ? hash.slice(1) : null)
     const frame = window.requestAnimationFrame(() => {
@@ -81,7 +88,7 @@ function App() {
     <Route path="/projects/rain-singapore" element={<RainSingapore />} />
     <Route path="/projects/digital-garden" element={<DigitalGarden />} />
     <Route path="/projects/natgeo-crystal" element={<NatGeoCrystal />} />
-    <Route path="/projects/system-ersha" element={<SystemErsha />} />
+    <Route path="/projects/system-ersha" element={<ErshaRedirect />} />
     <Route path="/projects/china-ai-gala" element={<ChinaAIGala />} />
     <Route path="/projects/xtep-xdna22aw" element={<CommissionedVisualProject projectId="xtep" />} />
     <Route path="/projects/xtep-xdna" element={<CommissionedVisualProject projectId="xtep" />} />

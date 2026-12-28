@@ -44,7 +44,7 @@ function EditorialEntry({ item, language, featured = false, kind = '' }) {
 }
 
 function Writing() {
-  const { language } = useLanguage()
+  const { language, locale } = useLanguage()
   const records = writings.map((writing) => localizeWriting(writing, language))
   const published = records.filter((item) => item.articlePath && item.status === 'published')
   const featured = byOrder(published.filter((item) => item.featured === true))
@@ -58,7 +58,11 @@ function Writing() {
       <main className="page-writing writing-edition">
         <header className="section writing-edition-intro">
           <div className="container">
-            <h1>{language === 'en' ? 'Writing & Research' : '写作与研究'}</h1>
+            <h1>{language === 'en' ? 'Writing' : '写作'}</h1>
+            <nav className="reading-crosslinks">
+              <a href={'/works/selection/' + locale + '.html'}>CV 2026 ↗</a>
+              <Link to="/#about">{language === 'en' ? 'About Ewan Qian' : '关于钱誉文'} ↗</Link>
+            </nav>
 
           </div>
         </header>

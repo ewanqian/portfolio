@@ -48,7 +48,11 @@ for(const x of nodes){
  const factRows=[['时间',x.date||x.year||x.period],['场地',x.venue_zh||x.city_zh],['工作内容',x.role_zh],['参与者',(x.people||[]).map(id=>peopleById.get(id)).filter(Boolean).join('、')]];
  const facts=factRows.filter(([,v])=>v).map(([name,value])=>'<dt>'+esc(name)+'</dt><dd>'+esc(value)+'</dd>').join('');
  const links=rel.map(id=>'<a href="'+esc(id)+'.html">'+esc(byId.get(id).title_zh||byId.get(id).name_zh||id)+'</a>').concat(projectIds.map(id=>'<a href="../projects/'+esc(id)+'.html">'+esc(projectById.get(id).zh)+'</a>'));
- const refs=[...(x.sources||[]),...(x.source_url?[x.source_url]:[]),...(x.note_path?['https://github.com/ewanqian/portfolio/blob/main/'+x.note_path]:[])];
+ // Keep historic notes and their related works even when the source has moved out of the public tree.
+ const publicNote=x.note_path && /^(works|archive|content)\//.test(x.note_path) &&
+    !x.note_path.split('/').some(part=>part.startsWith('.') || part.startsWith('_')) &&
+    fs.existsSync(path.join(root,x.note_path));
+ const refs=[...(x.sources||[]),...(x.source_url?[x.source_url]:[]),...(publicNote?['https://github.com/ewanqian/portfolio/blob/main/'+x.note_path]:[])];
  const src=refs.filter(u=>typeof u==='string'&&u.startsWith('https://')).map(u=>'<a href="'+esc(u)+'" target="_blank" rel="noopener">'+esc(new URL(u).hostname)+'</a>');
  const visual=x.image_path?'<figure><img class="heroimg" src="../..'+esc(x.image_path)+'" alt="'+esc(x.title_zh||x.title_en)+'" loading="lazy"><figcaption class="small">项目空间扫描或资源索引缩略图，点击下方来源查看原始场景。</figcaption></figure>':'';
  const body='<header><p><a href="../atlas.html">← 个人图谱 / Atlas</a></p><div class="eyebrow">'+esc(categoryLabels[x.type]||x.type||'档案')+'</div><h1>'+esc(x.title_zh||x.title_en||x.id)+'</h1><p class="intro">'+desc+'</p></header>'+visual+(facts?'<div class="section"><h2>Record / 记录</h2><div><dl class="facts">'+facts+'</dl></div></div>':'')+(links.length?'<div class="section"><h2>Connections / 关联</h2><div class="linkstack">'+links.join('')+'</div></div>':'')+(src.length?'<div class="section"><h2>References / 出处</h2><div class="linkstack">'+src.join('')+'</div></div>':'');

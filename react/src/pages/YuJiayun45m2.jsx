@@ -22,7 +22,6 @@ const openingSequence = [
     descriptionZh: '第 34 秒，白色扫描线勾出人形。第 40 秒，琥珀色的 MRI 轮廓铺满长屏。第 45 秒，画面切至建筑。',
     images: [
       '/portfolio/assets/yujiayun-45ping/final-intro-wide/intro-38s-preflash-amber.webp',
-      '/portfolio/assets/yujiayun-45ping/final-intro-wide/intro-40s-orange-organic.webp',
       '/portfolio/assets/yujiayun-45ping/final-intro-wide/intro-42s-heat-depth.webp',
       '/portfolio/assets/yujiayun-45ping/final-intro-wide/intro-44s-orange-cut.webp'
     ]
@@ -34,7 +33,6 @@ const openingSequence = [
     descriptionZh: '橙色光带纵向扫过建筑的局部。轮廓逐渐模糊，红色加深，强光一闪而过。',
     images: [
       '/portfolio/assets/yujiayun-45ping/final-intro-wide/intro-45s-orange-vertical.webp',
-      '/portfolio/assets/yujiayun-45ping/final-intro-wide/intro-46s-orange-arc.webp',
       '/portfolio/assets/yujiayun-45ping/final-intro-wide/intro-47s-red-density.webp',
       '/portfolio/assets/yujiayun-45ping/final-intro-wide/intro-49s-hard-flash.webp',
       '/portfolio/assets/yujiayun-45ping/final-intro-wide/intro-52s-architecture.webp'
@@ -308,8 +306,22 @@ function YuJiayun45m2() {
                   : 'Ewan Qian created the opening film, including its MRI sequence, and contributed visuals for selected songs and the LED floor.'}
               </p>
             </div>
-            <div className="project-hero-media">
-              <img src="/portfolio/assets/yujiayun-45ping/final-intro-wide/intro-40s-orange-organic.webp" alt={isZh ? '开场影片第 40 秒，黑色背景上的琥珀黄色 MRI 扫描轮廓' : 'Amber MRI contours against black, 40 seconds into the opening film'} />
+            <div className="project-hero-media yujiayun-opening">
+              <img
+                src="/portfolio/assets/yujiayun-45ping/final-intro-wide/intro-40s-orange-organic.webp"
+                width="2200" height="550"
+                alt={isZh ? '开场影片第 40 秒，黑色背景上的琥珀黄色 MRI 扫描轮廓' : 'Amber MRI contours against black, 40 seconds into the opening film'}
+              />
+              <img
+                src="/portfolio/assets/yujiayun-45ping/final-intro-wide/intro-46s-orange-arc.webp"
+                width="2200" height="550"
+                alt={isZh ? '开场影片第 46 秒，橙黄色光线勾出建筑轮廓' : 'Orange light traces the outlines of buildings, 46 seconds into the opening film'}
+              />
+              <img
+                src="/portfolio/assets/yujiayun-45ping/gallery/opening-wide-10.webp"
+                width="2400" height="600"
+                alt={isZh ? '白色粒子在黑底上聚成余佳运演唱会片名「45㎡」' : 'White particles form the title of Yu Jiayun’s concert, “45 m²”, against black'}
+              />
             </div>
           </div>
         </section>

@@ -14,7 +14,7 @@
     {
       "id": "rain-singapore-visual-2026",
       "zh": "Rain 新加坡跨年专场",
-      "en": "Rain 新加坡跨年专场",
+      "en": "Rain · New Year’s Eve Concert, Singapore",
       "year": "2026",
       "category": "Production",
       "url": "https://ewanqian.site/#/projects/rain-singapore",
@@ -37,7 +37,7 @@
       "en": "ENTROPY",
       "year": "2026",
       "category": "Live",
-      "url": null,
+      "url": "https://ewanqian.site/#/writing/entropy-two-screen-2026",
       "image": null,
       "variants": []
     },
@@ -58,13 +58,13 @@
       "year": "2026",
       "category": "Live",
       "url": null,
-      "image": null,
+      "image": "/assets/reactor-2026/reactor-2026-06.webp",
       "variants": []
     },
     {
       "id": "urkl-2026",
-      "zh": "URKL 机器人格斗赛 VJ",
-      "en": "URKL Robot Fighting — Live Visuals",
+      "zh": "URKL 城市巡回赛",
+      "en": "URKL City Tour",
       "year": "2026",
       "category": "Live",
       "url": null,
@@ -127,7 +127,7 @@
       "en": "Stage Casting",
       "year": "2026–",
       "category": "Research",
-      "url": null,
+      "url": "https://ewanqian.site/#/writing/scene-forge-reader-02",
       "image": null,
       "variants": [
         {
@@ -193,11 +193,13 @@
       "variants": [
         {
           "year": "2025",
-          "title": "Drop Flow 3.0 / UFO Terminal"
+          "title": "Drop Flow 3.0 / UFO Terminal",
+          "url": "https://ewanqian.site/works/drop-flow.html#room719"
         },
         {
           "year": "2025",
-          "title": "Drop Flow / 杭州双年展开幕节点"
+          "title": "Drop Flow / 杭州双年展开幕节点",
+          "url": "https://ewanqian.site/works/drop-flow.html#biennale"
         },
         {
           "year": "2025",
@@ -208,7 +210,7 @@
     {
       "id": "transit",
       "zh": "箱中温室 / Greenhouse in Transit",
-      "en": "箱中温室 / Greenhouse in Transit",
+      "en": "Greenhouse in Transit",
       "year": "2025–2026",
       "category": "Exhibition",
       "url": null,
@@ -261,7 +263,7 @@
     {
       "id": "wavefilm-hackathon-staff-2025",
       "zh": "海浪电影周艺动 AI 电影黑客松",
-      "en": "海浪电影周艺动 AI 电影黑客松",
+      "en": "AI Film Hackathon · Waves Film Week",
       "year": "2025",
       "category": "Production",
       "url": null,
@@ -271,7 +273,7 @@
     {
       "id": "westbund-ambient-visual-2025",
       "zh": "上海西岸漩心",
-      "en": "上海西岸漩心",
+      "en": "Round a Clock · Shanghai",
       "year": "2025",
       "category": "Production",
       "url": null,
@@ -291,7 +293,7 @@
     {
       "id": "shanhaifusheng2-visual-2025",
       "zh": "爱丁堡《山海浮生II》",
-      "en": "爱丁堡《山海浮生II》",
+      "en": "The Floating Life II · Edinburgh",
       "year": "2025",
       "category": "Production",
       "url": null,
@@ -301,7 +303,7 @@
     {
       "id": "digital-garden-visual-2025",
       "zh": "Digital Garden / 西安万象城「数字游园」",
-      "en": "Digital Garden / 西安万象城「数字游园」",
+      "en": "Digital Garden · Xi’an MixC",
       "year": "2025",
       "category": "Production",
       "url": "https://ewanqian.site/#/projects/digital-garden",
@@ -311,7 +313,7 @@
     {
       "id": "future-string-tianhua-2025",
       "zh": "中央音乐学院王楚婷博士毕业音乐会",
-      "en": "中央音乐学院王楚婷博士毕业音乐会",
+      "en": "Wang Chuting’s Doctoral Recital · Central Conservatory of Music",
       "year": "2025",
       "category": "Production",
       "url": null,
@@ -388,15 +390,18 @@
       "variants": [
         {
           "year": "2024",
-          "title": "@onefive「ChocoLove」/ Release Visual Record"
+          "title": "@onefive「ChocoLove」/ Release Visual Record",
+          "url": "https://ewanqian.site/works/onefive-semicolonc.html#chocolove"
         },
         {
           "year": "2023",
-          "title": "@onefive「Underground」/ Live Visual Record"
+          "title": "@onefive「Underground」/ Live Visual Record",
+          "url": "https://ewanqian.site/works/onefive-semicolonc.html#underground"
         },
         {
           "year": "2023",
-          "title": "@onefive「Overground」/ Live Visual Record"
+          "title": "@onefive「Overground」/ Live Visual Record",
+          "url": "https://ewanqian.site/works/onefive-semicolonc.html#overground"
         }
       ]
     },
@@ -463,7 +468,7 @@
     {
       "id": "lonely-av-live-2023",
       "zh": "上海广播艺术中心「孤独？」",
-      "en": "上海广播艺术中心「孤独？」",
+      "en": "Loneliness? · Shanghai Broadcasting Art Center",
       "year": "2023",
       "category": "Live",
       "url": null,
@@ -473,7 +478,7 @@
     {
       "id": "life-praise-install-2023",
       "zh": "上海世纪汇广场《生命的礼赞》",
-      "en": "上海世纪汇广场《生命的礼赞》",
+      "en": "Tribute to Life · Century Link Plaza, Shanghai",
       "year": "2023",
       "category": "Exhibition",
       "url": null,
@@ -483,7 +488,7 @@
     {
       "id": "nature-numeral-install-2023",
       "zh": "龙湖上海奉贤天街「数字空间与自然共生」",
-      "en": "龙湖上海奉贤天街「数字空间与自然共生」",
+      "en": "Digital Space and Natural Symbiosis · Longfor Fengxian Paradise Walk, Shanghai",
       "year": "2023",
       "category": "Exhibition",
       "url": null,
@@ -543,7 +548,7 @@
     {
       "id": "xiexindance-sixiang-gong-visual-2022",
       "zh": "谢欣舞蹈剧场《四相》《汞》",
-      "en": "谢欣舞蹈剧场《四相》《汞》",
+      "en": "Xie Xin Dance Theatre · Four Aspects / Mercury",
       "year": "2022",
       "category": "Production",
       "url": null,
@@ -563,7 +568,7 @@
     {
       "id": "meta-speaker-install-2022",
       "zh": "西岸凤巢 AI PLAZA《元语者・棱镜现实》",
-      "en": "西岸凤巢 AI PLAZA《元语者・棱镜现实》",
+      "en": "Meta Advocator · Prisms of Reality, West Bund AI PLAZA",
       "year": "2022",
       "category": "Exhibition",
       "url": null,
@@ -573,7 +578,7 @@
     {
       "id": "matrix-navi-2022",
       "zh": "上海青年艺术博览会「矩阵导航」",
-      "en": "上海青年艺术博览会「矩阵导航」",
+      "en": "Matrix Navigation · Shanghai Young Art Fair",
       "year": "2022",
       "category": "Exhibition",
       "url": null,
@@ -582,8 +587,8 @@
     },
     {
       "id": "migu-olympic-vfx-2022",
-      "zh": "中国移动咪咕冬奥宣传片",
-      "en": "中国移动咪咕冬奥宣传片",
+      "zh": "北京冬奥会 · 中国移动咪咕",
+      "en": "Beijing Winter Olympics · China Mobile Migu",
       "year": "2022",
       "category": "Production",
       "url": null,
@@ -618,7 +623,7 @@
     {
       "id": "rythem-newyear-live-2021",
       "zh": "上海新天地 Rythem 新年跨年演出",
-      "en": "上海新天地 Rythem 新年跨年演出",
+      "en": "Rythem · New Year’s Eve at Shanghai Xintiandi",
       "year": "2021",
       "category": "Live",
       "url": null,

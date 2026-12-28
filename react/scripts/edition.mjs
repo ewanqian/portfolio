@@ -5,6 +5,7 @@ import path from 'node:path'
 import assert from 'node:assert/strict'
 import {fileURLToPath} from 'node:url'
 import edition,{display,projectId} from '../src/data/edition.js'
+import { cover } from '../src/data/reading.js'
 import {parseFragment} from 'parse5'
 
 const root=fileURLToPath(new URL('../../',import.meta.url))
@@ -30,8 +31,13 @@ function asset(url){
 function validate(){
  assert.equal(edition.schema,'portfolio.edition.v1')
  assert.ok(['reader','feature','index'].includes(edition.layout))
- assert.equal(new Set(edition.home).size,8)
- for(const id of edition.home)assert.ok(work.has(id)&&display(id)?.cover,'Missing home record: '+id)
+ assert.equal(new Set(edition.home).size,edition.home.length)
+ assert.equal(edition.home.length,10)
+ for(const id of edition.home){
+   const item=cover(id,'zh')
+   assert.ok(item.title && item.url && item.src,'Missing home record: '+id)
+   if(item.url.startsWith('/works/'))asset(item.url.split('#')[0])
+ }
  asset(edition.portrait)
  for(const [id,card] of Object.entries(edition.projects)){
    assert.ok(records.some(r=>r.id===id),'Unknown project: '+id)

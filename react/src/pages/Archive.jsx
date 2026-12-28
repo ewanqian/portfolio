@@ -103,7 +103,7 @@ const backlogRows = [
     '/portfolio/assets/raw-library/chinatime-water-music-visual.webp',
   ],
   ['2022', 'xtep-xdna22aw-visual-2022', '上海时装周 XTEP-XDNA', '视频制作', '上海时装周'],
-  ['2022', 'migu-olympic-vfx-2022', '中国移动咪咕冬奥宣传片', '视觉制作', '中国 / Video'],
+  ['2022', 'migu-olympic-vfx-2022', '北京冬奥会 · 中国移动咪咕', '视觉制作', '中国 / Video'],
   [
     '2022',
     'meta-speaker-install-2022',

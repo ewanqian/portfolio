@@ -93,15 +93,17 @@
           "year": "2025",
           "image": "/assets/home/hero-dropflow-ufo-2025.webp",
           "source": "react/src/data/generated/works.js",
-          "legacy_url": "https://github.com/ewanqian/portfolio/blob/main/projects/dropflow3-live-2025.md"
+          "legacy_url": "https://github.com/ewanqian/portfolio/blob/main/projects/dropflow3-live-2025.md",
+          "url": "https://ewanqian.site/works/drop-flow.html#room719"
         },
         {
           "legacy_id": "drop-flow-visual-2025",
           "title": "Drop Flow / 杭州双年展开幕节点",
           "year": "2025",
-          "image": "/assets/home/featured-dropflow-hangzhou-biennale-scene.webp",
+          "image": "/assets/shared-project-media/2026/dropflow-hangzhou-performance.jpg",
           "source": "react/src/data/generated/works.js",
-          "legacy_url": "https://github.com/ewanqian/portfolio/blob/main/projects/drop-flow-visual-2025.md"
+          "legacy_url": "https://github.com/ewanqian/portfolio/blob/main/projects/drop-flow-visual-2025.md",
+          "url": "https://ewanqian.site/works/drop-flow.html#biennale"
         },
         {
           "legacy_id": "drop-flow-qingdao-2025",
@@ -246,7 +248,7 @@
           "legacy_id": "ar-shenzhen-resort-2022",
           "title": "AR 深圳计划",
           "year": "2022",
-          "image": "/assets/home/archive-observation-clean.webp",
+          "image": "/assets/web-candidates/ar-shenzhen-info-resort-sohu.webp",
           "source": "react/src/data/generated/works.js",
           "legacy_url": "https://glowshenzhen.com/index.php?c=show&id=52"
         }
@@ -267,7 +269,7 @@
           "legacy_id": "ether-fragment-exhibit-2023",
           "title": "Ether Fragment / 西岸艺博会",
           "year": "2023",
-          "image": "/portfolio/assets/ether-fragment/ether-fragment-westbund-2023.webp",
+          "image": "/assets/ether-fragment/ether-fragment-westbund-2023.webp",
           "source": "react/src/data/generated/works.js",
           "legacy_url": "https://github.com/ewanqian/portfolio/blob/main/projects/ether-fragment-exhibit-2023.md"
         }
@@ -456,7 +458,7 @@
           "legacy_id": "hallu-resonance-live-2024",
           "title": "THE BOXX「幻觉共振」",
           "year": "2024",
-          "image": "/assets/home/posterwall.webp",
+          "image": "/assets/raw-library/ewan-event-phantom-resonance.webp",
           "source": "react/src/data/generated/works.js",
           "legacy_url": "https://github.com/ewanqian/portfolio/blob/main/projects/hallu-resonance-live-2024.md"
         }
@@ -477,7 +479,7 @@
           "legacy_id": "derive-dual-city-2024",
           "title": "FutureLab 2024「Dérive 双城记」",
           "year": "2024",
-          "image": "/portfolio/assets/raw-library/derive-dual-city-poster.webp",
+          "image": "/assets/raw-library/derive-dual-city-poster.webp",
           "source": "react/src/data/generated/works.js",
           "legacy_url": "https://github.com/ewanqian/portfolio/blob/main/projects/derive-dual-city-2024.md"
         }
@@ -490,9 +492,9 @@
       "en": "ENTROPY",
       "year": "2026",
       "category": "Live",
-      "url": null,
+      "url": "https://ewanqian.site/#/writing/entropy-two-screen-2026",
       "image": null,
-      "note": "待补演出详情"
+      "note": "钱誉文与 Georgy Robakidze 合作。钱誉文负责天屏与主屏的实时视觉。"
     },
     {
       "id": "waves-cross-2026",
@@ -502,17 +504,17 @@
       "category": "Live",
       "url": null,
       "image": null,
-      "note": "待补演出照片与署名"
+      "note": "上海 Cedar，WAVES CROSS VOL.3 现场。"
     },
     {
       "id": "urkl-2026",
-      "zh": "URKL 机器人格斗赛 VJ",
-      "en": "URKL Robot Fighting — Live Visuals",
+      "zh": "URKL 城市巡回赛",
+      "en": "URKL City Tour",
       "year": "2026",
       "category": "Live",
       "url": null,
       "image": null,
-      "note": "已有照片，待上传对应图集"
+      "note": "上海宝山体育馆，现场 VJ。"
     },
     {
       "id": "reactor-2026",
@@ -521,8 +523,9 @@
       "year": "2026",
       "category": "Live",
       "url": null,
-      "image": null,
-      "note": "待补官方演出信息"
+      "image": "/assets/reactor-2026/reactor-2026-06.webp",
+      "note": "待补官方演出信息",
+      "image_status": "portfolio_preview_pending_rights_review"
     },
     {
       "id": "digitalfutures-2026",
@@ -587,7 +590,7 @@
       "en": "Stage Casting",
       "year": "2026–",
       "category": "Research",
-      "url": null,
+      "url": "https://ewanqian.site/#/writing/scene-forge-reader-02",
       "image": null,
       "note": "研究与工作坊系列",
       "variants": [
@@ -632,7 +635,7 @@
     {
       "id": "digital-garden-visual-2025",
       "zh": "Digital Garden / 西安万象城「数字游园」",
-      "en": "Digital Garden / 西安万象城「数字游园」",
+      "en": "Digital Garden · Xi’an MixC",
       "year": "2025",
       "category": "Production",
       "url": "https://ewanqian.site/#/projects/digital-garden",
@@ -679,7 +682,7 @@
     {
       "id": "rain-singapore-visual-2026",
       "zh": "Rain 新加坡跨年专场",
-      "en": "Rain 新加坡跨年专场",
+      "en": "Rain · New Year’s Eve Concert, Singapore",
       "year": "2026",
       "category": "Production",
       "url": "https://ewanqian.site/#/projects/rain-singapore",
@@ -690,7 +693,7 @@
     {
       "id": "shanhaifusheng2-visual-2025",
       "zh": "爱丁堡《山海浮生II》",
-      "en": "爱丁堡《山海浮生II》",
+      "en": "The Floating Life II · Edinburgh",
       "year": "2025",
       "category": "Production",
       "url": null,
@@ -701,7 +704,7 @@
     {
       "id": "transit",
       "zh": "箱中温室 / Greenhouse in Transit",
-      "en": "箱中温室 / Greenhouse in Transit",
+      "en": "Greenhouse in Transit",
       "year": "2025–2026",
       "category": "Exhibition",
       "url": null,
@@ -745,7 +748,7 @@
     {
       "id": "future-string-tianhua-2025",
       "zh": "中央音乐学院王楚婷博士毕业音乐会",
-      "en": "中央音乐学院王楚婷博士毕业音乐会",
+      "en": "Wang Chuting’s Doctoral Recital · Central Conservatory of Music",
       "year": "2025",
       "category": "Production",
       "url": null,
@@ -756,7 +759,7 @@
     {
       "id": "wavefilm-hackathon-staff-2025",
       "zh": "海浪电影周艺动 AI 电影黑客松",
-      "en": "海浪电影周艺动 AI 电影黑客松",
+      "en": "AI Film Hackathon · Waves Film Week",
       "year": "2025",
       "category": "Production",
       "url": null,
@@ -767,7 +770,7 @@
     {
       "id": "westbund-ambient-visual-2025",
       "zh": "上海西岸漩心",
-      "en": "上海西岸漩心",
+      "en": "Round a Clock · Shanghai",
       "year": "2025",
       "category": "Production",
       "url": null,
@@ -790,21 +793,24 @@
           "title": "@onefive「ChocoLove」/ Release Visual Record",
           "year": "2024",
           "source": "react/src/pages/Archive.jsx",
-          "role": "historical archive record"
+          "role": "historical archive record",
+          "url": "https://ewanqian.site/works/onefive-semicolonc.html#chocolove"
         },
         {
           "legacy_id": "onefive-underground-visual-2023",
           "title": "@onefive「Underground」/ Live Visual Record",
           "year": "2023",
           "source": "react/src/pages/Archive.jsx",
-          "role": "historical archive record"
+          "role": "historical archive record",
+          "url": "https://ewanqian.site/works/onefive-semicolonc.html#underground"
         },
         {
           "legacy_id": "onefive-overground-visual-2023",
           "title": "@onefive「Overground」/ Live Visual Record",
           "year": "2023",
           "source": "react/src/pages/Archive.jsx",
-          "role": "historical archive record"
+          "role": "historical archive record",
+          "url": "https://ewanqian.site/works/onefive-semicolonc.html#overground"
         }
       ],
       "image_provenance": "legacy siteDisplay image mapping; requires copyright and rendition review",
@@ -834,7 +840,7 @@
     {
       "id": "lonely-av-live-2023",
       "zh": "上海广播艺术中心「孤独？」",
-      "en": "上海广播艺术中心「孤独？」",
+      "en": "Loneliness? · Shanghai Broadcasting Art Center",
       "year": "2023",
       "category": "Live",
       "url": null,
@@ -846,7 +852,7 @@
     {
       "id": "life-praise-install-2023",
       "zh": "上海世纪汇广场《生命的礼赞》",
-      "en": "上海世纪汇广场《生命的礼赞》",
+      "en": "Tribute to Life · Century Link Plaza, Shanghai",
       "year": "2023",
       "category": "Exhibition",
       "url": null,
@@ -857,7 +863,7 @@
     {
       "id": "nature-numeral-install-2023",
       "zh": "龙湖上海奉贤天街「数字空间与自然共生」",
-      "en": "龙湖上海奉贤天街「数字空间与自然共生」",
+      "en": "Digital Space and Natural Symbiosis · Longfor Fengxian Paradise Walk, Shanghai",
       "year": "2023",
       "category": "Exhibition",
       "url": null,
@@ -868,7 +874,7 @@
     {
       "id": "xiexindance-sixiang-gong-visual-2022",
       "zh": "谢欣舞蹈剧场《四相》《汞》",
-      "en": "谢欣舞蹈剧场《四相》《汞》",
+      "en": "Xie Xin Dance Theatre · Four Aspects / Mercury",
       "year": "2022",
       "category": "Production",
       "url": null,
@@ -891,8 +897,8 @@
     },
     {
       "id": "migu-olympic-vfx-2022",
-      "zh": "中国移动咪咕冬奥宣传片",
-      "en": "中国移动咪咕冬奥宣传片",
+      "zh": "北京冬奥会 · 中国移动咪咕",
+      "en": "Beijing Winter Olympics · China Mobile Migu",
       "year": "2022",
       "category": "Production",
       "url": null,
@@ -903,7 +909,7 @@
     {
       "id": "meta-speaker-install-2022",
       "zh": "西岸凤巢 AI PLAZA《元语者・棱镜现实》",
-      "en": "西岸凤巢 AI PLAZA《元语者・棱镜现实》",
+      "en": "Meta Advocator · Prisms of Reality, West Bund AI PLAZA",
       "year": "2022",
       "category": "Exhibition",
       "url": null,
@@ -914,7 +920,7 @@
     {
       "id": "matrix-navi-2022",
       "zh": "上海青年艺术博览会「矩阵导航」",
-      "en": "上海青年艺术博览会「矩阵导航」",
+      "en": "Matrix Navigation · Shanghai Young Art Fair",
       "year": "2022",
       "category": "Exhibition",
       "url": null,
@@ -925,7 +931,7 @@
     {
       "id": "rythem-newyear-live-2021",
       "zh": "上海新天地 Rythem 新年跨年演出",
-      "en": "上海新天地 Rythem 新年跨年演出",
+      "en": "Rythem · New Year’s Eve at Shanghai Xintiandi",
       "year": "2021",
       "category": "Live",
       "url": null,
