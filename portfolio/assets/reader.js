@@ -4,6 +4,12 @@
   const button=head?.querySelector('.eq-toggle')
   function labels(){
     const en=document.documentElement.lang.startsWith('en')
+    let preferred
+    try { preferred=localStorage.getItem('portfolio-edition') } catch { /* browser may disable persistent storage */ }
+    const reader=['zh','hk','en','ja','ko'].includes(preferred) ? preferred : en?'en':'zh'
+    for(const link of document.querySelectorAll('a[data-cv-reader]')) {
+      link.href=link.href.replace(/selection\/[^/]+\.html$/, 'selection/'+reader+'.html')
+    }
     for(const link of document.querySelectorAll('[data-eq-en]')) link.textContent=en?link.dataset.eqEn:link.dataset.eqZh
   }
   labels()
