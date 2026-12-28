@@ -695,7 +695,7 @@ let recorder = null
 let recordedChunks = []
 
 function elapsedAt(nowSeconds) {
-  return paused ? pausedAt : offset + (nowSeconds - startedAt) * speed
+  return paused ? pausedAt : offset + Math.max(0, nowSeconds - startedAt) * speed
 }
 
 function reset() {
