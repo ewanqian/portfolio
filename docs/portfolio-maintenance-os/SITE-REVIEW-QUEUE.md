@@ -1,5 +1,11 @@
 # Website review board / 网站专项维护
 
+## PORT-01 · Homepage rehearsal V5
+
+[Before and after](releases/evidence/rehearsal-v5/) · First fold in Chinese and English at 390 and 1440 px. The personal homepage opens with a silent four-second preview and a 12-second player. Both edges of the footage remain visible. The ten work entries, credits and CV links stay in place. No new work attribution. Revert the rehearsal component, its styles and media together to roll back.
+
+Local Chrome playback, seeking, keyboard return, reduced motion and all five language labels checked. The first dev capture lacked a static works mount. With that mount restored the baseline and built page both passed. See the release PR for CI and production status. Physical mobile devices remain untested.
+
 ## 2026-12-29 · PORT-01 · CV reading V4
 
 The release branch uses the CV reading sequence on the homepage, separates Drop Flow presentations, and connects the six regional readers to credits and permanent records. The opening film has three stills. The Spaceport feature includes the avatar and Balloon Live Space. The Ersha feature uses architectural scans and separate film and reconstruction credits. Existing released PDFs remain unchanged.
