@@ -15,7 +15,7 @@ export default function TitanReader({base='', standalone=false}) {
       <div className="tt-lead">
         <div>
           <h1><Pair zh="机械光合：TITAN 的全息声林" en="Mechanical Photosynthesis: TITAN’s Holographic Sound Forest"/></h1>
-          <p><Pair zh="柏大辅与村田有希在深圳 BO LIVE 演出。钱誉文负责现场视觉制作，将影像投在纱幕上，用雾气显出光线的路径。预渲染画面、声音分析与现场控制共同决定各段影像的节奏。" en="KASHIWA Daisuke and Yuki Murata performed at BO LIVE in Shenzhen. Ewan Qian produced the live visuals, using a scrim and haze to reveal the paths of light. Pre-rendered images, audio analysis and live control shaped the timing of each passage."/></p>
+          <p><Pair zh="柏大辅与村田有希在深圳 BO LIVE 演出。钱誉文为十首曲目分别设计影像，将线条投向钢琴前的折角纱幕，与乐手身后透明 LED 冰屏上的粒子叠映。" en="For KASHIWA Daisuke and Yuki Murata’s performance at BO LIVE in Shenzhen, Ewan Qian designed visuals for ten pieces. Lines projected onto angled scrims in front of the piano overlapped with particles on a transparent LED screen behind the musicians."/></p>
           <div className="tt-links"><a href={works+'titan.html#historical-video-archive'}>演出影像 / Performance Archive ↓</a><a href={works+'titan.html#production-records'}>测试 / Tests ↓</a><a href={works+'titan.html#credits'}>署名 / Credits ↓</a></div>
         </div>
         <a href={base+'/assets/raw-picks/titan-bolive-clean-16x9.webp'}><img src={photo('-2')} alt="TITAN · BO LIVE Shenzhen"/></a>
@@ -24,7 +24,7 @@ export default function TitanReader({base='', standalone=false}) {
       <section><h2>现场 / BO LIVE</h2>
         <div className="tt-live">{['','-3'].map(s=><a href={photo(s)} key={s}><img loading="lazy" src={photo(s)} alt={'TITAN · Shenzhen '+(s?'III':'II')}/></a>)}</div>
         <p><Pair zh="全息纱幕与裸眼 3D 画面叠出前后景。Lead 中的金属结构缓慢旋转，Whitenight 用粒子铺开白色空间，Amb 的运动逐渐放缓，Titan 以光线搭出纵深。" en="Scrim layers and stereoscopic illusions create depth. The rotating metal forms in Lead give way to the particle field of Whitenight, the drifting motion of Amb and the luminous architecture of Titan."/></p>
-        <p><Pair zh="舞台近处的双纱幕向观众折出一个角，远处的冰屏补足亮度。雾气让两层影像之间的光路显现出来。制作时，钱誉文先分析两个半小时的音乐材料，再回到听感，选择哪些细节交给声音信号，哪些画面可以停留。" en="A pair of scrims angled toward the audience, with a transparent LED screen behind them. Haze revealed the light between the layers. After analysing two and a half hours of music, Qian listened again to decide which details should respond to the signal and which images could hold still."/></p>
+        <p><Pair zh="雾气显出前后两层影像之间的光路。钱誉文分析了两个半小时的音乐素材，在预渲染的段落之间穿插由声音实时驱动的画面。" en="Haze revealed the beams between the two image planes. Qian analysed two and a half hours of music, interweaving pre-rendered sequences with imagery driven by sound in real time."/></p>
         <div className="tt-links"><a href={base+'/#/writing/works-and-notes-01'}>在声音中建造空间 / Works &amp; Notes 01 ↗</a></div>
       </section>
       <section className="tt-post" id="credits"><h2>署名 / Credits</h2>

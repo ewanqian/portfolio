@@ -169,6 +169,7 @@
         "ai-gala",
         "singland",
         "yu-45",
+        "vrplay",
         "shanhai",
         "onefive",
         "xtep",
@@ -288,12 +289,12 @@
       },
       "folio": 3,
       "caption": {
-        "zh": "深圳 BO LIVE · 线条穿过两层纱幕，延伸至舞台后方的透明屏。",
-        "hk": "在深圳 BO LIVE 以雙層紗幕投影，讓線條從樂手身前延伸至舞台後方。",
-        "en": "At BO LIVE in Shenzhen, projected lines extend across two scrims to a transparent LED screen.",
-        "ja": "深圳のBO LIVEで、二枚の紗幕に投影した線を舞台奥の透明LEDスクリーンまで延ばした。",
-        "ko": "선전 BO LIVE에서 두 겹의 스크림에 투사한 선을 무대 뒤 투명 LED 스크린까지 이어지게 했다.",
-        "tw": "在深圳 BO LIVE 用雙層紗幕投影，讓線條從樂手身前延伸到舞台後方。"
+        "zh": "深圳 BO LIVE · 为十首曲目设计影像，前方折角纱幕与后方透明 LED 冰屏叠映。",
+        "hk": "深圳 BO LIVE · 為十首曲目設計影像，前方折角紗幕與後方透明 LED 屏幕疊映。",
+        "tw": "深圳 BO LIVE · 為十首曲目設計影像，前方折角紗幕與後方透明 LED 螢幕交疊。",
+        "en": "BO LIVE, Shenzhen. Visuals for ten pieces, layered across angled scrims and a transparent LED screen behind the musicians.",
+        "ja": "深圳 BO LIVE。手前の紗幕を折れ角に配置し、背後の透過型LEDと重ねて全10曲の映像を構成。",
+        "ko": "선전 BO LIVE. 앞쪽에 각을 이룬 두 겹의 망사막과 뒤쪽의 투명 LED 화면에 열 곡의 영상을 겹쳐 연출했다."
       }
     },
     "drop-biennale": {
@@ -309,12 +310,12 @@
         "ko": "Drop Flow · 항저우 비엔날레"
       },
       "credit": {
-        "zh": "全景影像　钱誉文　　艺术总监　沈轩　　剧场导演　王家明　　舞蹈　魏琴　　电子音乐　徐昊　　交互装置　许思慧",
-        "hk": "全景影像　錢譽文  藝術總監　沈軒  劇場導演　王家明　舞蹈　魏琴  電子音樂　徐昊  互動裝置　許思慧",
-        "tw": "全景影像　錢譽文  藝術總監　沈軒  劇場導演　王家明　舞蹈　魏琴  電子音樂　徐昊  互動裝置　許思慧",
-        "en": "Panorama Ewan Qian  Art direction Xuan Shen  Theatre direction Jiaming Wang　Dance Wei Qin  Electronic music Hao Xu  Interactive installation Sihui Xu",
-        "ja": "パノラマ映像　銭誉文  芸術監督　沈軒  演出　王家明　ダンス　魏琴  電子音楽　徐昊  インタラクティブ装置　許思慧",
-        "ko": "파노라마 영상　Ewan Qian  예술감독　Xuan Shen  공연 연출　Jiaming Wang　무용　Wei Qin  전자음악　Hao Xu  인터랙티브 설치　Sihui Xu"
+        "zh": "全景影像　钱誉文　　艺术总监　沈轩　　剧场导演　王家明　　身体表演　魏琴　　电子音乐　徐昊　　交互装置　许思慧　　动作捕捉　中国美术学院象山校区动捕实验室",
+        "hk": "全景影像　錢譽文  藝術總監　沈軒  劇場導演　王家明　身體表演　魏琴  電子音樂　徐昊  互動裝置　許思慧　　動作捕捉　中國美術學院象山校區動捕實驗室",
+        "tw": "全景影像　錢譽文  藝術總監　沈軒  劇場導演　王家明　身體表演　魏琴  電子音樂　徐昊  互動裝置　許思慧　　動作捕捉　中國美術學院象山校區動捕實驗室",
+        "en": "Panorama Ewan Qian  Art direction Xuan Shen  Theatre direction Jiaming Wang　Movement performance Wei Qin  Electronic music Hao Xu  Interactive installation Sihui Xu　　Motion capture Motion Capture Lab, Xiangshan Campus, China Academy of Art",
+        "ja": "パノラマ映像　銭誉文  芸術監督　沈軒  演出　王家明　身体表現　魏琴  電子音楽　徐昊  インタラクティブ装置　許思慧　　動作収録　中国美術学院 象山キャンパス モーションキャプチャー研究室",
+        "ko": "파노라마 영상　Ewan Qian  예술감독　Xuan Shen  공연 연출　Jiaming Wang　신체 퍼포먼스　Wei Qin  전자음악　Hao Xu  인터랙티브 설치　Sihui Xu　　모션 캡처　중국미술학원 샹산 캠퍼스 모션 캡처 실험실"
       },
       "year": "2025",
       "entry": {
@@ -549,12 +550,12 @@
       },
       "folio": 7,
       "caption": {
-        "zh": "上海 · 定制三维动画与整场 VJ 演出。",
-        "hk": "為上海多場演出製作三維動畫，並擔任現場 VJ。",
-        "en": "Custom 3D animation and live VJ sets in Shanghai.",
-        "ja": "上海公演の3Dアニメーションを制作し、全編でVJを担当。",
-        "ko": "상하이 공연의 3D 애니메이션을 제작하고 공연 전반에 걸쳐 VJ를 맡았다.",
-        "tw": "為上海多場演出製作 3D 動畫，並擔任現場 VJ。"
+        "zh": "上海 · 早期实时视觉测试。用 Beat Link Trigger 读取播放位置，现场切换三维场景。",
+        "hk": "上海 · 早期即時影像測試。用 Beat Link Trigger 讀取播放位置，在現場切換三維場景。",
+        "tw": "上海 · 早期即時影像測試。以 Beat Link Trigger 讀取播放位置，現場切換三維場景。",
+        "en": "Shanghai. An early test of live 3D scene changes using playback positions from Beat Link Trigger.",
+        "ja": "上海。Beat Link Triggerで再生位置を読み取り、3Dシーンを切り替える初期の実演テスト。",
+        "ko": "상하이. Beat Link Trigger로 재생 위치를 읽고 3D 장면을 실시간으로 전환한 초기 실험."
       }
     },
     "urkl": {
@@ -1394,12 +1395,12 @@
         "ko": "상하이와 항저우의 워크숍"
       },
       "credit": {
-        "zh": "《舞台复刻》《游戏化 AI 生活解构师》　钱誉文　　《极简输入》　钱誉文、yiyisogreen",
-        "hk": "《舞台復刻》《遊戲化 AI 生活解構師》　錢譽文  《極簡輸入》　錢譽文、yiyisogreen",
-        "tw": "《舞台復刻》《遊戲化 AI 生活解構師》　錢譽文  《極簡輸入》　錢譽文、yiyisogreen",
-        "en": "Stage Replica and Gamified AI Life Deconstructors Ewan Qian  Minimal Input Ewan Qian and yiyisogreen",
-        "ja": "「舞台を再現する」「AIとゲームで日常を解きほぐす」　銭誉文  「最小限の入力」　銭誉文、yiyisogreen",
-        "ko": "〈무대 재현〉·〈게임과 AI로 일상 해체하기〉　Ewan Qian  〈최소 입력〉　Ewan Qian, yiyisogreen"
+        "zh": "《舞台复刻》《游戏化 AI 生活解构师》　钱誉文　　《极简输入》　钱誉文、yiyisogreen　　杭州中心美术馆　工作坊导师",
+        "hk": "《舞台復刻》《遊戲化 AI 生活解構師》　錢譽文  《極簡輸入》　錢譽文、yiyisogreen　　杭州中心美術館　工作坊導師",
+        "tw": "《舞台復刻》《遊戲化 AI 生活解構師》　錢譽文  《極簡輸入》　錢譽文、yiyisogreen　　杭州中心美術館　工作坊導師",
+        "en": "Stage Replica and Gamified AI Life Deconstructors Ewan Qian  Minimal Input Ewan Qian and yiyisogreen　　Workshop instructor · Hangzhou Center Art Museum",
+        "ja": "「舞台を再現する」「AIとゲームで日常を解きほぐす」　銭誉文  「最小限の入力」　銭誉文、yiyisogreen　　杭州中心美術館　ワークショップ講師",
+        "ko": "〈무대 재현〉·〈게임과 AI로 일상 해체하기〉　Ewan Qian  〈최소 입력〉　Ewan Qian, yiyisogreen　　항저우센터미술관 워크숍 강사"
       },
       "caption": {
         "zh": "舞台复刻、极简输入与游戏化 AI 创作。",
@@ -1550,34 +1551,34 @@
         "ko": "SINGLAND FESTIVAL 2026"
       },
       "credit": {
-        "zh": "钱誉文参与开场动画、艺人入场短片与曲目视觉制作。后两项由 Fortune Art Production 制作。",
-        "hk": "錢譽文參與製作開場動畫、藝人出場短片及曲目影像。後兩項由 Fortune Art Production 製作。",
-        "tw": "錢譽文參與開場動畫、藝人出場短片與曲目視覺製作。後兩項由 Fortune Art Production 製作。",
-        "en": "Ewan Qian contributed to the opening animation and to the artist entrance films and concert visuals produced by Fortune Art Production.",
-        "ja": "銭誉文は開幕アニメーション、出演者の入場映像、楽曲映像の制作に参加。入場映像と楽曲映像はFortune Art Productionが制作。",
-        "ko": "Ewan Qian은 오프닝 애니메이션과 출연자 입장 영상, 곡별 영상 제작에 참여했다. 뒤의 두 작업은 Fortune Art Production이 제작했다."
+        "zh": "钱誉文参与郑智薰（Rain）的开场动画与三首曲目视觉制作。艺人入场素材及曲目影像由 Fortune Art Production 制作。",
+        "hk": "錢譽文參與鄭智薰（Rain）的開場動畫及三首歌曲影像製作。藝人出場素材及歌曲影像由 Fortune Art Production 製作。",
+        "tw": "錢譽文參與鄭智薰（Rain）的開場動畫與三首歌曲影像製作。藝人出場素材與歌曲影像由 Fortune Art Production 製作。",
+        "en": "Ewan Qian contributed to Rain’s opening animation and visuals for three songs. Fortune Art Production produced the entrance material in the opening and the song visuals.",
+        "ja": "銭誉文はRainのオープニングアニメーションと3曲分の映像制作に参加。冒頭の登場映像と楽曲映像の制作はFortune Art Production。",
+        "ko": "Ewan Qian은 비의 오프닝 애니메이션과 세 곡의 무대 영상 제작에 참여했다. 오프닝에 쓰인 등장 영상과 곡별 영상은 Fortune Art Production이 제작했다."
       },
       "year": "2026",
       "entry": {
-        "zh": "SINGLAND FESTIVAL｜新加坡（开场与曲目视觉）",
-        "hk": "SINGLAND FESTIVAL｜新加坡（開場與曲目視覺）",
-        "tw": "SINGLAND FESTIVAL｜新加坡（開場與曲目視覺）",
-        "en": "SINGLAND FESTIVAL | Singapore. Opening and song visuals.",
-        "ja": "SINGLAND FESTIVAL｜シンガポール（開幕・楽曲映像）",
-        "ko": "SINGLAND FESTIVAL｜싱가포르 (오프닝·곡별 영상)"
+        "zh": "SINGLAND FESTIVAL｜新加坡（郑智薰 Rain 开场动画及三首曲目视觉）",
+        "hk": "SINGLAND FESTIVAL｜新加坡（鄭智薰 Rain 開場動畫及三首歌曲影像）",
+        "tw": "SINGLAND FESTIVAL｜新加坡（鄭智薰 Rain 開場動畫與三首歌曲影像）",
+        "en": "SINGLAND FESTIVAL — Singapore (opening animation and visuals for three songs for Rain)",
+        "ja": "SINGLAND FESTIVAL｜シンガポール（Rainのオープニングアニメーションと3曲分の映像）",
+        "ko": "SINGLAND FESTIVAL｜싱가포르 (비의 오프닝 애니메이션과 세 곡의 무대 영상)"
       },
       "folio": 16,
       "caption": {
-        "zh": "新加坡 · 参与开场动画、艺人入场短片与曲目视觉制作。",
-        "en": "Contributions to the opening animation, artist introductions and song visuals in Singapore.",
-        "hk": "參與製作新加坡演出的開場動畫、藝人出場短片及曲目影像。",
-        "tw": "參與製作新加坡演出的開場動畫、藝人出場短片與曲目影像。",
-        "ja": "シンガポールで開幕アニメーション、出演者の入場映像、楽曲映像の制作に参加。",
-        "ko": "싱가포르 공연의 오프닝 애니메이션과 출연자 입장 영상, 곡별 영상 제작에 참여했다."
+        "zh": "参与郑智薰（Rain）新加坡跨年演出的开场动画及三首曲目的舞台视觉制作。",
+        "en": "I contributed to the opening animation and visuals for three songs in Rain’s New Year’s show in Singapore.",
+        "hk": "參與鄭智薰（Rain）新加坡跨年演出的開場動畫及三首曲目的舞台視覺製作。",
+        "tw": "參與鄭智薰（Rain）新加坡跨年演出的開場動畫及三首曲目的舞臺視覺製作。",
+        "ja": "Rain（チョン・ジフン）の公演で、オープニングアニメと3曲分の映像制作に参加。",
+        "ko": "비(Rain, 정지훈) 공연의 오프닝 애니메이션과 세 곡의 무대 영상 제작에 참여했다."
       }
     },
     "can-festival": {
-      "url": "/works/records/live-032-2025.html",
+      "url": "/works/projects/kashiwa-band-visual-2025.html",
       "projectId": "kashiwa-band-visual-2025",
       "recordId": "live-032-2025",
       "title": {
@@ -1589,30 +1590,30 @@
         "ko": "KASHIWA Daisuke · CAN Festival"
       },
       "credit": {
-        "zh": "现场 VJ　钱誉文　　灯光　Wei　　摄像　CAN Festival Video Team",
-        "hk": "現場 VJ　錢譽文  燈光　Wei  攝錄　CAN Festival Video Team",
-        "tw": "現場 VJ　錢譽文  燈光　Wei  錄影　CAN Festival Video Team",
-        "en": "Live VJ Ewan Qian  Lighting Wei  Video CAN Festival Video Team",
-        "ja": "VJ　銭誉文  照明　Wei  映像撮影　CAN Festival Video Team",
-        "ko": "라이브 VJ　Ewan Qian  조명　Wei  촬영　CAN Festival Video Team"
+        "zh": "VJ 影像制作　钱誉文　　灯光　Wei　　摄像　CAN Festival Video Team",
+        "hk": "VJ 影像製作　錢譽文  燈光　Wei  攝錄　CAN Festival Video Team",
+        "tw": "VJ 影像製作　錢譽文  燈光　Wei  錄影　CAN Festival Video Team",
+        "en": "VJ content production Ewan Qian  Lighting Wei  Video CAN Festival Video Team",
+        "ja": "VJ映像制作　銭誉文  照明　Wei  映像撮影　CAN Festival Video Team",
+        "ko": "VJ 영상 제작　Ewan Qian  조명　Wei  촬영　CAN Festival Video Team"
       },
       "year": "2025",
       "entry": {
-        "zh": "CAN Festival｜KASHIWA Daisuke，舟山（现场 VJ）",
-        "hk": "CAN Festival｜KASHIWA Daisuke，舟山（現場 VJ）",
-        "tw": "CAN Festival｜KASHIWA Daisuke，舟山（現場 VJ）",
-        "en": "CAN Festival | Live VJ for KASHIWA Daisuke, Zhoushan",
-        "ja": "CAN Festival｜KASHIWA Daisuke、舟山（VJ）",
-        "ko": "CAN Festival｜KASHIWA Daisuke, 저우산 (라이브 VJ)"
+        "zh": "CAN Festival｜KASHIWA Daisuke，舟山（VJ 影像制作）",
+        "hk": "CAN Festival｜KASHIWA Daisuke，舟山（VJ 影像製作）",
+        "tw": "CAN Festival｜KASHIWA Daisuke，舟山（VJ 影像製作）",
+        "en": "CAN Festival | VJ visuals produced for KASHIWA Daisuke, Zhoushan",
+        "ja": "CAN Festival｜KASHIWA Daisuke、舟山（VJ映像制作）",
+        "ko": "CAN Festival｜KASHIWA Daisuke, 저우산 (VJ 영상 제작)"
       },
       "folio": 16,
       "caption": {
-        "zh": "舟山 · 柏大辅乐队演出的现场 VJ。",
-        "en": "Live VJ performance with the band in Zhoushan.",
-        "hk": "在舟山與樂隊同台，擔任現場 VJ。",
-        "tw": "在舟山與樂隊同台，擔任現場 VJ。",
-        "ja": "舟山でのバンド公演でVJを担当。",
-        "ko": "저우산에서 열린 밴드 공연에서 라이브 VJ를 맡았다."
+        "zh": "2025 年 10 月 17 日，柏大辅五人乐队在舟山 CAN Festival 演出约一小时。我为这场演出制作了 VJ 影像。",
+        "en": "I produced VJ visuals for a set of about an hour by KASHIWA Daisuke’s five-piece band at CAN Festival in Zhoushan on 17 October 2025.",
+        "hk": "2025 年 10 月 17 日，柏大輔與樂隊以五人陣容在舟山 CAN Festival 演出約一小時。我為這場演出製作 VJ 影像。",
+        "tw": "2025 年 10 月 17 日，柏大輔與樂團以五人編制在舟山 CAN Festival 演出約一小時。我為這場演出製作 VJ 影像。",
+        "ja": "2025年10月17日、舟山のCAN FestivalでKASHIWA Daisukeが5人編成で披露した約1時間のライブに向けて、VJ映像を制作した。",
+        "ko": "2025년 10월 17일 저우산 CAN Festival에서 약 한 시간 동안 펼쳐진 KASHIWA Daisuke의 5인조 밴드 공연을 위해 VJ 영상을 제작했다."
       }
     },
     "resonance": {
@@ -1951,6 +1952,21 @@
         "ko": "상하이 국제무용센터에서 두 작품의 무대 영상을 일부 제작했다(사진은 〈四相〉)."
       },
       "year": "2022"
+    },
+    "vrplay": {
+      "projectId": "vrplay-2025",
+      "recordId": "production-046-2025",
+      "url": "/works/projects/vrplay-2025.html",
+      "folio": 8,
+      "year": "2025",
+      "entry": {
+        "zh": "VR Play · WORLD REMIX｜XR 黑客松主视觉、动态影像及印刷物料",
+        "hk": "VR Play · WORLD REMIX｜XR 黑客松主視覺、動態影像及印刷品",
+        "tw": "VR Play · WORLD REMIX｜XR 黑客松主視覺、動態影像與印刷品",
+        "en": "VR Play · WORLD REMIX — XR hackathon key visual, motion graphics and print",
+        "ja": "VR Play · WORLD REMIX｜XRハッカソンのキービジュアル、映像、印刷物",
+        "ko": "VR Play · WORLD REMIX｜XR 해커톤 키 비주얼, 모션 그래픽 및 인쇄물"
+      }
     }
   },
   "artworks": [
