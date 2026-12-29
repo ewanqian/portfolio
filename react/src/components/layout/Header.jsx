@@ -4,13 +4,13 @@ import { useEffect, useRef, useState } from 'react'
 import { Link, NavLink, useLocation } from 'react-router-dom'
 import { useLanguage } from '../../i18n/LanguageContext.jsx'
 
-function Header() {
+function Header({ studio = false }) {
   const [menuOpen, setMenuOpen] = useState(false)
   const header = useRef(null)
   const toggle = useRef(null)
   const location = useLocation()
   const { language, locale, setLanguage } = useLanguage()
-  const regional = ['/', '/works'].includes(location.pathname)
+  const regional = studio || ['/', '/works'].includes(location.pathname)
   const edition = regional ? locale : language
   const captions = {
     hk:['作品','關於我','CV 2026','合作','寫作','檔案','圖譜'],
@@ -44,7 +44,6 @@ function Header() {
     id, label:captions[edition]?.[index] || (language==='en'?en:zh),
     ...(path.startsWith('#') ? {to:path.slice(1)} : {href:'/'+path}),
     ...(id==='cv'?{href:'/works/selection/' + locale + '.html'}:{}),
-    ...(id==='production' && regional && !['zh','en'].includes(edition)?{href:'/works/invite/' + edition + '.html'}:{}),
     ...(id==='work'?{activeOn:['/works','/projects']}:id==='archive'?{activeOn:['/archive','/gaussian-scenes']}:{}),
     ...(id==='about'?{to:'/',state:{scrollTo:'about'}}:{})
   }))

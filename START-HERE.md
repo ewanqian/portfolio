@@ -1,5 +1,9 @@
 # 从这里继续 / Portfolio Resume
 
+## PORT-01 · Studio enquiries V6
+
+[Chrome captures and diagnostics](docs/portfolio-maintenance-os/releases/evidence/studio-v6/) · Studio shows five commission types and separate team enquiries. Cases and field studies are under /#/projects. Old links still work. Shared rendering uses content/invitations.json, react/src/pages/Studio.jsx and scripts/build-invitations.mjs. Run the React build and scripts/qa-invitations.mjs against it. Check the release PR for CI and repeat on the deployed domain. Mail delivery remains untested.
+
 ## PORT-01 · Homepage rehearsal V5
 
 [Before and after](docs/portfolio-maintenance-os/releases/evidence/rehearsal-v5/) · First fold in Chinese and English at 390 and 1440 px. The personal homepage opens with a silent four-second preview and a 12-second player. Both edges of the footage remain visible. The ten work entries, credits and CV links stay in place. No new work attribution. Revert the rehearsal component, its styles and media together to roll back.

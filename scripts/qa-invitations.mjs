@@ -18,13 +18,34 @@ async function pageFor(width, locale, javaScriptEnabled = true) {
   })
   return page
 }
-async function checkMail(page) {
-  const urls = (await page.locator('a[href^="mailto:"][href*="subject="]').evaluateAll(as => as.map(a => a.href))).map(h => new URL(h))
-  assert.equal(urls.length, 2)
-  for (const url of urls) assert.equal(url.pathname, 'qianewan@gmail.com')
-  const subjects = urls.map(u => u.searchParams.get('subject'))
-  assert.ok(subjects.every(Boolean) && subjects[0] !== subjects[1])
-  assert.match(subjects[1], /VIRTURA/)
+async function checkMail(page, t) {
+  const main = page.locator('main.studio')
+  assert.equal(await main.getAttribute('lang'), t.lang)
+  assert.equal(await main.locator('h1').textContent(),t.title)
+  assert.equal(await main.locator('img, video, .commission-highlights').count(),0)
+  assert.doesNotMatch(await main.innerText(), /柏大辅|柏大輔|Kashiwa|TITAN|@onefive/i)
+  const ids = ['live','studio','scan','advisory','space']
+  assert.deepEqual(await main.locator('#services article').evaluateAll(rows => rows.map(row => row.id)),ids)
+  const subjects = new Set()
+  for (const id of ['personal',...ids,'team']) {
+    const href = await main.locator('#'+id+' a[href^="mailto:"]').getAttribute('href')
+    const url = new URL(href)
+    assert.equal(url.pathname,'studio@ewanqian.site')
+    const subject = url.searchParams.get('subject')
+    assert.ok(subject.includes(id === 'team' ? 'VIRTURA' : t.subject))
+    subjects.add(subject)
+    const body = url.searchParams.get('body')
+    for (const line of t.fields) assert.ok(body.includes(line))
+    if (ids.includes(id)) {
+      assert.ok(subject.includes(t.services[id][0]))
+      assert.ok(body.includes(t.services[id][2]))
+    }
+  }
+  assert.equal(subjects.size,7)
+  assert.equal(await main.locator('footer a[href="mailto:qianewan@gmail.com"]').count(),1)
+  assert.equal(await main.locator('a[href="https://virtura.space/"]').count(),1)
+  assert.equal(await main.locator('a[href$="#/projects"]').count(),1)
+  assert.equal(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth), 0)
 }
 async function checkImages(page, selector, count) {
   assert.equal(await page.locator(selector).count(), count)
@@ -49,7 +70,7 @@ try {
   assert.ok(robots.includes('Sitemap: https://ewanqian.site/sitemap.xml'))
   assert.doesNotMatch(robots, /<html/i)
   await fallback.goto(site + '/')
-  assert.equal(await fallback.locator('a[href="mailto:qianewan@gmail.com"]').count(), 1)
+  assert.equal(await fallback.locator('a[href="mailto:studio@ewanqian.site"]').count(), 1)
   await fallback.close()
   console.log('Discovery files and script-free homepage passed')
   for (const [slug, {lang}] of Object.entries(copy)) {
@@ -60,23 +81,36 @@ try {
     assert.equal(await page.locator('link[rel="canonical"]').getAttribute('href'), 'https://ewanqian.site' + path.replace('/tw.html','/hk.html'))
     assert.deepEqual(await page.locator('nav a[hreflang]').allTextContents(), languageLabels)
     assert.equal(await page.locator('a[href*="tw.html"]').count(), 0)
-    await checkMail(page)
-    await checkImages(page, 'main img', 3)
+    await checkMail(page, copy[slug])
     await page.close()
     console.log(slug, 'no-script invitation passed')
   }
+  for (const id of editions) {
+    const t = copy[id]
+    const page = await pageFor(390, t.lang)
+    await page.goto(site + '/')
+    assert.equal(await page.locator('#site-nav a[href="#/production"]').count(),1)
+    assert.equal(await page.locator('#artist-links .practice-index a').count(),5)
+    assert.equal(await page.locator('a[href^="mailto:studio@ewanqian.site"]').count(),1)
+    await page.locator('.lead-links a[href$="/production#contact"]').click()
+    await page.locator('#contact .studio-address').waitFor()
+    await checkMail(page,t)
+    assert.deepEqual(await page.locator('.folio-language button').allTextContents(), languageLabels)
+    await page.locator('main footer a[href$="#/projects"]').click()
+    await page.locator('.commission-highlights').waitFor()
+    assert.equal(await page.locator('.commission-highlights article').count(),3)
+    assert.ok(await page.locator('a[href*="titan.html"]').count() > 0)
+    await page.close()
+    console.log(id,'homepage, contact and independent project index passed')
+  }
   for (const [width, locale] of [[390, 'en-US'], [1440, 'zh-CN']]) {
     const page = await pageFor(width, locale)
-    await page.goto(site + '/')
-    await page.locator('a[href$="/production#contact"]').first().click()
-    await page.locator('#contact .commission-address').waitFor()
-    assert.deepEqual(await page.locator('.commission-languages a').allTextContents(), languageLabels)
-    await page.waitForTimeout(550)
-    const y = (await page.locator('#contact').boundingBox()).y
-    assert.ok(y >= -4 && y <= 400, String(y))
-    await checkMail(page)
+    await page.goto(site + '/#/production#projects')
+    await page.locator('#projects').waitFor()
+    await checkImages(page, '.commission-frame img', 3)
+    await page.goto(site + '/#/production#field')
+    await page.locator('#field').waitFor()
     await checkImages(page, '#field img', 2)
-    await page.locator('a[href$="/production#field"]').first().click()
     await page.waitForTimeout(550)
     const field = (await page.locator('#field').boundingBox()).y
     assert.ok(field >= -4 && field <= 380, String(field))
@@ -91,6 +125,12 @@ try {
     await page.close()
     console.log(width, locale, 'homepage, contact, field scans and three credits passed')
   }
+  const links = await pageFor(390,'zh-HK')
+  await links.goto(site + '/portfolio/works/invite/hk.html#scan')
+  await checkMail(links,copy.hk)
+  await links.goto(site + '/works/invite/zh.html#project-2')
+  await links.waitForURL('**/works/system-ersha.html')
+  await links.close()
   assert.deepEqual(errors, [])
 } finally {
   await browser.close()
