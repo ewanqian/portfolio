@@ -32,7 +32,10 @@ try {
       const links = await p.locator('#entry-'+key+' > div > a,#credit-'+key+' h3 a').evaluateAll(list => list.map(a => a.getAttribute('href')))
       assert.deepEqual(links,Array(data.items[key].entry ? 2 : 1).fill('../../works/'+destination),key)
     }
-    assert.equal(await p.locator('#cv li').count(),44)
+    assert.equal(await p.locator('#cv li').count(),45)
+    assert.equal(await p.locator('#entry-vrplay a').first().getAttribute('href'),'../../works/projects/vrplay-2025.html')
+    assert.doesNotMatch(await p.locator('#credit-can-festival').innerText(),/同台|現場 VJ|现场 VJ|Live VJ|라이브 VJ/i)
+    assert.match(await p.locator('#credit-drop-biennale').innerText(),/象山|Xiangshan|샹산/)
     assert.equal(await p.locator('#credits li').count(),data.creditOrder.length)
     assert.equal(await p.locator('#digital article').count(),5)
     assert.equal(await p.locator('img').count(),8)

@@ -141,8 +141,8 @@ function RainSingapore() {
               <h1>{isZh ? 'Rain 郑智薰 / SINGLAND Festival 舞台视觉制作' : 'Rain / SINGLAND Festival Stage Visual Production'}</h1>
               <p>
                 {isZh
-                  ? '为 Rain 郑智薰新加坡 SINGLAND Festival 跨年晚会提供舞台视觉制作与交付支持，覆盖开场素材和多首曲目的大屏幕视觉状态。'
-                  : 'Stage visual production and delivery support for Rain / Jung Ji-hoon at SINGLAND Festival, covering opening materials and song-specific wide-screen visual states.'}
+                  ? '参与郑智薰（Rain）在新加坡 SINGLAND Festival 跨年演出的开场动画及三首曲目的舞台视觉制作。'
+                  : 'Ewan Qian contributed to the opening animation and visuals for three songs in Rain’s New Year’s show at SINGLAND Festival in Singapore.'}
               </p>
             </div>
             <div className="project-hero-media">

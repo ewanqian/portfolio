@@ -1,5 +1,9 @@
 # Website review board / 网站专项维护
 
+## PORT-01 · Regional project credits V32
+
+[Desktop and mobile checks](releases/evidence/credits-v32/) · Six editions, 45 entries. Zhoushan is VJ content production. Keep the work and archive summaries aligned when rebuilding. Studio #182 passed CI and the deployed Chinese desktop and English mobile enquiry routes were verified. Check V32 on the published selection after merge. The legacy November print snapshots remain separate.
+
 ## PORT-01 · Studio enquiries V6
 
 [Chrome captures and diagnostics](releases/evidence/studio-v6/) · Studio shows five commission types and separate team enquiries. Cases and field studies are under /#/projects. Old links still work. Shared rendering uses content/invitations.json, react/src/pages/Studio.jsx and scripts/build-invitations.mjs. Run the React build and scripts/qa-invitations.mjs against it. Check the release PR for CI and repeat on the deployed domain. Mail delivery remains untested.
