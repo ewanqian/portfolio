@@ -1,0 +1,56 @@
+body:has(main.studio) { background:#fff; color-scheme:light }
+main.studio {
+  --ink:#151515; --sub:#494947; --line:#bababa; --accent:#254dbe;
+  --gap:clamp(18px,3.8vw,60px);
+  width:min(100% - 2 * var(--gap),1380px); margin:auto; padding:clamp(32px,4.3vw,68px) 0 0;
+  color:var(--ink); font:400 16px/1.7 "IBM Plex Sans",system-ui,sans-serif;
+  letter-spacing:0; overflow-wrap:anywhere; -webkit-font-smoothing:auto;
+}
+main.studio:lang(ko) { word-break:keep-all }
+main.studio :is(h1,h2,p,article,section,footer) { margin:0; padding:0; font:inherit; letter-spacing:0; color:inherit; text-wrap:pretty }
+main.studio a, main.studio button { color:inherit; font:inherit; background:none; text-decoration:none; border:none; cursor:pointer; padding:0; letter-spacing:0 }
+main.studio :focus-visible { outline:2px solid var(--accent); outline-offset:4px }
+main.studio a:hover, main.studio button:hover { color:var(--accent) }
+main.studio[id], main.studio [id] { scroll-margin-top:80px }
+.studio-layout { display:grid; grid-template-columns:minmax(0,40fr) minmax(0,60fr); gap:clamp(48px,7vw,110px) }
+main.studio h1 { font-size:clamp(31px,3.05vw,44px); font-weight:500; line-height:1.25; margin:14px 0 22px; text-wrap:balance }
+main.studio h1:lang(en) { letter-spacing:-.035em }
+main.studio h2 { font-size:clamp(20px,1.65vw,24px); font-weight:500; line-height:1.35 }
+main.studio p { margin-top:6px; color:var(--sub); max-width:64ch }
+main.studio .studio-byline { font-size:15px }
+main.studio #personal { max-width:46ch }
+main.studio #personal > p:first-of-type { font-size:clamp(17px,1.36vw,20px); color:var(--ink) }
+main.studio .studio-address { margin:32px 0 8px; display:flex; flex-wrap:wrap; gap:0 18px; align-items:center }
+main.studio .studio-address a { display:flex; align-items:center; gap:9px; min-height:44px; font-size:clamp(21px,1.8vw,26px); text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:6px }
+main.studio .studio-address button { min-height:44px; font-size:14px; color:var(--sub) }
+main.studio .studio-address button:hover { text-decoration:underline }
+main.studio article { border-top:1px solid var(--line) }
+main.studio article:first-child { border-color:var(--ink) }
+main.studio article a { display:grid; grid-template-columns:auto minmax(0,1fr) auto; gap:clamp(16px,2vw,32px); padding:20px 0 22px; align-items:baseline }
+.studio-number, .studio-action { font-variant-numeric:tabular-nums; font-size:14px; white-space:nowrap }
+.studio-number { color:var(--sub) }
+main.studio article:is(.is-current,:target) { color:var(--accent); border-color:currentColor }
+main.studio article:is(.is-current,:target) .studio-number { color:inherit }
+main.studio .studio-notes, main.studio footer { border-top:1px solid var(--ink); padding:24px 0 32px }
+main.studio .studio-notes { margin-top:clamp(24px,3.3vw,56px) }
+main.studio .studio-notes a, main.studio footer a { display:inline-flex; align-items:center; gap:5px; min-height:44px }
+main.studio .studio-notes a { margin-right:22px; font-size:15px }
+main.studio footer { display:flex; flex-wrap:wrap; gap:0 24px; align-items:center; font-size:14px; padding:12px 0 24px }
+main.studio footer > span { margin-right:auto }
+@media(max-width:940px) {
+ .studio-layout { grid-template-columns:1fr; gap:32px }
+ main.studio #personal { max-width:62ch }
+ main.studio .studio-address { margin-top:16px }
+}
+@media(max-width:600px) {
+ main.studio { font-size:15px }
+ main.studio h1 { margin:8px 0 14px; font-size:29px }
+ main.studio article a { grid-template-columns:1fr auto; gap:8px 12px; padding:17px 0 19px }
+ main.studio article a > div { display:contents }
+ main.studio article p { grid-column:1/-1; margin:0 }
+ .studio-action { grid-column:2; grid-row:1; font-size:13px }
+ .studio-number { display:none }
+ main.studio .studio-notes { margin-top:16px; gap:20px }
+ main.studio footer > span { width:100% }
+ main.studio .studio-address { gap:0 12px; margin-bottom:0 }
+}
