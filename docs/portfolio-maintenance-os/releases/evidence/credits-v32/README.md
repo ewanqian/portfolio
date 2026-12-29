@@ -8,3 +8,5 @@ The Zhoushan entry links to the corrected project record. Ewan produced visuals 
 - [Zhongyuan District](https://www.zhongyuan.gov.cn/zyyw/9924061.jhtml). The building is the ceramic grinding wheel workshop.
 
 Local artist-selection QA, CV checks, portfolio graph and preservation passed. The graph retains 48 prior warnings. CI and production verification follow the pull request. No physical devices or mail delivery tested.
+
+Independent final read grouped entry materials under the opening film and reconciled the three screens at the biennale. A prior dimension was not assigned to any individual screen. The corrected selections and performance record were checked again at both widths.
