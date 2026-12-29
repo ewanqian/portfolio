@@ -1,0 +1,182 @@
+{
+ "sourceCommit": "d4ac75cdce90912cfdc02f74aa80e69838b8d522",
+ "captureAt": "2026-12-29T07:19:29.078Z",
+ "summary": {
+  "samples": 54,
+  "distinctRoutes": 12,
+  "withScreenshot": 54,
+  "failedSamples": 1,
+  "screenshots": 108
+ },
+ "results": [
+  {
+   "path": "/#/production#projects",
+   "actualLang": "zh-CN",
+   "viewport": {
+    "id": "tablet",
+    "width": 768,
+    "height": 900
+   },
+   "requestedLang": "zh",
+   "heading": [
+    {
+     "text": "制作项目",
+     "size": "36px",
+     "weight": "500",
+     "lineHeight": "46.08px",
+     "family": "\"Noto Sans SC\", MiSans, \"HarmonyOS Sans SC\", \"PingFang SC\", sans-serif",
+     "letterSpacing": "normal",
+     "width": 144,
+     "color": "rgb(240, 240, 240)"
+    }
+   ],
+   "h2": [
+    {
+     "text": "合作选录",
+     "size": "21px",
+     "weight": "500",
+     "lineHeight": "29.4px",
+     "family": "\"Noto Sans SC\", MiSans, \"HarmonyOS Sans SC\", \"PingFang SC\", sans-serif",
+     "letterSpacing": "normal",
+     "width": 713,
+     "color": "rgb(240, 240, 240)"
+    },
+    {
+     "text": "实地扫描 · 东京",
+     "size": "21px",
+     "weight": "500",
+     "lineHeight": "29.4px",
+     "family": "\"Noto Sans SC\", MiSans, \"HarmonyOS Sans SC\", \"PingFang SC\", sans-serif",
+     "letterSpacing": "normal",
+     "width": 713,
+     "color": "rgb(240, 240, 240)"
+    },
+    {
+     "text": "更多合作与现场",
+     "size": "21px",
+     "weight": "500",
+     "lineHeight": "29.4px",
+     "family": "\"Noto Sans SC\", MiSans, \"HarmonyOS Sans SC\", \"PingFang SC\", sans-serif",
+     "letterSpacing": "normal",
+     "width": 713,
+     "color": "rgb(240, 240, 240)"
+    }
+   ],
+   "paragraphs": [
+    {
+     "text": "与柏大辅、村田有希合作。线条从钢琴前的折角纱幕延伸至乐手身后的透明屏。",
+     "size": "15px",
+     "weight": "400",
+     "lineHeight": "25.5px",
+     "family": "\"Noto Sans SC\", MiSans, \"HarmonyOS Sans SC\", \"PingFang SC\", sans-serif",
+     "letterSpacing": "normal",
+     "width": 222,
+     "color": "rgb(189, 189, 189)"
+    },
+    {
+     "text": "与 VIRTURA 合作，为开场秀制作机器人影像与机械臂视觉。",
+     "size": "15px",
+     "weight": "400",
+     "lineHeight": "25.5px",
+     "family": "\"Noto Sans SC\", MiSans, \"HarmonyOS Sans SC\", \"PingFang SC\", sans-serif",
+     "letterSpacing": "normal",
+     "width": 222,
+     "color": "rgb(189, 189, 189)"
+    },
+    {
+     "text": "为《时间是空间恒久的观察者》采集郑州二砂包豪斯厂房的空间数据，完成三维重建及部分视觉制作。",
+     "size": "15px",
+     "weight": "400",
+     "lineHeight": "25.5px",
+     "family": "\"Noto Sans SC\", MiSans, \"HarmonyOS Sans SC\", \"PingFang SC\", sans-serif",
+     "letterSpacing": "normal",
+     "width": 222,
+     "color": "rgb(189, 189, 189)"
+    },
+    {
+     "text": "扫描与点云影像　钱誉文",
+     "size": "15px",
+     "weight": "400",
+     "lineHeight": "25.5px",
+     "family": "\"Noto Sans SC\", MiSans, \"HarmonyOS Sans SC\", \"PingFang SC\", sans-serif",
+     "letterSpacing": "normal",
+     "width": 566,
+     "color": "rgb(189, 189, 189)"
+    }
+   ],
+   "bodyStyle": {
+    "text": "Ewan Qian / 钱誉文\n中\nEN\n制作项目\n案例\n实地扫描\n合作与委托 ↗\n合作选录\n现场视觉\n机械光合 · TITAN 的全息声林 ↗\n\n与柏大辅、村田有希合作。线条从钢琴前的折角纱幕延伸至乐手身后的透明屏。\n\n月球无需真实存在 · 现场视觉\n↗\n滴",
+    "size": "16px",
+    "weight": "400",
+    "lineHeight": "27.2px",
+    "family": "-apple-system, \"system-ui\", \"Helvetica Neue\", Helvetica, Arial, \"PingFang SC\", \"Noto Sans SC\", sans-serif",
+    "letterSpacing": "normal",
+    "width": 768,
+    "color": "rgb(240, 240, 240)"
+   },
+   "visibleImages": 5,
+   "imageSizes": [
+    {
+     "src": "http://127.0.0.1:47363/assets/home/featured-kashiwa-bolive-shenzhen-2.webp",
+     "width": 2000,
+     "height": 1333,
+     "alt": "",
+     "fit": "contain",
+     "gallery": false
+    },
+    {
+     "src": "http://127.0.0.1:47363/assets/projects/china-ai-gala-2026/mechanical-arm.jpg",
+     "width": 0,
+     "height": 0,
+     "alt": "",
+     "fit": "contain",
+     "gallery": false
+    },
+    {
+     "src": "http://127.0.0.1:47363/assets/home/system-ersha-structure.webp",
+     "width": 3435,
+     "height": 1601,
+     "alt": "",
+     "fit": "contain",
+     "gallery": false
+    },
+    {
+     "src": "http://127.0.0.1:47363/assets/field-studies/shibuya-sakura-stage-720.webp",
+     "width": 0,
+     "height": 0,
+     "alt": "涩谷 Sakura Stage，点云影像",
+     "fit": "fill",
+     "gallery": false
+    },
+    {
+     "src": "http://127.0.0.1:47363/assets/field-studies/tokyo-tower-garden-720.webp",
+     "width": 0,
+     "height": 0,
+     "alt": "东京塔附近的花园，点云影像",
+     "fit": "fill",
+     "gallery": false
+    }
+   ],
+   "scrollWidth": 768,
+   "scrollHeight": 2912,
+   "issues": [
+    "Broken or undecoded visible images: 3"
+   ],
+   "failedResources": [
+    {
+     "status": 404,
+     "url": "http://127.0.0.1:47363/assets/projects/china-ai-gala-2026/mechanical-arm.jpg"
+    },
+    {
+     "status": 404,
+     "url": "http://127.0.0.1:47363/assets/field-studies/shibuya-sakura-stage-720.webp"
+    },
+    {
+     "status": 404,
+     "url": "http://127.0.0.1:47363/assets/field-studies/tokyo-tower-garden-720.webp"
+    }
+   ],
+   "screenshot": "earlier-failure-264-production-projects-tablet-zh-top.jpg"
+  }
+ ]
+}
