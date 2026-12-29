@@ -1,8 +1,8 @@
-// Keep shareable anchors, display order and project selection identical on both pages.
+// Each set of projects links to its corresponding Studio enquiry.
 export const practice = [
   {
     id: 'live', work: 'titan',
-    zh: '演出邀约', en: 'Live bookings', action: ['洽询演出档期', 'Ask about dates'],
+    zh: '现场视觉', en: 'Live visuals', action: ['洽询演出档期', 'Ask about dates'],
     examples: [
       ['/works/microwaves-shanghai-2026/', '月球无需真实存在 · 现场视觉', 'The Moon Need Not Be Real · Live visuals'],
       ['/works/drop-flow.html#room719', '滴流 3.0 · Rooooooom719', 'Drop Flow 3.0 · Rooooooom719'],

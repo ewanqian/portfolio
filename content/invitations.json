@@ -8,31 +8,54 @@
     "name": "Ewan Qian",
     "title": "Bookings & commissions",
     "personal": "Invite Ewan Qian",
-    "scope": "Live visuals, concert opening films, architectural capture, spatial video and workshops",
-    "brief": "Tell me about the project, dates and location. If available, include a floor plan, screen specifications or a budget range.",
+    "scope": "Based in Shanghai, I make moving images for stages, exhibitions and architectural spaces. I can join for a single film or work with you from concept to opening night.",
+    "brief": "Tell me what you have in mind, when and where. I’ll confirm availability and scope, then quote for the deliverables and time on site.",
     "team": "Work with VIRTURA",
     "group": "Audiovisual performances, immersive installations and co-productions",
     "via": "Email Ewan about VIRTURA",
-    "selection": "Selected work",
     "subject": "Ewan Qian · Project inquiry",
     "teamSubject": "VIRTURA · Collaboration inquiry",
-    "projects": [
-      [
-        "The Moon Need Not Be Real",
-        "The Point Shanghai. Live visuals and real-time control by Ewan Qian. Music by Izel Yang.",
-        "Four projected moons behind the performer at The Point Shanghai"
+    "services": {
+      "live": [
+        "Live visuals",
+        "I design real-time visuals for concerts and festivals, rehearse with the artists and run the visuals live.",
+        "Set length, track list and stage plan"
       ],
-      [
-        "SYSTEM × Ersha Bauhaus",
-        "3D visuals, architectural capture and reconstruction by Ewan Qian.",
-        "A 3D reconstruction of the former factory at Ersha Bauhaus"
+      "studio": [
+        "Film & video",
+        "Concert openers, visuals for individual songs and exhibition films, formatted for one screen or many.",
+        "Running time, screen dimensions and delivery date"
       ],
-      [
-        "Drop Flow",
-        "VIRTURA at UFO Terminal, Shanghai. Visuals and scene design by Ewan Qian.",
-        "Live visuals on the circular screen at UFO Terminal"
+      "scan": [
+        "Spatial scanning",
+        "On-site capture of buildings and exhibition spaces for point clouds, 3D reconstructions or walkthrough films.",
+        "Site size, access dates and intended use"
+      ],
+      "advisory": [
+        "Long-term consultancy",
+        "Visual direction for tours, permanent installations and residencies, with regular reviews and playback tests.",
+        "Duration, team roles and meeting schedule"
+      ],
+      "space": [
+        "Exhibitions & workshops",
+        "Invite me to exhibit, perform an audiovisual set or teach a workshop on live visuals or spatial capture.",
+        "Format, audience or class size and available equipment"
       ]
-    ]
+    },
+    "fields": [
+      "Project and scope",
+      "Dates and location",
+      "Budget range (optional)",
+      "Contact and links"
+    ],
+    "action": "Enquire",
+    "copy": "Copy email",
+    "copied": "Copied",
+    "failure": "Select the address to copy",
+    "backup": "Alternate email",
+    "delivery": "Delivery & testing",
+    "planning": "A short test or rehearsal can come first. I match the playback system, with options for 4K, 8K, 60 fps and multiple screens in ProRes, H.264 or H.265.",
+    "projectIndex": "Production projects"
   },
   "zh": {
     "lang": "zh-CN",
@@ -43,31 +66,54 @@
     "name": "钱誉文 Ewan Qian",
     "title": "演出与合作邀约",
     "personal": "邀请钱誉文",
-    "scope": "现场视觉、演唱会开场影片、建筑扫描与空间影像、工作坊",
-    "brief": "来信请简述项目、时间和地点。如有场地图、屏幕规格或预算范围，也欢迎一并附上。",
+    "scope": "我常驻上海，为舞台、展览和建筑空间创作影像。可以单独委托一个片段，也可以从策划到现场一起完成。",
+    "brief": "来信请简述项目、日期和地点。我会先确认档期与工作范围，再按交付内容和现场天数报价。",
     "team": "与 VIRTURA 合作",
     "group": "视听演出、沉浸式装置与联合创作",
     "via": "通过钱誉文联系团队",
-    "selection": "作品选辑",
     "subject": "钱誉文 · 个人项目邀约",
     "teamSubject": "VIRTURA · 团队合作邀约",
-    "projects": [
-      [
-        "《月球无需真实存在》",
-        "现场视觉与实时控制。音乐由 Izel Yang 创作。",
-        "上海 The Point 演出者身后的四个月亮"
+    "services": {
+      "live": [
+        "现场视觉",
+        "为演唱会和音乐节设计实时视觉，随乐手排练，在演出现场操控影像。",
+        "演出时长、曲目和舞台图"
       ],
-      [
-        "SYSTEM × 二砂包豪斯",
-        "三维视觉、空间采集与重建。",
-        "二砂包豪斯厂房的三维重建影像"
+      "studio": [
+        "影像制作",
+        "制作开场影片、曲目视觉和展览影像，按屏幕布局交付单屏或多屏版本。",
+        "影片时长、屏幕尺寸和交付日期"
       ],
-      [
-        "滴流",
-        "VIRTURA 在上海 UFO Terminal 的演出。钱誉文负责视觉与场景设计。",
-        "上海 UFO Terminal 环幕演出现场"
+      "scan": [
+        "空间扫描",
+        "实地扫描建筑和展览空间，交付点云数据、三维模型或空间漫游影片。",
+        "场地面积、可进场日期和成果用途"
+      ],
+      "advisory": [
+        "长期顾问",
+        "为巡演、常设展览或驻场项目提供视觉指导，定期审看样片，协助团队测试播放系统。",
+        "合作周期、团队分工和沟通频率"
+      ],
+      "space": [
+        "展演与工作坊",
+        "可邀请我参展、进行现场视听表演，或为院校与机构开设实时视觉、空间采集工作坊。",
+        "活动形式、观众或学员人数和设备条件"
       ]
-    ]
+    },
+    "fields": [
+      "项目与委托内容",
+      "日期与地点",
+      "预算范围（选填）",
+      "联系人与相关链接"
+    ],
+    "action": "询价",
+    "copy": "复制邮箱",
+    "copied": "已复制",
+    "failure": "请选中地址复制",
+    "backup": "备用邮箱",
+    "delivery": "交付与测试",
+    "planning": "可先安排样片或预演。分辨率、帧率和编码按播放系统约定，可交付 4K、8K、60 fps 及多屏版本，支持 ProRes、H.264 和 H.265。",
+    "projectIndex": "制作项目"
   },
   "ja": {
     "lang": "ja",
@@ -78,31 +124,54 @@
     "name": "銭誉文 Ewan Qian",
     "title": "出演・制作のご依頼",
     "personal": "銭誉文へのご依頼",
-    "scope": "ライブ映像、コンサートのオープニング映像、建築の3Dスキャン、空間映像、ワークショップ",
-    "brief": "企画の概要、日程、開催地をお知らせください。会場図やスクリーンの仕様、ご予算の目安があれば、併せてお送りください。",
+    "scope": "上海を拠点に、ライブ映像や映像作品の制作、空間の3Dスキャンを手がけています。継続的な技術相談もお受けします。",
+    "brief": "企画の概要、日程、開催地をお知らせください。日程と担当範囲を確認し、納品内容と現場日数に応じてお見積もりします。",
     "team": "VIRTURAへのご相談",
     "group": "オーディオビジュアル・パフォーマンス、没入型インスタレーション、共同制作",
     "via": "窓口の銭誉文にメールを送る",
-    "selection": "主な作品",
     "subject": "銭誉文への出演・制作のご依頼",
     "teamSubject": "VIRTURAとの共同制作・出演のご相談",
-    "projects": [
-      [
-        "月は実在しなくてもいい",
-        "ライブ映像とリアルタイム制御を銭誉文が担当。音楽はIzel Yang。",
-        "上海のThe Pointで演者の背後に並ぶ四つの月"
+    "services": {
+      "live": [
+        "ライブ映像",
+        "コンサートやフェスのリアルタイム映像を設計し、リハーサルから本番の映像操作まで担当します。",
+        "公演時間、曲目、舞台図"
       ],
-      [
-        "SYSTEM × 二砂バウハウス",
-        "3DCG、空間計測、3D再構成。",
-        "かつての工場内部を3Dで再構成した映像"
+      "studio": [
+        "映像制作",
+        "オープニング映像、楽曲ごとの映像、展示映像をスクリーンの数や配置に合わせて制作します。",
+        "映像の長さ、スクリーン寸法、納期"
       ],
-      [
-        "Drop Flow",
-        "上海のUFO TerminalでのVIRTURAの公演。銭誉文が映像と空間演出を担当。",
-        "上海のUFO Terminalの円形スクリーンに映し出された映像"
+      "scan": [
+        "空間スキャン",
+        "建築物や展示空間を現地でスキャンし、点群データ、3Dモデル、ウォークスルー映像を制作します。",
+        "面積、入場可能日、用途"
+      ],
+      "advisory": [
+        "継続的な技術相談",
+        "ツアーや常設展示の映像演出に継続して携わり、試作映像の確認や再生テストを支援します。",
+        "期間、役割分担、打ち合わせの頻度"
+      ],
+      "space": [
+        "展示・ワークショップ",
+        "展覧会への出品、ライブ出演のほか、学校や文化施設で映像演出や空間スキャンの講座を行います。",
+        "開催形式、参加人数、使用機材"
       ]
-    ]
+    },
+    "fields": [
+      "企画概要とご依頼内容",
+      "日程と開催地",
+      "ご予算の目安（任意）",
+      "ご担当者と関連リンク"
+    ],
+    "action": "見積もり依頼",
+    "copy": "アドレスをコピー",
+    "copied": "コピーしました",
+    "failure": "アドレスを選択してコピーしてください",
+    "backup": "予備の連絡先",
+    "delivery": "納品・テスト",
+    "planning": "試作やリハーサルから始められます。再生環境に応じて4K、8K、60 fps、複数画面用の映像に対応し、ProRes、H.264、H.265で納品します。",
+    "projectIndex": "制作実績"
   },
   "ko": {
     "lang": "ko",
@@ -113,31 +182,54 @@
     "name": "Ewan Qian",
     "title": "공연 및 제작 문의",
     "personal": "Ewan Qian에게 작업 의뢰",
-    "scope": "라이브 비주얼, 콘서트 오프닝 영상, 건축물 3D 스캔, 공간 영상, 워크숍",
-    "brief": "프로젝트 개요와 일정, 장소를 알려 주세요. 공간 도면이나 스크린 사양, 예상 예산이 있다면 함께 보내 주세요.",
+    "scope": "상하이를 기반으로 공연 비주얼과 영상을 제작하고 공간을 3D로 스캔합니다. 장기 프로젝트 자문도 진행합니다.",
+    "brief": "프로젝트 개요와 일정, 장소를 알려 주세요. 일정과 작업 범위를 확인한 뒤 납품 항목과 현장 작업 일수에 따라 견적을 드립니다.",
     "team": "VIRTURA와 협업하기",
     "group": "오디오비주얼 공연, 몰입형 설치 작업, 공동 제작",
     "via": "Ewan Qian에게 팀 협업 문의",
-    "selection": "주요 작품",
     "subject": "Ewan Qian 개인 작업 의뢰",
     "teamSubject": "VIRTURA 협업 제안",
-    "projects": [
-      [
-        "달은 실재할 필요가 없다",
-        "Ewan Qian이 라이브 비주얼과 실시간 제어를 맡고 Izel Yang이 음악을 맡았다.",
-        "상하이 The Point 공연장 무대 뒤에 나란히 뜬 네 개의 달"
+    "services": {
+      "live": [
+        "공연 비주얼",
+        "콘서트와 페스티벌을 위한 실시간 비주얼을 설계하고 리허설부터 본 공연까지 영상을 직접 운용합니다.",
+        "공연 시간, 곡 목록, 무대 도면"
       ],
-      [
-        "SYSTEM × 얼사 바우하우스",
-        "3D 비주얼, 공간 스캔 및 3D 재구성.",
-        "얼사 바우하우스의 옛 공장을 3D로 재구성한 영상"
+      "studio": [
+        "영상 제작",
+        "공연 오프닝, 곡별 영상, 전시 영상을 제작하고 스크린 수와 배치에 맞춰 납품합니다.",
+        "영상 길이, 스크린 크기, 납품일"
       ],
-      [
-        "Drop Flow",
-        "상하이 UFO Terminal에서 열린 VIRTURA의 공연. Ewan Qian이 비주얼과 공간 연출을 맡았다.",
-        "상하이 UFO Terminal의 원형 스크린에 펼쳐지는 공연 영상"
+      "scan": [
+        "공간 스캔",
+        "건축물과 전시 공간을 현장에서 스캔해 포인트 클라우드, 3D 모델 또는 공간 탐색 영상으로 제공합니다.",
+        "현장 면적, 출입 가능일, 결과물 용도"
+      ],
+      "advisory": [
+        "장기 자문",
+        "투어와 상설 전시의 비주얼 방향을 제안하고 정기적으로 시안을 검토하며 재생 시스템 테스트를 지원합니다.",
+        "자문 기간, 역할 분담, 회의 주기"
+      ],
+      "space": [
+        "전시 및 워크숍",
+        "전시 참여와 오디오비주얼 공연 외에도 학교와 기관에서 실시간 비주얼 및 공간 스캔 워크숍을 진행합니다.",
+        "행사 형식, 인원, 사용 가능한 장비"
       ]
-    ]
+    },
+    "fields": [
+      "프로젝트 개요와 의뢰 내용",
+      "일정과 장소",
+      "예산 범위(선택)",
+      "담당자와 관련 링크"
+    ],
+    "action": "견적 문의",
+    "copy": "이메일 복사",
+    "copied": "복사 완료",
+    "failure": "주소를 선택해 복사해 주세요",
+    "backup": "예비 이메일",
+    "delivery": "납품 및 테스트",
+    "planning": "시안이나 리허설로 시작할 수 있습니다. 재생 환경에 맞춰 4K, 8K, 60 fps, 다중 스크린 영상에 대응하며 ProRes, H.264, H.265 형식으로 제공합니다.",
+    "projectIndex": "제작 프로젝트"
   },
   "hk": {
     "lang": "zh-HK",
@@ -148,31 +240,54 @@
     "name": "錢譽文 Ewan Qian",
     "title": "演出及合作邀請",
     "personal": "邀請錢譽文",
-    "scope": "現場視覺設計、演唱會開場短片、建築掃描、空間影像及工作坊",
-    "brief": "歡迎來函簡介計劃、日期及地點。如有場地平面圖、屏幕規格或預算範圍，可一併附上。",
+    "scope": "我在上海工作，承接現場視覺、影像製作及空間掃描委約，亦提供長期顧問服務。",
+    "brief": "請來函簡介計劃、日期及地點。我會先確認檔期及工作範圍，再按交付項目及現場工作日數報價。",
     "team": "與 VIRTURA 合作",
     "group": "視聽演出、沉浸式裝置及聯合製作",
     "via": "經錢譽文聯絡團隊",
-    "selection": "作品選輯",
     "subject": "錢譽文 · 個人項目邀請",
     "teamSubject": "VIRTURA · 團隊合作邀請",
-    "projects": [
-      [
-        "《月球無需真實存在》",
-        "錢譽文負責現場視覺及實時操控，音樂由 Izel Yang 創作。",
-        "上海 The Point 表演者身後的四個月亮"
+    "services": {
+      "live": [
+        "現場視覺",
+        "為演唱會及音樂節設計即時視覺，參與綵排，並在演出現場操控影像。",
+        "演出長度、曲目及舞台圖"
       ],
-      [
-        "SYSTEM × 二砂包豪斯",
-        "三維視覺、空間掃描及重建。",
-        "二砂包豪斯廠房的三維重建影像"
+      "studio": [
+        "影像製作",
+        "製作開場短片、歌曲及展覽影像，按屏幕佈局交付單屏或多屏版本。",
+        "片長、屏幕尺寸及交付日期"
       ],
-      [
-        "滴流",
-        "VIRTURA 於上海 UFO Terminal 演出。錢譽文負責視覺及場景設計。",
-        "上海 UFO Terminal 環幕演出現場"
+      "scan": [
+        "空間掃描",
+        "到場掃描建築及展覽空間，交付點雲、三維重建模型或空間漫遊影片。",
+        "場地面積、可進場日期及用途"
+      ],
+      "advisory": [
+        "長期顧問",
+        "為巡演、常設展覽及駐場計劃提供視覺指導，定期審看樣片，協助團隊測試播放系統。",
+        "合作期、團隊分工及會議頻率"
+      ],
+      "space": [
+        "展演及工作坊",
+        "可邀請我參展、作現場視聽演出，或為院校及機構主持即時視覺、空間掃描工作坊。",
+        "活動形式、觀眾或學員人數及設備"
       ]
-    ]
+    },
+    "fields": [
+      "計劃及委約內容",
+      "日期及地點",
+      "預算範圍（選填）",
+      "聯絡人及相關連結"
+    ],
+    "action": "查詢報價",
+    "copy": "複製電郵地址",
+    "copied": "已複製",
+    "failure": "請選取地址複製",
+    "backup": "備用電郵",
+    "delivery": "交付及測試",
+    "planning": "可先安排樣片或預演，按播放系統訂定解像度、幀率及編碼。可交付 4K、8K、60 fps 及多屏版本，支援 ProRes、H.264 及 H.265。",
+    "projectIndex": "製作項目"
   },
   "tw": {
     "lang": "zh-TW",
@@ -183,30 +298,53 @@
     "name": "錢譽文 Ewan Qian",
     "title": "演出與合作邀約",
     "personal": "邀請錢譽文",
-    "scope": "現場視覺設計、演唱會開場影片、建築掃描、空間影像與工作坊",
-    "brief": "來信請簡述計畫內容、日期與地點。若已有場地平面圖、螢幕規格或預算範圍，也歡迎一併提供。",
+    "scope": "我在上海工作，承接現場視覺、影像製作與空間掃描委託，也提供長期顧問服務。",
+    "brief": "請來信簡介計畫、日期與地點。我會先確認檔期和工作範圍，再依交付內容與現場工作天數報價。",
     "team": "與 VIRTURA 合作",
     "group": "聲像演出、沉浸式裝置與共同創作",
     "via": "透過錢譽文聯繫團隊",
-    "selection": "作品選輯",
     "subject": "錢譽文 · 個人專案邀約",
     "teamSubject": "VIRTURA · 團隊合作邀約",
-    "projects": [
-      [
-        "《月球無需真實存在》",
-        "錢譽文負責現場視覺與即時控制，音樂由 Izel Yang 創作。",
-        "上海 The Point 表演者身後的四個月亮"
+    "services": {
+      "live": [
+        "現場視覺",
+        "為演唱會和音樂節設計即時視覺，參與彩排並在演出現場操控影像。",
+        "演出長度、曲目與舞台圖"
       ],
-      [
-        "SYSTEM × 二砂包豪斯",
-        "3D 視覺、空間掃描與重建。",
-        "二砂包豪斯廠房的 3D 重建影像"
+      "studio": [
+        "影像製作",
+        "製作開場影片、歌曲與展覽影像，依螢幕配置提供單螢幕或多螢幕版本。",
+        "片長、螢幕尺寸與交付日期"
       ],
-      [
-        "滴流",
-        "VIRTURA 在上海 UFO Terminal 的演出，錢譽文負責視覺與場景設計。",
-        "上海 UFO Terminal 環形螢幕演出現場"
+      "scan": [
+        "空間掃描",
+        "實地掃描建築與展覽空間，提供點雲、三維重建模型或空間漫遊影片。",
+        "場地面積、可進場日期與用途"
+      ],
+      "advisory": [
+        "長期顧問",
+        "為巡演、常設展覽或駐場計畫提供視覺指導，定期檢視樣片，協助團隊測試播放系統。",
+        "合作期間、團隊分工與會議頻率"
+      ],
+      "space": [
+        "展演與工作坊",
+        "可邀請我參展、進行現場聲像演出，或為學校與機構開設即時視覺、空間掃描工作坊。",
+        "活動形式、觀眾或學員人數與設備"
       ]
-    ]
+    },
+    "fields": [
+      "計畫與委託內容",
+      "日期與地點",
+      "預算範圍（選填）",
+      "聯絡人與相關連結"
+    ],
+    "action": "詢價",
+    "copy": "複製信箱",
+    "copied": "已複製",
+    "failure": "請選取地址複製",
+    "backup": "備用信箱",
+    "delivery": "交付與測試",
+    "planning": "可先安排樣片或預演，依播放系統約定解析度、幀率與編碼。可提供 4K、8K、60 fps 及多螢幕版本，支援 ProRes、H.264 與 H.265。",
+    "projectIndex": "製作專案"
   }
 }

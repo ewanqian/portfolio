@@ -1,3 +1,5 @@
+import invitations from '../../../content/invitations.json'
+import { address, enquiry } from '../data/enquiries.js'
 import Rehearsal from "../components/sections/Rehearsal"
 import { useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
@@ -66,7 +68,8 @@ export default function Home() {
   const { locale, language } = useLanguage()
   const t = ui(locale)
   const cv = '/works/selection/'+locale+'.html'
-  const invite = '/works/invite/'+locale+'.html'
+  const invite = '/#/production#contact'
+  const studio = invitations[locale]
   const sections = [
     ['works',t('作品选辑','作品選輯','Selected works','作品選','주요 작품')],
     ['previous-works',t('现场与系列','現場與系列','Live works','ライブ作品','라이브 작품')],
@@ -76,7 +79,7 @@ export default function Home() {
     ['artist-links',t('联系与平台','聯絡及平台','Contact','連絡先','연락처')],
   ]
   const name = t('钱誉文','錢譽文','Ewan Qian','銭誉文','Ewan Qian')
-  const contact = t('演出与委托','演出及委約','Bookings and commissions','出演・制作のご依頼','공연 및 제작 문의')
+  const contact = studio.title
   const pageTitle = name + ' · ' + t('视觉艺术与现场演出','視覺藝術與現場演出','Visual art and performance','映像とパフォーマンス','시각예술과 퍼포먼스')
   useEffect(() => {
     const prior = document.title
@@ -106,7 +109,7 @@ export default function Home() {
           <div className="lead-links">
             <a className="under" href="https://youtu.be/8OweyseJulI">{t('《月球》演出选段','《月球》演出精華','The Moon · Excerpt','「月」公演映像','달 · 공연 영상')}　04′ ↗</a>
             <a href={cv}>CV 2026 ↗</a>
-            <a href={locale===language ? '/#/production#contact' : invite}>{contact} ↗</a>
+            <a href={invite}>{contact} ↗</a>
           </div>
           <Contents sections={sections} label={t('本页目录','本頁目錄','Contents','目次','목차')}/>
         </section>
@@ -139,11 +142,10 @@ export default function Home() {
         </section>
         <section id="artist-links">
           {heading(5,contact,invite)}
-          <a className="mail" href="mailto:qianewan@gmail.com">qianewan@gmail.com ↗</a>
-          <nav className="practice-index">
-            <Link to="/production#live">{t('演出邀约','演出邀約','Live bookings','出演依頼','공연 섭외')} ↗</Link>
-            <Link to="/production#studio">{t('舞台影像制作','舞台影像製作','Stage visuals','舞台映像制作','무대 영상 제작')} ↗</Link>
-            <Link to="/production#space">{t('展览与工作坊','展覽及工作坊','Exhibitions and workshops','展示・ワークショップ','전시와 워크숍')} ↗</Link>
+          <a className="mail" href={enquiry(studio)}>{address} ↗</a>
+          <nav className="practice-index" aria-label={contact}>
+            {Object.entries(studio.services).map(([id,[label]]) =>
+              <Link key={id} to={'/production#' + id}>{label} ↗</Link>)}
           </nav>
           <nav className="outposts">{artistLinks.map(a => <a key={a.url} href={a.url}>{a.label} ↗</a>)}</nav>
         </section>
@@ -151,7 +153,8 @@ export default function Home() {
       <footer>
         <span>© Ewan Qian</span>
         <Link to="/archive">{t('档案','檔案','Archive','アーカイブ','아카이브')}</Link>
-        <Link to="/production#field">{t('实地扫描','實地掃描','Field scans','現地スキャン','현장 스캔')}</Link>
+        <Link to="/projects">{studio.projectIndex}</Link>
+        <Link to="/projects#field">{t('实地扫描','實地掃描','Field scans','現地スキャン','현장 스캔')}</Link>
         <Link to="/workshops">{t('工作坊','工作坊','Workshops','ワークショップ','워크숍')}</Link>
         <a href="/music/reawakening/">{t('音乐','音樂','Music','音楽','음악')}</a>
         <Link to="/apps">{t('应用','應用','Apps','アプリ','앱')}</Link>

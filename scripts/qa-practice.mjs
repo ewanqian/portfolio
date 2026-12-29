@@ -25,12 +25,13 @@ try {
     await find('.research-more summary').click()
     assert.ok(await find('.home-research-note:visible').count() > 3)
     const directions = await find('.practice-index a').evaluateAll(as => as.map(a => a.hash))
-    assert.deepEqual(directions, ['#/production#live','#/production#studio','#/production#space'])
+    assert.deepEqual(directions, ['#/production#live','#/production#studio','#/production#scan','#/production#advisory','#/production#space'])
     for (const path of directions) {
-      const column = '.commission-highlights article.is-current'
+      const column = '#services article.is-current'
       await open('/' + path,column)
       assert.equal(await find(column).getAttribute('id'),path.split('#').at(-1))
-      assert.equal(await find(column+' nav a').count(),4)
+      assert.match(await find(column+' a').getAttribute('href'),/^mailto:studio@ewanqian.site\?subject=/)
+      assert.equal(await find('.commission-highlights').count(),0)
       const y = (await find(column).boundingBox()).y
       assert.ok(y >= 54 && y < height, path+' '+y)
     }

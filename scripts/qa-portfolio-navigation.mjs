@@ -60,15 +60,15 @@ try {
         assert.equal(await nav.isVisible(), !mobile)
       }
       assert.deepEqual(await page.locator('.r05-content > section[id]').evaluateAll(els => els.map(e => e.id)), ids)
-      for (const id of ['live', 'studio', 'space']) {
+      for (const id of ['live', 'studio', 'scan', 'advisory', 'space']) {
         await page.locator('.practice-index a[href$="#' + id + '"]').click()
-        const column = page.locator('.commission-highlights article.is-current')
+        const column = page.locator('#services article.is-current')
         await column.waitFor()
         assert.equal(await column.getAttribute('id'), id)
         await page.waitForFunction(id => document.activeElement.id === id, id)
         const pos = await column.boundingBox()
         assert.ok(pos.y >= 54 && pos.y < height)
-        assert.equal(await column.locator('nav a').count(), 4)
+        assert.match(await column.locator('a').getAttribute('href'),/^mailto:studio@ewanqian.site\?subject=/)
         await page.goBack()
       }
       await page.goto(origin + '/#/archive')
@@ -121,7 +121,7 @@ try {
         classified.push(...ids)
       }
       assert.deepEqual(classified.sort(), [...allIds].sort(), 'All projects and editions must remain discoverable')
-      await page.goto(origin + '/#/production')
+      await page.goto(origin + '/#/projects')
       await page.locator('.page-production .index-heading nav a').last().click()
       await page.waitForFunction(
         () =>

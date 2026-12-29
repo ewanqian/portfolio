@@ -3,6 +3,7 @@ import { Routes, Route, Navigate, useLocation } from 'react-router-dom'
 import Home from './pages/Home.jsx'
 import Writing from './pages/Writing.jsx'
 import WritingDetail from './pages/WritingDetail.jsx'
+import Projects from './pages/Projects.jsx'
 import Production from './pages/Production.jsx'
 import Archive from './pages/Archive.jsx'
 import GaussianScenes from './pages/GaussianScenes.jsx'
@@ -52,7 +53,7 @@ function App() {
     window.location.replace(`${base}/works/${slug}.html${location.search}${hash}`)
   }, [pathname, location.search, hash])
   useEffect(() => {
-    const targetId = state?.scrollTo || (['/', '/cv', '/production'].includes(pathname) ? hash.slice(1) : null)
+    const targetId = state?.scrollTo || (['/', '/cv', '/production', '/projects'].includes(pathname) ? hash.slice(1) : null)
     const frame = window.requestAnimationFrame(() => {
       if (targetId) {
         const element = document.getElementById(targetId)
@@ -76,6 +77,7 @@ function App() {
     <Route path="/workshops/:slug" element={<WorkshopSeries />} />
     <Route path="/writing" element={<Writing />} />
     <Route path="/writing/:slug" element={<WritingDetail />} />
+    <Route path="/projects" element={<Projects />} />
     <Route path="/production" element={<Production />} />
     <Route path="/archive" element={<Archive />} />
     <Route path="/gaussian-scenes" element={<GaussianScenes />} />
